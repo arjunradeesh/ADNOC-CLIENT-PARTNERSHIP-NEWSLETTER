@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T13:39:29.778492+00:00",
-  "generated_label": "Saturday 28 November 2026, 17:39 GST",
+  "generated_at": "2026-11-28T14:31:48.051825+00:00",
+  "generated_label": "Saturday 28 November 2026, 18:31 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -13,6 +13,29 @@
   ],
   "sections": {
     "ADNOC & Partner News": [
+      {
+        "section": "ADNOC & Partner News",
+        "source": "صحيفة اخبارنا",
+        "search": "ADNOC watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "مشاهدة مباراة الوصل والظفرة علي قناة أبو ظبي الرياضية 1 بدوري أدنوك اليوم السبت",
+        "feed_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvdHJvcVZ0YWVycEdrSG5xYkc2ZVBWSC1sQnBMVk8wVjZsNFVDaGd1QldhZjlOdzBGajBJMDBxV3M1QlZKUmxxd3lFT1lnLU94N09iN2c3NzAwMTEwOEl2UkxybEszaG9JUXg4WUFCcUY?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvdHJvcVZ0YWVycEdrSG5xYkc2ZVBWSC1sQnBMVk8wVjZsNFVDaGd1QldhZjlOdzBGajBJMDBxV3M1QlZKUmxxd3lFT1lnLU94N09iN2c3NzAwMTEwOEl2UkxybEszaG9JUXg4WUFCcUY?oc=5",
+        "published": "2026-11-28T14:10:47+00:00",
+        "published_label": "Sat 28 Nov, 18:10",
+        "summary": "مشاهدة مباراة الوصل والظفرة علي قناة أبو ظبي الرياضية 1 بدوري أدنوك اليوم السبت صحيفة اخبارنا",
+        "id": "879439d81934",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "Arabic TV fixture listing for a match, not ADNOC news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
+      },
       {
         "section": "ADNOC & Partner News",
         "source": "Gulf News",
@@ -1616,29 +1639,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-17T05:23:47.932629+00:00"
-      },
-      {
-        "section": "ADNOC & Partner News",
-        "source": "EnergyNow.com",
-        "search": "ADNOC watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "ADNOC CEO to Address CERAWeek Virtually, Will travel to Washington Later This Week",
-        "feed_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWlMd0hEVGpEOC1TdnZfZTNSWFViSndONGwyNVlnWTZEcjFRVGdJWkM5Nk9mUkVONGhpaGwtX3NuRFJEanRTRk1kS1pzTWpzOVdIWXMzdFFUUVVEbTdQenZ1ZUF0T25MV21jTE1iMUhCQkItUVBNVHRLbzgxTzI4NUxqRV9WZmhObmU1LXVMSnRSRjFFX3pIX0xiOTliRWYyb2t4Ym5BbV91QURxZzVmMzFn?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWlMd0hEVGpEOC1TdnZfZTNSWFViSndONGwyNVlnWTZEcjFRVGdJWkM5Nk9mUkVONGhpaGwtX3NuRFJEanRTRk1kS1pzTWpzOVdIWXMzdFFUUVVEbTdQenZ1ZUF0T25MV21jTE1iMUhCQkItUVBNVHRLbzgxTzI4NUxqRV9WZmhObmU1LXVMSnRSRjFFX3pIX0xiOTliRWYyb2t4Ym5BbV91QURxZzVmMzFn?oc=5",
-        "published": "2026-11-14T13:56:31+00:00",
-        "published_label": "Sat 14 Nov, 17:56",
-        "summary": "ADNOC CEO to Address CERAWeek Virtually, Will travel to Washington Later This Week EnergyNow.com",
-        "id": "8972618d60a9",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "ADNOC corporate and energy news",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-16T09:53:51.232069+00:00"
       }
     ],
     "Competitor News": [
@@ -3118,6 +3118,29 @@
       },
       {
         "section": "Wider Sports News",
+        "source": "NI Football League",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "2026-11-27 - Coleraine v Dungannon Swifts",
+        "feed_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1lYVWNnbkp5UlZGVUJuMXMzUFI5bXcwcmZ3ZzM0ODZ4MlVUT1dYV3Z6R19aZDVWYVJjb3VncUJXaURmT1NTSXhSYjNvWTFpejIyVmdtN0xWTG03Z2R5TjVZNi10c3ItVzEta2U5WVhwVzhkNDI3SkRWVWlLdzNMeWlHbHhYOVUzLUJpMER5aDFfU09nUGtWTF9XZHN4akNzaG8yazh4aw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1lYVWNnbkp5UlZGVUJuMXMzUFI5bXcwcmZ3ZzM0ODZ4MlVUT1dYV3Z6R19aZDVWYVJjb3VncUJXaURmT1NTSXhSYjNvWTFpejIyVmdtN0xWTG03Z2R5TjVZNi10c3ItVzEta2U5WVhwVzhkNDI3SkRWVWlLdzNMeWlHbHhYOVUzLUJpMER5aDFfU09nUGtWTF9XZHN4akNzaG8yazh4aw?oc=5",
+        "published": "2026-11-28T09:45:30+00:00",
+        "published_label": "Sat 28 Nov, 13:45",
+        "summary": "2026-11-27 - Coleraine v Dungannon Swifts NI Football League",
+        "id": "ed87350b3a9e",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "lower-division fixture, local level",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
+      },
+      {
+        "section": "Wider Sports News",
         "source": "SportsMint Media",
         "search": "Sports business search",
         "lang": "en",
@@ -3138,6 +3161,30 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-28T13:39:29.778492+00:00"
+      },
+      {
+        "section": "Wider Sports News",
+        "source": "SportsMint Media",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "OKX continues as McLaren Racing’s primary partner through new three-year deal",
+        "feed_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWlHeGltZkZqaVZHcTEtNVZQek1uS2Y3MTZ6NFBFV1hwVnJVMHZwSE1Pd2tlOTZPa1JHVE03TzBZcjR4RDFkUGJibXNwUnBTTkRnY1pzNFVJUG9zT0dXS2p2ZEVHN2VVQlVFOGpmR3FuSTAxTmx4clN5RXdWOG5aWi0tekpXVmlWaDhpTUNhbjVTazltaHRybkRualdRaW1PR0tCX3pBckg?oc=5",
+        "link": "https://sportsmintmedia.com/okx-continues-as-mclaren-racings-primary-partner-through-new-three-year-deal/",
+        "published": "2026-11-28T06:30:00+00:00",
+        "published_label": "Sat 28 Nov, 10:30",
+        "summary": "OKX continues as McLaren Racing’s primary partner through new three-year deal SportsMint Media",
+        "id": "e1fc21bbd1c6",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "is_article": true,
+        "read_attempts": 2,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Wider Sports News",
@@ -3176,13 +3223,24 @@
         "published_label": "Sat 28 Nov, 04:47",
         "summary": "Tickford Racing strikes significant sponsorship extension Speedcafe.com",
         "id": "4c1607540ba3",
-        "bullets": [],
+        "bullets": [
+          "Castrol has extended its partnership with Supercars team Tickford Racing for 2027 and beyond, taking the relationship into its 25th year. Castrol first partnered with the team in 2003 under the Ford Performance Racing banner and counts it among its most successful, with 92 race wins. It is the second entry in Castrol's motorsport portfolio alongside M-Sport. The article does not state the length of the new deal.",
+          "Tickford will keep its driver line-up of Cameron Waters and Thomas Randle for 2027. Randle has carried Castrol's colours since graduating from Super2 and said the brand has backed him through his junior career. Castrol Australia and New Zealand marketing head Jotika Prasad described Australian motorsport as vital to the brand. Tickford chief executive Simon Brookhouse called Castrol integral to the team and one of its longest-standing global partnerships."
+        ],
         "triaged": true,
         "priority": 2,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Castrol considered its relationship with Tickford among its most successful with 92 race wins and is the second in its motorsport sponsorship portfolio alongside M-Sport. Castrol first partnered with the Supercars heavyweights in 2003 under the Ford Performance Racing banner, through the Prodrive period and into the Tickford era.\n\n‍”We’re thrilled to announce the extension of the Castrol-Tickford partnership into Year 25 and beyond,” said Castrol Australia and New Zealand head of marketing Jotika Prasad.",
-        "first_seen": "2026-11-28T10:54:56.330152+00:00"
+        "first_seen": "2026-11-28T10:54:56.330152+00:00",
+        "summary_status": "done",
+        "label": "MOTORSPORT",
+        "line": "[Castrol extends Tickford Racing partnership] into a 25th year, covering 2027 and beyond, after 92 race wins together.",
+        "angle": "A long-running team-brand tie-up shows the value of continuity in motorsport sponsorship, a useful benchmark for ADNOC's own motorsport partnerships.",
+        "stat": {
+          "value": "92",
+          "label": "race wins in Castrol and Tickford's partnership"
+        }
       },
       {
         "section": "Wider Sports News",
@@ -3578,13 +3636,24 @@
         "published_label": "Fri 27 Nov, 19:39",
         "summary": "GOKA Signs $350,000 Three-Year Front-of-Shirt Deal With Nigeria’s Rivers United www.businessofsportsafrica.com",
         "id": "ce0e4524eee4",
-        "bullets": [],
+        "bullets": [
+          "Nigerian side Rivers United have signed a three-year front-of-shirt sponsorship with betting and casino operator GOKA Sports and Casino, which the club values at $350,000 (about ₦490 million). The club says it is the largest shirt deal in its history. It runs from the 2026/27 season and was signed by administrator Chris Green and GOKA's Jide Odi. Split evenly it would be worth about $116,667 a season, but neither side has said how payments are structured or what obligations apply.",
+          "The deal follows the Nigeria Premier Football League's three-year, $7.5 million title sponsorship with EuroMatch, worth $2.5 million a season, with 60 per cent going to the 20 top-flight clubs, or about $75,000 each. Rivers United finished second in 2025/26 on 67 points, one behind Rangers International. Oil-and-gas services firm Eunisell had sponsored the club for several seasons from 2015. GOKA recently unveiled former Super Eagles striker Obafemi Martins as its brand ambassador."
+        ],
         "triaged": true,
         "priority": 3,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Rivers United have signed a three-year front-of-shirt sponsorship with sports betting and online casino operator GOKA Sports and Casino. The club values the deal at $350,000 (approximately ₦490 million) and says it is the largest shirt sponsorship in its history. The agreement makes the Port Harcourt side one of the best-funded clubs in the Nigeria Premier Football League (NPFL) on the commercial side, early in a season in which it is again pushing for the title.\n\nThe partnership covers three seasons, starting with the current 2026/27 campaign. Rivers United administrator Barrister Chris Green and GOKA representative Jide Odi signed it. Split evenly, it would be worth approximately $116,667 (₦163.3 million) a season, although neither party has said how payments will be structured or whether any performance or promotional obligations are attached.",
-        "first_seen": "2026-11-28T13:39:29.778492+00:00"
+        "first_seen": "2026-11-28T13:39:29.778492+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[Rivers United sign $350,000 three-year shirt deal] with betting operator GOKA, the club's largest in its history.",
+        "angle": "Shows how betting money is shaping African club sponsorship, a category ADNOC does not operate in but benchmarks against for deal values.",
+        "stat": {
+          "value": "$350,000",
+          "label": "three-year Rivers United shirt deal with GOKA"
+        }
       },
       {
         "section": "Wider Sports News",
@@ -3667,7 +3736,9 @@
         "is_article": true,
         "read_attempts": 2,
         "copy": "",
-        "first_seen": "2026-11-27T15:35:42.739552+00:00"
+        "first_seen": "2026-11-27T15:35:42.739552+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Wider Sports News",
@@ -3735,13 +3806,24 @@
         "published_label": "Fri 27 Nov, 18:52",
         "summary": "Dinner For Five (Billion): A look at the NFL’s media rights “menu” Sports Media Watch",
         "id": "69baad8f9c01",
-        "bullets": [],
+        "bullets": [
+          "The NFL has presented prospective bidders for a new five-game media rights package with a menu of options, according to Mike Florio of Pro Football Talk. Orders would probably need to be placed within weeks if the league keeps its usual mid-May schedule release. The 2026 season has a record nine international games: six in Europe (three in London, plus Madrid, Munich and Paris), Rio de Janeiro, Mexico City and the 49ers-Rams game in Melbourne on 10 September.",
+          "YouTube was recently reported as frontrunner for the package, with Netflix and FOX also mentioned. Options include a possible Thanksgiving Eve game, a Black Friday slate that could expand, a Christmas Eve game and extra December Saturdays. Peacock is owed a streaming-exclusive game, NFL Network must carry a seven-game slate and Netflix returns with a Christmas Day doubleheader. The piece says the league is seeking to push current partners to pay higher rights fees while selling smaller packages to outside parties."
+        ],
         "triaged": true,
         "priority": 3,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Mike Florio of Pro Football Talk reported recently that the NFL has presented prospective bidders on its new five-game media rights package a “menu” of options from which to choose. If the league is to hit its typical mid-May timeline for the release of this year’s schedule, those orders probably need to be placed in the next few weeks. Sports Media Watch examines this broadcasting “menu,” with a look at who could be at the table and what their appetite might look like.\n\nThe league has announced a record nine-game international slate for the 2026 season. Six of these are set for European markets: three in London, plus one each in Madrid, Munich and Paris. These typically air in a 9:30 AM ET window, but could also be part of the 1:00 regional games.",
-        "first_seen": "2026-11-28T13:39:29.778492+00:00"
+        "first_seen": "2026-11-28T13:39:29.778492+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[NFL offers bidders a five-game rights menu] for 2026, with YouTube reported as frontrunner ahead of Netflix and FOX.",
+        "angle": "Illustrates how leagues are unbundling media rights, relevant to how ADNOC's league and event properties might package inventory.",
+        "stat": {
+          "value": "9",
+          "label": "international games in the NFL's record 2026 slate"
+        }
       },
       {
         "section": "Wider Sports News",
@@ -4351,6 +4433,29 @@
       },
       {
         "section": "Wider Sports News",
+        "source": "Gulf News",
+        "search": "Gulf sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Al Nahda Centre partners with Dubai Capitals for ILT20",
+        "feed_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTmNwUXU0aEpYU0paTXlZT3hKWE8xTjJ5a0R3R0ltXzBwa2xITnFHNDQxbk9DZUlmaTI5Sk0taDZQYXpwbFhlaWs3NWZjWDFlaUlhUll5LXh4TkdPMWV5am9OYjVveTk3aUpyQnU4Y05uU3JZelZuNG5uTW5zNlZGaThkcEJfdDNGNDROVUx4SnN0ekp3WjJvQnlKbWJvaHN2d0VuYk9sSlFJTFRCRk5jQWdZMjhNQWlKOWx5aGJRZVbSAcABQVVfeXFMT05jcFF1NGhKWFNKWk15WU94SlhPMU4yeWtEd0dJbV8wcGtsSE5xRzQ0MW5PQ2VJZmkyOUpNLWg2UGF6cGxYZWlrNzVmY1gxZWlJYVJZeS14eE5HTzFleWpvTmI1b3k5N2lKckJ1OGNOblNyWXpWbjRubk1uczZWRmk4ZHBCX3QzRjQ0TlVMeEpzdHpKd1oyb0J5Sm1ib2hzdndFbmJPbEpRSUxUQkZOY0FnWTI4TUFpSjlseWhiUWVW?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTmNwUXU0aEpYU0paTXlZT3hKWE8xTjJ5a0R3R0ltXzBwa2xITnFHNDQxbk9DZUlmaTI5Sk0taDZQYXpwbFhlaWs3NWZjWDFlaUlhUll5LXh4TkdPMWV5am9OYjVveTk3aUpyQnU4Y05uU3JZelZuNG5uTW5zNlZGaThkcEJfdDNGNDROVUx4SnN0ekp3WjJvQnlKbWJvaHN2d0VuYk9sSlFJTFRCRk5jQWdZMjhNQWlKOWx5aGJRZVbSAcABQVVfeXFMT05jcFF1NGhKWFNKWk15WU94SlhPMU4yeWtEd0dJbV8wcGtsSE5xRzQ0MW5PQ2VJZmkyOUpNLWg2UGF6cGxYZWlrNzVmY1gxZWlJYVJZeS14eE5HTzFleWpvTmI1b3k5N2lKckJ1OGNOblNyWXpWbjRubk1uczZWRmk4ZHBCX3QzRjQ0TlVMeEpzdHpKd1oyb0J5Sm1ib2hzdndFbmJPbEpRSUxUQkZOY0FnWTI4TUFpSjlseWhiUWVW?oc=5",
+        "published": "2026-11-27T07:53:10+00:00",
+        "published_label": "Fri 27 Nov, 11:53",
+        "summary": "Al Nahda Centre partners with Dubai Capitals for ILT20 Gulf News",
+        "id": "0e41bd0d58f5",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
+      },
+      {
+        "section": "Wider Sports News",
         "source": "SportsMint Media",
         "search": "Sports business search",
         "lang": "en",
@@ -4776,6 +4881,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-27T11:27:34.623639+00:00"
+      },
+      {
+        "section": "Wider Sports News",
+        "source": "Gulf Times",
+        "search": "Gulf sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Visit Qatar hosts Audi F1 team drivers for cultural tour in Doha | Gulf Times",
+        "feed_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVM0X1RLeVJWaVdDN0ttOXhFWUJsdC1iR1l6UkpNa2JWeXZBbmd1N1VudlVreGZxVXNxdGp5a1p4a2w5aE5HMDFNajRGY2J4ck1yc0ItVTJPTFhLWHhpc1luVkpnNFNxMlhHRTVuRVNBSmRZS2IycWZIX2hUOU9CLUxKRDdmYTF3N0VfUldhci14dkhheUtaYWFIZUswYW9NYzExcnhiWDdrSkhiZkZkNlJB0gG3AUFVX3lxTE5PaVBnWHNMbHlUZFM2MWVSaXpCakVNWDBEUGp1VFhVSnlqX2pDaU5oODhsZ3NfMHl5Q2pjazd5VThDWUlYano4LXdodGxfdld3RTdBaXV3QWptajhQZFZzTFpfMGZvTlp5TjhjOGpWdzlicUdWblA5TFFNNnoyYWlPRnhUU2RfZGN0dXhnNktqU1JWblp6dGIxWVlXYTdxNXQ3OXVoa0JaT2JnaWM2dE56RmhiaTY0Zw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVM0X1RLeVJWaVdDN0ttOXhFWUJsdC1iR1l6UkpNa2JWeXZBbmd1N1VudlVreGZxVXNxdGp5a1p4a2w5aE5HMDFNajRGY2J4ck1yc0ItVTJPTFhLWHhpc1luVkpnNFNxMlhHRTVuRVNBSmRZS2IycWZIX2hUOU9CLUxKRDdmYTF3N0VfUldhci14dkhheUtaYWFIZUswYW9NYzExcnhiWDdrSkhiZkZkNlJB0gG3AUFVX3lxTE5PaVBnWHNMbHlUZFM2MWVSaXpCakVNWDBEUGp1VFhVSnlqX2pDaU5oODhsZ3NfMHl5Q2pjazd5VThDWUlYano4LXdodGxfdld3RTdBaXV3QWptajhQZFZzTFpfMGZvTlp5TjhjOGpWdzlicUdWblA5TFFNNnoyYWlPRnhUU2RfZGN0dXhnNktqU1JWblp6dGIxWVlXYTdxNXQ3OXVoa0JaT2JnaWM2dE56RmhiaTY0Zw?oc=5",
+        "published": "2026-11-26T21:00:00+00:00",
+        "published_label": "Fri 27 Nov, 01:00",
+        "summary": "Visit Qatar hosts Audi F1 team drivers for cultural tour in Doha | Gulf Times Gulf Times",
+        "id": "9c7a2f3bb6c3",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "cultural tourism tour, not sports-business news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
       },
       {
         "section": "Wider Sports News",
@@ -19072,32 +19200,42 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-16T09:53:51.232069+00:00"
-      },
-      {
-        "section": "Wider Sports News",
-        "source": "The National",
-        "search": "The National",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": false,
-        "title": "Man United turn to Pochettino after Carrick pays price for transfer difficulties and dramatic slump in form",
-        "feed_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdjlLeDktTVB3eWppcWYtUUNENi1Ra3JDZmQ0ZTVaanh2RGJhVW9fVkNEZkp4MzEzT2pjZzRjVEtpQWx0TC1KUERXdEZjTjRwYnpWbHFQaEdjYU5yeDVPT3o4YlpZSDlVTDBaZVZPWHZ4RWt0aDJ2LW1ZdUxxU0h1UUtTTDlYdnBhbEdaV01uTnU3ZHprTm4wMkNhSVEzRXVidUcwNnhsUDliejI2RlFfTmx0b0JfdjBsdml6enZDTm8yVUxBUTFRRDNxdTZwNW8wV1lLTTVVcXNpMUw2MWN6UE1ieUVTWTVjeEtIclpFLWdzOW8yNHp3bVdB?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdjlLeDktTVB3eWppcWYtUUNENi1Ra3JDZmQ0ZTVaanh2RGJhVW9fVkNEZkp4MzEzT2pjZzRjVEtpQWx0TC1KUERXdEZjTjRwYnpWbHFQaEdjYU5yeDVPT3o4YlpZSDlVTDBaZVZPWHZ4RWt0aDJ2LW1ZdUxxU0h1UUtTTDlYdnBhbEdaV01uTnU3ZHprTm4wMkNhSVEzRXVidUcwNnhsUDliejI2RlFfTmx0b0JfdjBsdml6enZDTm8yVUxBUTFRRDNxdTZwNW8wV1lLTTVVcXNpMUw2MWN6UE1ieUVTWTVjeEtIclpFLWdzOW8yNHp3bVdB?oc=5",
-        "published": "2026-11-14T14:06:52+00:00",
-        "published_label": "Sat 14 Nov, 18:06",
-        "summary": "Man United turn to Pochettino after Carrick pays price for transfer difficulties and dramatic slump in form The National",
-        "id": "c547c85f94ab",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "football managerial and transfer news, not commercial",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-16T09:53:51.232069+00:00"
       }
     ],
     "Formula 1 & Motorsport": [
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Beyond the Flag",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "F1 lineup announcement confirms rare news seen only once since 1950",
+        "feed_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMENSV0JMZGdoRnA0Q05uci1BTEtpUXA0VmJXb1BFa1ZRTXdLNHZaWExleHRHa0lxSzVSbHVSWWN1QnZCTDFVdi0zOUdxYTRZeDdkSzMwUUZQalM5NnRXZFdDREY5U0pmRGJOM0hiY3RYaDZ1eEs3WnpiV0dhTU5qNlY0OXZiam05T0g3TWdEcG9wUm90dk5WcXM4bGZ2Z0tuX1R5Q2hNWUFaQQ?oc=5",
+        "link": "https://beyondtheflag.com/f1-lineup-announcement-confirms-rare-news-seen-only-once-since-1950-01m8fzqdzy4q",
+        "published": "2026-11-28T13:50:47+00:00",
+        "published_label": "Sat 28 Nov, 17:50",
+        "summary": "F1 lineup announcement confirms rare news seen only once since 1950 Beyond the Flag",
+        "id": "7fb0aba1d8f8",
+        "bullets": [
+          "Barring changes before the Abu Dhabi Grand Prix, the 22-driver Formula 1 grid is set to be unchanged from the 2026 season finale to the 2027 season opener. This has happened only once before in the 77-year history of the championship, between 2023 and 2024. Haas confirmed this week that Ollie Bearman will stay for a third season in 2027, securing all 22 seats.",
+          "The one change, Rafael Camara replacing Esteban Ocon full-time at Haas in 2027, has already taken effect. Camara is giving up his Formula 2 title chase after running the Sao Paulo and Las Vegas Grands Prix. Speculation that Colton Herta would replace Valtteri Bottas at Cadillac did not come to anything. The Qatar Grand Prix is this Sunday, and the Abu Dhabi Grand Prix at Yas Marina Circuit concludes the 23-race season on 6 December. The 2027 opener is the Bahrain Grand Prix on 14 March, with Apple TV providing coverage."
+        ],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "Barring any unexpected lineup changes for next weekend's Abu Dhabi Grand Prix to wrap up the 2026 Formula 1 season, or any announcements that contradict previous confirmations about the 2027 driver lineup, the 22-driver grid is set to be the unchanged from the 2026 season finale to the 2027 season opener.\n\nOnly once in the 77-year history of Formula 1 has that ever previously been the case. Back in 2023, Daniel Ricciardo replaced the struggling Nyck de Vries at AlphaTauri (later RB), and even though Ricciardo was injured for several races later in the year and replaced by Liam Lawson, Ricciardo ended the season with the team and remained there in 2024.",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00",
+        "summary_status": "done",
+        "label": "F1",
+        "line": "[Haas confirm Bearman for 2027], leaving the 22-driver F1 grid unchanged for next season and the Abu Dhabi finale on 6 December.",
+        "angle": "A stable 2027 grid gives the Abu Dhabi Grand Prix continuity in driver storylines for its season-finale marketing.",
+        "stat": {
+          "value": "22",
+          "label": "drivers already secured for the 2027 F1 grid"
+        }
+      },
       {
         "section": "Formula 1 & Motorsport",
         "source": "Khaleej Times",
@@ -19112,13 +19250,20 @@
         "published_label": "Sat 28 Nov, 17:18",
         "summary": "F1 Abu Dhabi Grand Prix: Prohibited items at Yas Marina Circuit; rules for visitors Khaleej Times",
         "id": "892a01f6cb1b",
-        "bullets": [],
+        "bullets": [
+          "The Formula One Abu Dhabi Grand Prix season finale runs from 3 to 6 December at Yas Marina Circuit, with after-race concerts and entertainment alongside the racing. Security may inspect visitors and their belongings at the entrances, and anyone refusing a check or carrying prohibited items may be denied admission. Banned items include weapons, knives and imitation weapons, illegal substances, balloons, unauthorised commercial materials and animals other than service animals. Venue security has the final say on individual items.",
+          "Visitors may not bring their own food or drink, including cans, thermos flasks, picnic baskets and cooler boxes, apart from medically required food with a prescription or doctor's letter. Food and drink are on sale in the Fanzone and Oasis areas. Flag handles must not exceed 1 metre, and large backpacks, folding chairs, skateboards and scooters are not allowed. Tickets must be shown digitally in the official Abu Dhabi GP app, as screenshots and printed tickets are not accepted. The organiser also suggests sunscreen, ear protection and a refillable water container."
+        ],
         "triaged": true,
         "priority": 4,
         "is_article": true,
         "read_attempts": 1,
         "copy": "As UAE gets ready to host the Formula One Abu Dhabi Grand Prix, visitors from all over the world will flock to Yas Marina Circuit. The season finale will be held from December 3 to 6, and the action goes beyond the track, after-race concerts and entertainment are set to wow spectators.\n\nWith less than a week left for one of the most prestigious sports events of the year, anticipation is building. Yas Marina Circuit, where the best of the racing world will meet, has rules in place to ensure that the motorsport event goes smoothly and safely.",
-        "first_seen": "2026-11-28T13:39:29.778492+00:00"
+        "first_seen": "2026-11-28T13:39:29.778492+00:00",
+        "summary_status": "done",
+        "label": "F1",
+        "line": "[Yas Marina Circuit publishes prohibited-items rules] for the Abu Dhabi Grand Prix, running 3 to 6 December.",
+        "angle": "Fan-experience rules for the Abu Dhabi Grand Prix, where ADNOC is founding partner, shape how visitors experience ADNOC's presence on site."
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -19288,7 +19433,9 @@
         "is_article": true,
         "read_attempts": 2,
         "copy": "",
-        "first_seen": "2026-11-28T10:54:56.330152+00:00"
+        "first_seen": "2026-11-28T10:54:56.330152+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -19415,6 +19562,29 @@
           "value": "44",
           "label": "people in Hankook's internal F1 tender taskforce"
         }
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Autosport",
+        "search": "Autosport",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "Hankook poised to enter race for F1 tyre supply contract",
+        "feed_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbENmbE9xTkFaV1BDTWxBSUQtWjduSDJXbENsYVZpamk5OG8yaURnVGUtV0UycldKbEE4OTFtc2hPSzA2cWh6b3ljbUVyR3BVakM5RU1DQTV2Yl9hY2RTWUtxRU9pekxoX0pVRHN0STBzdDVzUmJpXzdjYk5uQi0wNDlaMDJlQnhHZXJCMGY1RDIzaGZmT0FaZEhhM19DbkR5Y1E?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbENmbE9xTkFaV1BDTWxBSUQtWjduSDJXbENsYVZpamk5OG8yaURnVGUtV0UycldKbEE4OTFtc2hPSzA2cWh6b3ljbUVyR3BVakM5RU1DQTV2Yl9hY2RTWUtxRU9pekxoX0pVRHN0STBzdDVzUmJpXzdjYk5uQi0wNDlaMDJlQnhHZXJCMGY1RDIzaGZmT0FaZEhhM19DbkR5Y1E?oc=5",
+        "published": "2026-11-28T08:00:03+00:00",
+        "published_label": "Sat 28 Nov, 12:00",
+        "summary": "Hankook poised to enter race for F1 tyre supply contract Autosport",
+        "id": "84a54f1728ce",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -20661,13 +20831,20 @@
         "published_label": "Fri 27 Nov, 18:39",
         "summary": "F1 Qatar GP: Antonelli leads Russell in opening practice Autosport",
         "id": "2d5911e960c2",
-        "bullets": [],
+        "bullets": [
+          "Newly crowned world champion Kimi Antonelli topped first practice at the Formula 1 Qatar Grand Prix at Lusail, setting 1m23.217s to finish seven tenths clear of Mercedes team-mate George Russell. He had set an early benchmark of 1m24.057s on mediums and was not beaten, despite teams switching to softs at the halfway point.",
+          "Red Bull's Isack Hadjar was third, 0.661s behind, followed by McLaren's Lando Norris and Oscar Piastri, both eight tenths down, and Las Vegas winner Max Verstappen. Ferrari were fourth-fastest team, with Charles Leclerc and Lewis Hamilton more than 1.2s adrift after heavy front tyre degradation. Racing Bulls rookie Arvid Lindblad led the midfield and Alpine's Pierre Gasly completed the top 10. Gravel from off-track excursions littered the circuit."
+        ],
         "triaged": true,
         "priority": 2,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Newly crowned world champion Kimi Antonelli has comfortably topped first practice at Formula 1's Qatar Grand Prix, holding off Mercedes team-mate George Russell as drivers grappled with the tricky Lusail circuit.\n\nOne week on from the high-speed drag race on the streets of Las Vegas, drivers and teams were facing a completely different challenge as they sampled the high downforce motorcycle track of Lusail.",
-        "first_seen": "2026-11-27T18:12:33.624702+00:00"
+        "first_seen": "2026-11-27T18:12:33.624702+00:00",
+        "summary_status": "done",
+        "label": "F1",
+        "line": "[Antonelli leads Russell in Qatar practice] with a 1m23.217s lap, seven tenths clear of his Mercedes team-mate.",
+        "angle": "Sets up the penultimate round before the Abu Dhabi Grand Prix season finale at Yas Marina Circuit on 6 December."
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -20737,6 +20914,28 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-27T15:35:42.739552+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Federation Internationale de l'Automobile",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Sprint Qualifying",
+        "feed_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckNab3BZVFdqWkx3ZVJqX1dHWTNIbHlYaXNMVW1TZ2xEaU1aN0xtckMyX1VDNTN1M2t0aVFYQURoR0t6bEFCMGYwdVlFUldiSzdIZFBrOUM4MXIyU0pOLTFpN2JhQWdfN2VwblpVMF9tNTUwMVN6d3A4MXgzLWJoZFRVajlUNlBMQ1V4WmFxbmgzeXg5Y1VrV2t4NEhyakpQZ2dQVEhIZ1BWOE9D?oc=5",
+        "link": "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/miami-grand-prix/sprint-qualifying",
+        "published": "2026-11-27T14:04:42+00:00",
+        "published_label": "Fri 27 Nov, 18:04",
+        "summary": "Sprint Qualifying Federation Internationale de l'Automobile",
+        "id": "a45085a38ad5",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.\n\nThe cookies that are categorized as \"Necessary\" are stored on your browser as they are essential for enabling the basic functionalities of the site. ... Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data.",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -43374,6 +43573,29 @@
       },
       {
         "section": "Cycling",
+        "source": "CyclingUpToDate.com",
+        "search": "UAE Team Emirates watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "\"Pogacar has gotten the message\" - Has Paul Seixas caught five-time Tour de France winner's eye after 2026 breakthrough?",
+        "feed_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdzY1R2RuNGJPN3ZNN3RoMTljbWs5WUV4VkhYaElpRE9aX0xQVUdJeG45QlhIeHhKaXdfRDhVWmdpUGVqeGRkMUVCOTlObDByaFZiTXRVRlpCQjlDMXY5ZVIyTGx0YlZJTnRWemtuWFlRUHpfT2d2aUJNT0NZRkQyOGJfSFRLWV9XamlwV3AxYWtMWE1RaXdsNkpjZm1kbjZjUkYwd3NITWpQeGdwVGxiNkd6dkxIWXpaTGU3ekNIWjd3eVRoRmt5NEhTQ25ERjBCdFRGTW1aU3NmOU1MdC15cF9JZ3I?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdzY1R2RuNGJPN3ZNN3RoMTljbWs5WUV4VkhYaElpRE9aX0xQVUdJeG45QlhIeHhKaXdfRDhVWmdpUGVqeGRkMUVCOTlObDByaFZiTXRVRlpCQjlDMXY5ZVIyTGx0YlZJTnRWemtuWFlRUHpfT2d2aUJNT0NZRkQyOGJfSFRLWV9XamlwV3AxYWtMWE1RaXdsNkpjZm1kbjZjUkYwd3NITWpQeGdwVGxiNkd6dkxIWXpaTGU3ekNIWjd3eVRoRmt5NEhTQ25ERjBCdFRGTW1aU3NmOU1MdC15cF9JZ3I?oc=5",
+        "published": "2026-11-26T15:15:00+00:00",
+        "published_label": "Thu 26 Nov, 19:15",
+        "summary": "\"Pogacar has gotten the message\" - Has Paul Seixas caught five-time Tour de France winner's eye after 2026 breakthrough? CyclingUpToDate.com",
+        "id": "0bcc9331ac30",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "speculative talking-points piece with no new facts",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-11-28T14:31:48.051825+00:00"
+      },
+      {
+        "section": "Cycling",
         "source": "Cyclingnews",
         "search": "Cyclingnews",
         "lang": "en",
@@ -51006,52 +51228,6 @@
         "published_label": "Sat 14 Nov, 19:36",
         "summary": "Superprestige Merksplas: Niels Vandeputte outsprints Joran Wyseure to take first win of season Cyclingnews",
         "id": "3f4b18dd4573",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "cyclocross race result",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-16T09:53:51.232069+00:00"
-      },
-      {
-        "section": "Cycling",
-        "source": "Cricbuzz",
-        "search": "UAE Team Emirates watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Sammons to step down as Zimbabwe's head coach after UAE tour",
-        "feed_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYkRCT2J5M0stOXVIWUFpYnNxLU5EQ1EyVFpUYnlqcHVzN3RyVDUxaWFxREZwUEpTWW9FamZQWDlqNVNiM29vd29tMXFUdXc3eUwzOE1sMU9DdWM0aTE1MGJhNVZMdnE2QzNfMmxsVlVUNDM2YmI5STVJUHlLNUJJVVJnM0xkUm1jWWhrcGdVR2NCcDA0TVA0NGFvSG5KZDJzb2dvX3FEU2tYYUY1MzJ1WjBVbkRWbVE?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYkRCT2J5M0stOXVIWUFpYnNxLU5EQ1EyVFpUYnlqcHVzN3RyVDUxaWFxREZwUEpTWW9FamZQWDlqNVNiM29vd29tMXFUdXc3eUwzOE1sMU9DdWM0aTE1MGJhNVZMdnE2QzNfMmxsVlVUNDM2YmI5STVJUHlLNUJJVVJnM0xkUm1jWWhrcGdVR2NCcDA0TVA0NGFvSG5KZDJzb2dvX3FEU2tYYUY1MzJ1WjBVbkRWbVE?oc=5",
-        "published": "2026-11-14T14:30:46+00:00",
-        "published_label": "Sat 14 Nov, 18:30",
-        "summary": "Sammons to step down as Zimbabwe's head coach after UAE tour Cricbuzz",
-        "id": "c5dba3cd8afd",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "cricket coaching, misfiled in Cycling",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-16T09:53:51.232069+00:00"
-      },
-      {
-        "section": "Cycling",
-        "source": "Cyclingnews",
-        "search": "Cyclingnews",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": false,
-        "title": "Superprestige Merksplas: Lucinda Brand returns to take brilliant win after a race long fight",
-        "feed_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUdPellEUndxSU4zVHFYbXl4dDRBT3oxRUFZcXVJSkFwX01XQUVkU3Fod1l2aENKZ1pxRHMwWllpa0dYX1U4QWc2Mk1BLUVyNEFybzVPdUc5Q3ktTUt0N25YMDctLWJkSGNGRDZqVWd2ZFJkQ29IQk1UMXFSRVRuYmRTQ2p4YTAxOWxHWE1rYzBYaVFpdF9vT2RhM2djUzl4Tk1wZFA5U3cwU0tqVEg1dEJiV3NwNWxVbjR1QnBPdEFsOHVBckJsYU9mSk9ieERpTDZBbmxTTXlXQm1jOWZwTw?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUdPellEUndxSU4zVHFYbXl4dDRBT3oxRUFZcXVJSkFwX01XQUVkU3Fod1l2aENKZ1pxRHMwWllpa0dYX1U4QWc2Mk1BLUVyNEFybzVPdUc5Q3ktTUt0N25YMDctLWJkSGNGRDZqVWd2ZFJkQ29IQk1UMXFSRVRuYmRTQ2p4YTAxOWxHWE1rYzBYaVFpdF9vT2RhM2djUzl4Tk1wZFA5U3cwU0tqVEg1dEJiV3NwNWxVbjR1QnBPdEFsOHVBckJsYU9mSk9ieERpTDZBbmxTTXlXQm1jOWZwTw?oc=5",
-        "published": "2026-11-14T13:44:04+00:00",
-        "published_label": "Sat 14 Nov, 17:44",
-        "summary": "Superprestige Merksplas: Lucinda Brand returns to take brilliant win after a race long fight Cyclingnews",
-        "id": "a5a46f1a448d",
         "bullets": [],
         "triaged": true,
         "priority": 5,
@@ -60965,24 +61141,19 @@
       }
     ]
   },
-  "total": 2501,
+  "total": 2506,
   "edition": {
-    "drafted_at": "2026-11-28T13:41:14.883607+00:00",
+    "drafted_at": "2026-11-28T14:33:18.158108+00:00",
     "days": 14,
     "headline": [
-      "Abu Dhabi finale confirmed.",
-      "Tickets and concerts next."
+      "F1 finale stays on.",
+      "Abu Dhabi hosts 3–6 December."
     ],
     "stats": [
       {
         "value": "100",
         "label": "free tickets ADNOC is giving away for the Abu Dhabi",
         "id": "9db67a958699"
-      },
-      {
-        "value": "339,000",
-        "label": "fans at the record 2025 Abu Dhabi Grand Prix",
-        "id": "7416683044e8"
       },
       {
         "value": "18",
@@ -60993,12 +61164,17 @@
         "value": "5",
         "label": "years: TotalEnergies' title deal with FDJ United women's team",
         "id": "47acd2c017e2"
+      },
+      {
+        "value": "339,000",
+        "label": "fans at the record 2025 Abu Dhabi Grand Prix",
+        "id": "7416683044e8"
       }
     ],
     "watch": {
       "id": "5836ad929d71",
-      "lead": "F1 will hold the Abu Dhabi finale on 6 December despite security concerns.",
-      "text": "ADNOC is founding partner of the Abu Dhabi Grand Prix, so any change to security or travel conditions affects its race-week plans. [grandprix247] reports Qatar and Abu Dhabi will go ahead as scheduled."
+      "lead": "F1 will stage the Abu Dhabi Grand Prix on 6 December despite security concerns.",
+      "text": "The Qatar race is on 29 November. [grandprix247] reports Formula 1 is pressing ahead despite the Middle East conflict, so ADNOC, as founding partner, should be ready for security and attendance questions."
     }
   }
 }
