@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T13:58:36.318512+00:00",
-  "generated_label": "Sunday 06 December 2026, 17:58 GST",
+  "generated_at": "2026-12-06T14:41:48.078164+00:00",
+  "generated_label": "Sunday 06 December 2026, 18:41 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -3127,6 +3127,29 @@
     "Wider Sports News": [
       {
         "section": "Wider Sports News",
+        "source": "The Times of India",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Taylor Townsend's tennis comeback as a mother: Financial struggles, career earnings, sponsorship challeng",
+        "feed_link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQS3hFVmVNeENFR1ptakdUZHJEMDJSc1J0bHlDZFltYUlWd0VxbUZoWkMzNzVNRnU2di1lVlF2M3NrRi1ReEJoNGJkY3FpUjlkSjR1Z1M0WG1mZlNJZzZ1MDZwVXUxTDBnNjIwdmRmaTF3XzF4b2J2UmNKMS1EV0wwa2pzaGJJdlczTjdYZE12S0cxWklKa0RXa1hQMnpGVFdZc2h2SXFoTnpSbC13VnFTZTR3N0paQ1NwUjczQ0JJNHR2d1M2OS1ZWXk1dmMxZV9xWC1GcXBPUlg0Z0RabXViZks3Y0dicnc4X0FyaEJBUkFtUGhMNXJNQ2VNSlNMVFZjanFsWThiMUNKVVFBQUl4R21XamFIWVNQTmRrT3l3NjJrM2l0SlVZSmFzNVFrSkFad2lIZl9NU1o0MTRsaXc1WTU5bTVCeWg5ck5xMU55NlE5UHNDSGR2Zkw2WDJhNU5DRVVUdjdXckgwbjVVSTl6blVocWZTR2JiUnQxadIBggNBVV95cUxQOVNiMG9iV3F0NmQyaGwwZVlPVVBpUzJfOVk4QllpQXo5bGlNMEJ1OG1ITHJmNXhDeGJGeUZJMGtTUjM2amVkTWFSaXdrVTdxZFpCWkVvcTAxQXB3dERmVnpDRWlVcGU5cVgtc3Rzci1ETkpRc1BLLTVxbk5fa3pxZllxRDNxMWJFTTNSNEM5WS16MWdVV3VXX2xOdGo0QlIyeTlqOXdkcEtONUluZm4xYWhXRjY0dTRRZkNybkpCNzllU3FjdmFaOTFlQ2VWMUZ0cElHVmdvb052d1gyVFNsTFFKd2dIc3RZWVlYYjRCSlVaQXE3R2s4azF6Wnl5eVFhcEgyNkVvWmtycnFPNnhwRDl6cWtyWV9rTUpyWi1mQThxZkk0cm5qNVRnVUtTTXR4S1lLNDNIQjF4WkFBYnJWUWFDVi1WdXJHSGNCd05VWVJXS3VGWmpRVnFPemthdGw5S3pOcG4ya2dCb1FDQ0RWVXdzQ2lvNTM0c29kTDRpYlFRQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQS3hFVmVNeENFR1ptakdUZHJEMDJSc1J0bHlDZFltYUlWd0VxbUZoWkMzNzVNRnU2di1lVlF2M3NrRi1ReEJoNGJkY3FpUjlkSjR1Z1M0WG1mZlNJZzZ1MDZwVXUxTDBnNjIwdmRmaTF3XzF4b2J2UmNKMS1EV0wwa2pzaGJJdlczTjdYZE12S0cxWklKa0RXa1hQMnpGVFdZc2h2SXFoTnpSbC13VnFTZTR3N0paQ1NwUjczQ0JJNHR2d1M2OS1ZWXk1dmMxZV9xWC1GcXBPUlg0Z0RabXViZks3Y0dicnc4X0FyaEJBUkFtUGhMNXJNQ2VNSlNMVFZjanFsWThiMUNKVVFBQUl4R21XamFIWVNQTmRrT3l3NjJrM2l0SlVZSmFzNVFrSkFad2lIZl9NU1o0MTRsaXc1WTU5bTVCeWg5ck5xMU55NlE5UHNDSGR2Zkw2WDJhNU5DRVVUdjdXckgwbjVVSTl6blVocWZTR2JiUnQxadIBggNBVV95cUxQOVNiMG9iV3F0NmQyaGwwZVlPVVBpUzJfOVk4QllpQXo5bGlNMEJ1OG1ITHJmNXhDeGJGeUZJMGtTUjM2amVkTWFSaXdrVTdxZFpCWkVvcTAxQXB3dERmVnpDRWlVcGU5cVgtc3Rzci1ETkpRc1BLLTVxbk5fa3pxZllxRDNxMWJFTTNSNEM5WS16MWdVV3VXX2xOdGo0QlIyeTlqOXdkcEtONUluZm4xYWhXRjY0dTRRZkNybkpCNzllU3FjdmFaOTFlQ2VWMUZ0cElHVmdvb052d1gyVFNsTFFKd2dIc3RZWVlYYjRCSlVaQXE3R2s4azF6Wnl5eVFhcEgyNkVvWmtycnFPNnhwRDl6cWtyWV9rTUpyWi1mQThxZkk0cm5qNVRnVUtTTXR4S1lLNDNIQjF4WkFBYnJWUWFDVi1WdXJHSGNCd05VWVJXS3VGWmpRVnFPemthdGw5S3pOcG4ya2dCb1FDQ0RWVXdzQ2lvNTM0c29kTDRpYlFRQQ?oc=5",
+        "published": "2026-12-06T14:30:00+00:00",
+        "published_label": "Sun 06 Dec, 18:30",
+        "summary": "Taylor Townsend's tennis comeback as a mother: Financial struggles, career earnings, sponsorship challeng The Times of India",
+        "id": "269a64631f8f",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "personal athlete feature, no sponsorship deal",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
+      {
+        "section": "Wider Sports News",
         "source": "www.uaebarq.ae",
         "search": "Gulf sports business search",
         "lang": "en",
@@ -3618,6 +3641,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-06T09:25:07.454839+00:00"
+      },
+      {
+        "section": "Wider Sports News",
+        "source": "Gulf Times",
+        "search": "Gulf sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "‘The FIFA U-17 World Cup in Qatar provides a robust platform for the next generation of football stars to shine’ | Gulf Times",
+        "feed_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX08yT1psNjloeHlhZ09PWk1tU3ZWTHhrd211VkN0YmxvZXVRdFlYYkZfaTVueFZrd3B5Y3dXcjJrdXVEeFVYczczSUVFVUs1cWVyM25VRnE0c2NvUnExTk9XSHpoQy00X2sxMGtQY3JpX0gtRTY3cmdIbEtBbTJYS0Nfc2txcnF1T2VTUWZnTXBqbk8zRGJQQTU5OHJZekVXVDlmbWFIbThNckNaVnBjeUlkLTFFRDFmQUZ6ZHJsYkdzVXVBNHJtWk5NV1NrY2VGbjhRSkdhQUhNVEdiOEk5S1JOS21QUWlpQllBOURaYXA2TU9RbDExTndkTdIBgAJBVV95cUxQWGE5Tl82VkpTQ3ExYjFpVFdfaTJZWmVaOURNbENLN1pQdlU1VHgxcUkwZWZaTlB4SE1tRnJyVXRmTkpnZ0JBM3RDcVd6Z0paR2RBSkVLRDdDTWpZWEpkVGV6R0JMYzVaLXJFQmVxMzZBQzk5S3RiMXpLbU1jUlZlS2c3X1JCYnVoRjR6M1lBTUdzeUNES1N6UW5JRGxLNU03OXhFcUlvTW9ORjlOZmlLbWs3SFVXOTJYRkJxbGRIQ1M4RWRxdU0weGZBQ3Jrb2lXQkR6eVdfUVlybEZicEtGVzZ1ME1aRWN4T1luWWJvZUVxZDFqYzJYY0F5b0R3bkpt?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX08yT1psNjloeHlhZ09PWk1tU3ZWTHhrd211VkN0YmxvZXVRdFlYYkZfaTVueFZrd3B5Y3dXcjJrdXVEeFVYczczSUVFVUs1cWVyM25VRnE0c2NvUnExTk9XSHpoQy00X2sxMGtQY3JpX0gtRTY3cmdIbEtBbTJYS0Nfc2txcnF1T2VTUWZnTXBqbk8zRGJQQTU5OHJZekVXVDlmbWFIbThNckNaVnBjeUlkLTFFRDFmQUZ6ZHJsYkdzVXVBNHJtWk5NV1NrY2VGbjhRSkdhQUhNVEdiOEk5S1JOS21QUWlpQllBOURaYXA2TU9RbDExTndkTdIBgAJBVV95cUxQWGE5Tl82VkpTQ3ExYjFpVFdfaTJZWmVaOURNbENLN1pQdlU1VHgxcUkwZWZaTlB4SE1tRnJyVXRmTkpnZ0JBM3RDcVd6Z0paR2RBSkVLRDdDTWpZWEpkVGV6R0JMYzVaLXJFQmVxMzZBQzk5S3RiMXpLbU1jUlZlS2c3X1JCYnVoRjR6M1lBTUdzeUNES1N6UW5JRGxLNU03OXhFcUlvTW9ORjlOZmlLbWs3SFVXOTJYRkJxbGRIQ1M4RWRxdU0weGZBQ3Jrb2lXQkR6eVdfUVlybEZicEtGVzZ1ME1aRWN4T1luWWJvZUVxZDFqYzJYY0F5b0R3bkpt?oc=5",
+        "published": "2026-12-05T21:00:00+00:00",
+        "published_label": "Sun 06 Dec, 01:00",
+        "summary": "‘The FIFA U-17 World Cup in Qatar provides a robust platform for the next generation of football stars to shine’ | Gulf Times Gulf Times",
+        "id": "8a257665857c",
+        "bullets": [],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00",
+        "summary_attempts": 1,
+        "summary_status": "unavailable"
       },
       {
         "section": "Wider Sports News",
@@ -19815,32 +19861,55 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-23T09:40:32.482805+00:00"
-      },
+      }
+    ],
+    "Formula 1 & Motorsport": [
       {
-        "section": "Wider Sports News",
-        "source": "Qatar news agency",
-        "search": "Gulf sports business search",
+        "section": "Formula 1 & Motorsport",
+        "source": "E! News",
+        "search": "F1 search",
         "lang": "en",
         "kind": "gnews",
         "wide": true,
-        "title": "The10K Unveils Details of Inaugural Gewan Island Race, Aiming to Vastly Broaden Participation",
-        "feed_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN194VmdwSzJRY2JVX3VqNDU5cDlpWElKendsVnFpb0xtWDgwUE1yTjlVZTlMSUE3YWF4bGFRSnZMeWRqRHBFXzFiUThPSXhuVUxrekpvQmg5bEljcXVFRlh1MU13cDBNSHZnQTJ6UE1IVUVfV29KR0JDU05tY3BBVDlEdy1STGJzYmRXUjh4T0p3alJQZndNVU9nTmZGY1AzcGNtaFRWdk4yWkNyNy1vOXVoZGdObmRkdEhvay1XeGtWTkV2TkZxaDN5TWJkelZFVFFtRXNDRQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN194VmdwSzJRY2JVX3VqNDU5cDlpWElKendsVnFpb0xtWDgwUE1yTjlVZTlMSUE3YWF4bGFRSnZMeWRqRHBFXzFiUThPSXhuVUxrekpvQmg5bEljcXVFRlh1MU13cDBNSHZnQTJ6UE1IVUVfV29KR0JDU05tY3BBVDlEdy1STGJzYmRXUjh4T0p3alJQZndNVU9nTmZGY1AzcGNtaFRWdk4yWkNyNy1vOXVoZGdObmRkdEhvay1XeGtWTkV2TkZxaDN5TWJkelZFVFFtRXNDRQ?oc=5",
-        "published": "2026-11-22T14:30:27+00:00",
-        "published_label": "Sun 22 Nov, 18:30",
-        "summary": "The10K Unveils Details of Inaugural Gewan Island Race, Aiming to Vastly Broaden Participation Qatar news agency",
-        "id": "22de22a02f26",
+        "title": "Lewis Hamilton Proves His Bond With Kim Kardashian’s Kids Is Off to the Races During Sweet Moment",
+        "feed_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzRsTDQ1MWVxQ3N0RmRIQzlGd3Q2YmJqSXVXX3dHT0ZIX2w0b0Q1RkFxYVBZeDBtRGZiWVdRbW92UGlmb1cxWXVsY2k3MWd1THpSZ1MtNXlPZEpXRDkxYnVWZ3k4bFVERUNGMkIzaWZHWnFqYnU2Sk85WXRpaWZEQmxPVkdwcmpMMnZTTV9ESmd5VU9aOVVnUTQwaGZtTHQ1TExwVlc2dEMzN3dWRkE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzRsTDQ1MWVxQ3N0RmRIQzlGd3Q2YmJqSXVXX3dHT0ZIX2w0b0Q1RkFxYVBZeDBtRGZiWVdRbW92UGlmb1cxWXVsY2k3MWd1THpSZ1MtNXlPZEpXRDkxYnVWZ3k4bFVERUNGMkIzaWZHWnFqYnU2Sk85WXRpaWZEQmxPVkdwcmpMMnZTTV9ESmd5VU9aOVVnUTQwaGZtTHQ1TExwVlc2dEMzN3dWRkE?oc=5",
+        "published": "2026-12-06T14:18:00+00:00",
+        "published_label": "Sun 06 Dec, 18:18",
+        "summary": "Lewis Hamilton Proves His Bond With Kim Kardashian’s Kids Is Off to the Races During Sweet Moment E! News",
+        "id": "a03b260255a8",
         "bullets": [],
         "triaged": true,
         "priority": 5,
         "summary_status": "skipped",
-        "skip_reason": "small local race launch",
+        "skip_reason": "celebrity gossip",
         "is_article": true,
         "copy": "",
-        "first_seen": "2026-11-23T09:40:32.482805+00:00"
-      }
-    ],
-    "Formula 1 & Motorsport": [
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "Abu Dhabi GP watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "2026 Abu Dhabi Grand Prix: Antonelli, Hadjar and Verstappen fight for the lead on Lap 1",
+        "feed_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGF3YVA5UWJla1dlOVdUYXpEQXFOMWo1MEFiZWUtMGtHMFBjVS0xNnJhRkNCakdKTDBDN3h5VW1rMmxIZmhsc2NYeEdtTVltbWNMcF9nZy1QNnZna1BCbkNWZVZqVXZwbkFvZnpmZUp3ZjloYWJsem9aVFc0b29JNm9STVg3T2ZSSy1qWHlnUDU5bjFSU1lqSGx2VHd2Z1hKYWJvZXM1UUV6NkNRQ3BVM3pUWjNwLVUxUVBPN1NDbkpaM3FwM2l0b1FwREhpWjVkNjBkQTFB?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGF3YVA5UWJla1dlOVdUYXpEQXFOMWo1MEFiZWUtMGtHMFBjVS0xNnJhRkNCakdKTDBDN3h5VW1rMmxIZmhsc2NYeEdtTVltbWNMcF9nZy1QNnZna1BCbkNWZVZqVXZwbkFvZnpmZUp3ZjloYWJsem9aVFc0b29JNm9STVg3T2ZSSy1qWHlnUDU5bjFSU1lqSGx2VHd2Z1hKYWJvZXM1UUV6NkNRQ3BVM3pUWjNwLVUxUVBPN1NDbkpaM3FwM2l0b1FwREhpWjVkNjBkQTFB?oc=5",
+        "published": "2026-12-06T13:42:00+00:00",
+        "published_label": "Sun 06 Dec, 17:42",
+        "summary": "2026 Abu Dhabi Grand Prix: Antonelli, Hadjar and Verstappen fight for the lead on Lap 1 Formula 1",
+        "id": "3a0dc839af47",
+        "bullets": [],
+        "triaged": true,
+        "priority": 8,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
       {
         "section": "Formula 1 & Motorsport",
         "source": "Formula 1",
@@ -19861,6 +19930,29 @@
         "is_article": false,
         "copy": "",
         "first_seen": "2026-12-06T13:58:36.318512+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "Abu Dhabi GP watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Formula 2 Highlights: 2026 Yas Marina Feature Race",
+        "feed_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE5IX3ZVLURmRjV4OGtKaUhNS0llT0NEc1R5V2ZPVmVxRXI0THoydGRqMTBhMjJHWVBVdmJ0VThUSEZPRk8tRGxqNzlleDBsY25EckEwVS14d1cyZ09hQ19zNjg3clFkejQwcW1uWll4WkNKUmVfZ0NLb1hJWXp5YXo3T1c1R2JHUjBrOEpzUUhRcUhTcURmRm9ObDRzM01WR0VfWTVn?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE5IX3ZVLURmRjV4OGtKaUhNS0llT0NEc1R5V2ZPVmVxRXI0THoydGRqMTBhMjJHWVBVdmJ0VThUSEZPRk8tRGxqNzlleDBsY25EckEwVS14d1cyZ09hQ19zNjg3clFkejQwcW1uWll4WkNKUmVfZ0NLb1hJWXp5YXo3T1c1R2JHUjBrOEpzUUhRcUhTcURmRm9ObDRzM01WR0VfWTVn?oc=5",
+        "published": "2026-12-06T13:14:00+00:00",
+        "published_label": "Sun 06 Dec, 17:14",
+        "summary": "Formula 2 Highlights: 2026 Yas Marina Feature Race Formula 1",
+        "id": "b38981171789",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "highlights page",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -19979,6 +20071,29 @@
       },
       {
         "section": "Formula 1 & Motorsport",
+        "source": "Formula2",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "FEATURE RACE: Ugochukwu earns maiden F2 win as Dunne becomes 2026 Champion",
+        "feed_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObU5xV1pYMDZiYXgtM19pZzRGSHduVjhkelEteFlLSnhzUWlVUlZHaXdHakd5RldzWDJWSXF3XzcxQ2tWQWlDZ0VBbXAtZHNrMVlTcVZVeU9nS25BZ2hhSzhwcW9oMWVQdlBRNUJ3TE1YWkREc1d3cDFINC05WWE2ZU94WXRCV0xWX2ZCaE5mNXFsSFcxdjdsRF9GNUtuYXdSOU54dWxEWEEzamp1eWNhLUVXOUE0SFh5VGJSakE3WVphVUFfZkU2aUZxZDBZbm1JUUN4Sk5DM2FiUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObU5xV1pYMDZiYXgtM19pZzRGSHduVjhkelEteFlLSnhzUWlVUlZHaXdHakd5RldzWDJWSXF3XzcxQ2tWQWlDZ0VBbXAtZHNrMVlTcVZVeU9nS25BZ2hhSzhwcW9oMWVQdlBRNUJ3TE1YWkREc1d3cDFINC05WWE2ZU94WXRCV0xWX2ZCaE5mNXFsSFcxdjdsRF9GNUtuYXdSOU54dWxEWEEzamp1eWNhLUVXOUE0SFh5VGJSakE3WVphVUFfZkU2aUZxZDBZbm1JUUN4Sk5DM2FiUQ?oc=5",
+        "published": "2026-12-06T11:18:46+00:00",
+        "published_label": "Sun 06 Dec, 15:18",
+        "summary": "FEATURE RACE: Ugochukwu earns maiden F2 win as Dunne becomes 2026 Champion Formula2",
+        "id": "25ae478a1127",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
         "source": "Motorsport.com",
         "search": "Motorsport.com",
         "lang": "en",
@@ -20045,6 +20160,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-06T13:58:36.318512+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Post Register",
+        "search": "Abu Dhabi GP watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "F1 extends Abu Dhabi Grand Prix contract through 2040",
+        "feed_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOS0zbGI1ZTF4T2tkQ1l4UEc5cDBuLTVFYlNZZXVLU1VaN0RnRnpUNW5hWXM3S3BPeWFQRFVjYVM2SHA1a0djV0dsdGRISEJBWnctSktHTlpnY181NDB0b0FxMUpRQTlPcEYweWtLTUxQYkI4eVZCM0pIOXJKbERtRE04TW1Kck03UUNYYXBJWXJEM2JBbjZESWd4bGlmLU0tTkJQelNmU3RBODlvenJiRFJRZmY3dWpqQXo3QzNZcXJhWXpoazFUX1JJdWtRcS1FNmVOZjBn?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOS0zbGI1ZTF4T2tkQ1l4UEc5cDBuLTVFYlNZZXVLU1VaN0RnRnpUNW5hWXM3S3BPeWFQRFVjYVM2SHA1a0djV0dsdGRISEJBWnctSktHTlpnY181NDB0b0FxMUpRQTlPcEYweWtLTUxQYkI4eVZCM0pIOXJKbERtRE04TW1Kck03UUNYYXBJWXJEM2JBbjZESWd4bGlmLU0tTkJQelNmU3RBODlvenJiRFJRZmY3dWpqQXo3QzNZcXJhWXpoazFUX1JJdWtRcS1FNmVOZjBn?oc=5",
+        "published": "2026-12-06T10:53:22+00:00",
+        "published_label": "Sun 06 Dec, 14:53",
+        "summary": "F1 extends Abu Dhabi Grand Prix contract through 2040 Post Register",
+        "id": "d73a77fecd82",
+        "bullets": [],
+        "triaged": true,
+        "priority": 9,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -20136,6 +20274,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-06T10:55:49.900153+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Motorsport.com",
+        "search": "Motorsport.com",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+        "feed_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlc3c1ZEdTFoT0Vlb0d5di05dkY5Zm1tN1JCYzM2WXdTczR3dmVteVg2MDQzcVBXR0NjdHJlZWVjVThxMHNDS3FRb2ZhM3JvaUZBeUkyeWx0ay1OVmpfR3FjRUFHYTQ2MUpOeXZCMkViZVA5dkNkbkFQZkNteWhWdkt2enIxWXNFbU9WeDNISjBHUjZ6NENqZlhSTGxEV1dQU1RMRFN5ZVcyQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlc3c1ZEdTFoT0Vlb0d5di05dkY5Zm1tN1JCYzM2WXdTczR3dmVteVg2MDQzcVBXR0NjdHJlZWVjVThxMHNDS3FRb2ZhM3JvaUZBeUkyeWx0ay1OVmpfR3FjRUFHYTQ2MUpOeXZCMkViZVA5dkNkbkFQZkNteWhWdkt2enIxWXNFbU9WeDNISjBHUjZ6NENqZlhSTGxEV1dQU1RMRFN5ZVcyQQ?oc=5",
+        "published": "2026-12-06T10:28:50+00:00",
+        "published_label": "Sun 06 Dec, 14:28",
+        "summary": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season Motorsport.com",
+        "id": "60e0ba7b38c2",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "technical analysis, Mercedes not ADNOC-linked",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -20663,13 +20824,29 @@
         "published_label": "Sun 06 Dec, 02:00",
         "summary": "Sephora Gives F1 Academy its First 'Victory Lap' in NYC Sports Illustrated",
         "id": "322b8559e416",
-        "bullets": [],
+        "bullets": [
+          "Sephora, in its first global sports partnership, has staged \"Victory Lap\", the first end-of-season celebration in F1 Academy's four-year history, in New York City. The whole grid and most of the management team, including managing director Susie Wolff, travelled to the event. F1 Academy is not an FIA series, so it has no official prize-giving, and it had previously tacked its recognition onto the Autosport Awards.",
+          "Sephora Global CMO Deborah Yeh said the brand asked what the drivers and the sport needed before entering, and Wolff's answer was a celebration of their own. Sephora's activations include Paddock Club glam bars, livery on Natalia Granada's car and paddock fan activations. The partnership announcement drew twice Sephora's average social engagement. Yeh wants to reach fans beyond the track next year, and the US audience is expected to grow further when Cadillac joins F1 in 2027."
+        ],
         "triaged": true,
         "priority": 3,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Unbeknownst to many F1 fans who may have just started watching the all-woman series, F1 Academy isn't an FIA series. What does that mean? No prize giving. No prize money from the FIA. Left to build their culture from celebrations to rules on their own.\n\nWhen Sephora stepped in as a sponsor of F1 Academy this year, the possibilities were endless. According to Sephora's CMO Deborah Yeh, this sponsorship was a first for both F1 Academy and Sephora... so they entered the series asking two questions: 'What do the drivers need? What does the sport need?'",
-        "first_seen": "2026-12-06T09:25:07.454839+00:00"
+        "first_seen": "2026-12-06T09:25:07.454839+00:00",
+        "summary_status": "done",
+        "label": "MOTORSPORT",
+        "line": "[Sephora hosts F1 Academy's first Victory Lap] in New York, the series' first end-of-season celebration in four years.",
+        "angle": "Shows how a new brand built a multi-layered series partnership in year one, a useful benchmark for ADNOC's own motorsport and community activations.",
+        "activation": {
+          "title": "Sephora, F1 Academy Victory Lap",
+          "what": "Hosted the series' first driver celebration in New York, alongside Paddock Club glam bars, paddock activations and a Times Square billboard.",
+          "borrow": "Create a signature driver celebration around Abu Dhabi Grand Prix week."
+        },
+        "stat": {
+          "value": "2x",
+          "label": "Sephora's average social engagement from its F1 Academy announcement"
+        }
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -22895,6 +23072,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-05T09:43:23.813505+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Autosport",
+        "search": "Autosport",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
+        "feed_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWRHZWlrSnkyUmZUWHJsY3JHVDFBbVVDLWRNZkY2eUVPbHk0eXZLU1ZhUVpWQ0dweU9lTXBVamZfc3NFSUFXV1l5V1dkR0xPMzBES01qcW5MLTJsNUVtZzZURUZJRFdJakRIcmlWemZNTUtTY1RrcVF1dEdYRnNBNGMzVVZaOFVQZkJpRTFUOW43ckFTTFJDLWdTRURTbThONHpSU3I5amdPVVZuTDlxeURlekp0UQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWRHZWlrSnkyUmZUWHJsY3JHVDFBbVVDLWRNZkY2eUVPbHk0eXZLU1ZhUVpWQ0dweU9lTXBVamZfc3NFSUFXV1l5V1dkR0xPMzBES01qcW5MLTJsNUVtZzZURUZJRFdJakRIcmlWemZNTUtTY1RrcVF1dEdYRnNBNGMzVVZaOFVQZkJpRTFUOW43ckFTTFJDLWdTRURTbThONHpSU3I5amdPVVZuTDlxeURlekp0UQ?oc=5",
+        "published": "2026-12-04T16:46:36+00:00",
+        "published_label": "Fri 04 Dec, 20:46",
+        "summary": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice Autosport",
+        "id": "cc1197221152",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "minor technical detail from practice",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -43361,32 +43561,32 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-22T16:18:27.680076+00:00"
-      },
+      }
+    ],
+    "Cycling": [
       {
-        "section": "Formula 1 & Motorsport",
-        "source": "Autosport",
-        "search": "Autosport",
+        "section": "Cycling",
+        "source": "IDLprocycling.com",
+        "search": "Cycling search",
         "lang": "en",
         "kind": "gnews",
-        "wide": false,
-        "title": "MotoGP Portuguese GP: Marquez crowned 2026 champion as Bezzecchi wins tense race",
-        "feed_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnVtUFZwS2RGM25JYWhHNmR2VHJUb3E3RHhNU21PcmczMHFHUTRtNHZzQjljRnJlRjBTTlhSNDdCWVZNQUxQMmJSTG11Sm5Pa1I0M19Tanp5U29GNk1WZjRNa1cyRzFMbThqWEVPQUdONENMaWN5N2hkUzJpcWhLeTdkN0JJeG9rS2N6M3VIczlfOVpIQnBGMUpTOVF2elhqYVh5Sm1TX0FoQUdmLTNxSmk5QjVpMVhqbWRFaHcyYnp0LXdMQ3c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnVtUFZwS2RGM25JYWhHNmR2VHJUb3E3RHhNU21PcmczMHFHUTRtNHZzQjljRnJlRjBTTlhSNDdCWVZNQUxQMmJSTG11Sm5Pa1I0M19Tanp5U29GNk1WZjRNa1cyRzFMbThqWEVPQUdONENMaWN5N2hkUzJpcWhLeTdkN0JJeG9rS2N6M3VIczlfOVpIQnBGMUpTOVF2elhqYVh5Sm1TX0FoQUdmLTNxSmk5QjVpMVhqbWRFaHcyYnp0LXdMQ3c?oc=5",
-        "published": "2026-11-22T14:17:31+00:00",
-        "published_label": "Sun 22 Nov, 18:17",
-        "summary": "MotoGP Portuguese GP: Marquez crowned 2026 champion as Bezzecchi wins tense race Autosport",
-        "id": "64f222c4f553",
+        "wide": true,
+        "title": "Competitors wary of Demi Vollering's dominance",
+        "feed_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbmd0dGJZRnlhQ29ibEhmX0FjRWJxY1BEUmk5UFVCSl81TGp1R2FKYW9kVDlJS3VYZGhzU0dtN2ZvMnZNTlVUUG9yS2pzNlpzdk5MS3owSllQY2c1NnhVRkVBS1dvX3FkSlNhdkZ6ZGlETFJwQWsxT042d1BWeVhHNXhlcktHQmxVZzRaN2h0RjV1NzF4WUVCbXQ5RUpFVHlQNWgwVmRWS0FZLUZ0ZEUtSXZqZnBOQUQ3Q3BTdkhpNzYyUnFReUtBMXdncXFHaURw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbmd0dGJZRnlhQ29ibEhmX0FjRWJxY1BEUmk5UFVCSl81TGp1R2FKYW9kVDlJS3VYZGhzU0dtN2ZvMnZNTlVUUG9yS2pzNlpzdk5MS3owSllQY2c1NnhVRkVBS1dvX3FkSlNhdkZ6ZGlETFJwQWsxT042d1BWeVhHNXhlcktHQmxVZzRaN2h0RjV1NzF4WUVCbXQ5RUpFVHlQNWgwVmRWS0FZLUZ0ZEUtSXZqZnBOQUQ3Q3BTdkhpNzYyUnFReUtBMXdncXFHaURw?oc=5",
+        "published": "2026-12-06T14:26:00+00:00",
+        "published_label": "Sun 06 Dec, 18:26",
+        "summary": "Competitors wary of Demi Vollering's dominance IDLprocycling.com",
+        "id": "9b2ac77765bc",
         "bullets": [],
         "triaged": true,
         "priority": 5,
         "summary_status": "skipped",
-        "skip_reason": "MotoGP result, no UAE or commercial angle",
+        "skip_reason": "rider talking point, no new facts",
         "is_article": true,
         "copy": "",
-        "first_seen": "2026-11-24T11:33:42.822459+00:00"
-      }
-    ],
-    "Cycling": [
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
       {
         "section": "Cycling",
         "source": "CyclingUpToDate.com",
@@ -43964,6 +44164,29 @@
       },
       {
         "section": "Cycling",
+        "source": "The Observer",
+        "search": "UAE Team Emirates watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Riders need to feel pressure of night-time doping tests, says head of world cycling",
+        "feed_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWdOa29SejR4OURkVjlVUklORW1HZ3BIcFNZY0E3Y1JnU1pxZkQxMkZOWEV4Tkx1Q3VMR2d0YTJ2OFc2NmtIYWZNbDRMLUs4TmFRZjhuMW5mRVFTMi1uczUzU2hBQVFTSXlSVmRzVTByTHVzUlI5S3NndWkyVDB0a1ZEZjVKSHpYdjJuRENVRFJ4SHNlNTVPSHJGV2VTR0ppY0xLUzhZY1hsUmJOVDlJRkhQOW1acUw4NXZOdTJKRXlfZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWdOa29SejR4OURkVjlVUklORW1HZ3BIcFNZY0E3Y1JnU1pxZkQxMkZOWEV4Tkx1Q3VMR2d0YTJ2OFc2NmtIYWZNbDRMLUs4TmFRZjhuMW5mRVFTMi1uczUzU2hBQVFTSXlSVmRzVTByTHVzUlI5S3NndWkyVDB0a1ZEZjVKSHpYdjJuRENVRFJ4SHNlNTVPSHJGV2VTR0ppY0xLUzhZY1hsUmJOVDlJRkhQOW1acUw4NXZOdTJKRXlfZw?oc=5",
+        "published": "2026-12-05T08:57:20+00:00",
+        "published_label": "Sat 05 Dec, 12:57",
+        "summary": "Riders need to feel pressure of night-time doping tests, says head of world cycling The Observer",
+        "id": "d15f908112e6",
+        "bullets": [],
+        "triaged": true,
+        "priority": 3,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
+      {
+        "section": "Cycling",
         "source": "CyclingUpToDate.com",
         "search": "UAE Team Emirates watch",
         "lang": "en",
@@ -44187,6 +44410,29 @@
         "read_attempts": 1,
         "copy": "",
         "first_seen": "2026-12-06T09:25:07.454839+00:00"
+      },
+      {
+        "section": "Cycling",
+        "source": "Cyclingnews",
+        "search": "Cyclingnews",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "How one fan built the ‘Cycling Iceberg’ – an archive of the sport’s most obscure moments",
+        "feed_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMkdKcnpLcVcxM2tHUTNqWVVuQXRXTDNrekFlcFVkYnBwQUN5dGpaUG12S2xHRnV0WmZzLVozcUZSTnhHT1NvSldhVUhaelJnUWdHQVpqYjJWbXhuQTcxTFJlb0h5cldDUURQXzVaVzU1NGtyenZhMm40ZFlxNFE5bW1yTzFQUy12MGVON3JSVFNuZWs3MjFsaXV6amNSNjdUNkREY3JoOExGc2gwbF9JZUJvQ0lReV9XZ2ZjNGxpcE83ZU5SeHFNMW9Bdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMkdKcnpLcVcxM2tHUTNqWVVuQXRXTDNrekFlcFVkYnBwQUN5dGpaUG12S2xHRnV0WmZzLVozcUZSTnhHT1NvSldhVUhaelJnUWdHQVpqYjJWbXhuQTcxTFJlb0h5cldDUURQXzVaVzU1NGtyenZhMm40ZFlxNFE5bW1yTzFQUy12MGVON3JSVFNuZWs3MjFsaXV6amNSNjdUNkREY3JoOExGc2gwbF9JZUJvQ0lReV9XZ2ZjNGxpcE83ZU5SeHFNMW9Bdw?oc=5",
+        "published": "2026-12-04T17:21:01+00:00",
+        "published_label": "Fri 04 Dec, 21:21",
+        "summary": "How one fan built the ‘Cycling Iceberg’ – an archive of the sport’s most obscure moments Cyclingnews",
+        "id": "e66e158a6df5",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "cycling trivia feature, no commercial news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "Cycling",
@@ -52427,6 +52673,29 @@
     "UAE Pro League & GCC Football": [
       {
         "section": "UAE Pro League & GCC Football",
+        "source": "DAZN",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Soccer | Al Ittihad vs. Neom",
+        "feed_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFBuNE5ON1Awc0lXX3EtQUpnSm5zN2NVUkQyZXhadlVUWWNWMkxBd1IzVUpWaUVjQ0Z3OVBRQ09ERzgybkZPRUtmZXh6bHpPcHctdXNXUHUzZEVLcGs2TjltaFkzOG5MaWpMVlkxQzhITTlvUHZRSWNsY19aaDVpcTZrc1pYWTI0ekdtWjVrN05jbDlEUHZnM1V5VDR4Nmc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFBuNE5ON1Awc0lXX3EtQUpnSm5zN2NVUkQyZXhadlVUWWNWMkxBd1IzVUpWaUVjQ0Z3OVBRQ09ERzgybkZPRUtmZXh6bHpPcHctdXNXUHUzZEVLcGs2TjltaFkzOG5MaWpMVlkxQzhITTlvUHZRSWNsY19aaDVpcTZrc1pYWTI0ekdtWjVrN05jbDlEUHZnM1V5VDR4Nmc?oc=5",
+        "published": "2026-12-06T11:44:52+00:00",
+        "published_label": "Sun 06 Dec, 15:44",
+        "summary": "Soccer | Al Ittihad vs. Neom DAZN",
+        "id": "da5c7ab02505",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "match page, not news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
         "source": "懂球帝",
         "search": "GCC football search",
         "lang": "en",
@@ -52447,6 +52716,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-06T13:58:36.318512+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "懂球帝",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Port FC corners and cards stats 2021",
+        "feed_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tQlE4c3JlVUVMM2Z6V29NYmdDUXg3cDNWTTZ6cVFmdTdYampqal96cWRLT3JfQWVLb2l1RzRhc2t5X3o3djZoUFBHWV8zSWtmeUN0dFVfWmg1aTdwbmxEM0h3RnRpdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tQlE4c3JlVUVMM2Z6V29NYmdDUXg3cDNWTTZ6cVFmdTdYampqal96cWRLT3JfQWVLb2l1RzRhc2t5X3o3djZoUFBHWV8zSWtmeUN0dFVfWmg1aTdwbmxEM0h3RnRpdw?oc=5",
+        "published": "2026-12-06T10:05:16+00:00",
+        "published_label": "Sun 06 Dec, 14:05",
+        "summary": "Port FC corners and cards stats 2021 懂球帝",
+        "id": "148c6f2c2845",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "stats page, old, not relevant",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -52959,6 +53251,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-05T17:14:24.212397+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "YSscores",
+        "search": "Pro League watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Al-Dhafra vs Baniyas Lineups | UAE Pro League · 5 Dec 2026",
+        "feed_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40TC1zZ0txYVlmUDVuRUtvVkVyTDZjMVpkT2xBdWxkb2d4N0JlVlNHNUJzenBXSnZHVEpzQTNHUXpiaVA3c0lvMTF1SXVrMGdqQ095clFKemQ1NXBpcWxQT2JaeXpsckpqc05GUkZ6M2NUc2dOYXcxbw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40TC1zZ0txYVlmUDVuRUtvVkVyTDZjMVpkT2xBdWxkb2d4N0JlVlNHNUJzenBXSnZHVEpzQTNHUXpiaVA3c0lvMTF1SXVrMGdqQ095clFKemQ1NXBpcWxQT2JaeXpsckpqc05GUkZ6M2NUc2dOYXcxbw?oc=5",
+        "published": "2026-12-05T14:25:22+00:00",
+        "published_label": "Sat 05 Dec, 18:25",
+        "summary": "Al-Dhafra vs Baniyas Lineups | UAE Pro League · 5 Dec 2026 YSscores",
+        "id": "e889acd2be6a",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "match lineups",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-06T14:41:48.078164+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -64093,40 +64408,40 @@
       }
     ]
   },
-  "total": 2617,
+  "total": 2630,
   "edition": {
-    "drafted_at": "2026-12-06T14:00:09.828499+00:00",
+    "drafted_at": "2026-12-06T14:42:53.768362+00:00",
     "days": 14,
     "headline": [
-      "Hadjar claims pole.",
-      "The finale is next."
+      "Abu Dhabi is secured to 2040.",
+      "The finale is here."
     ],
     "stats": [
-      {
-        "value": "100",
-        "label": "free Abu Dhabi Grand Prix tickets from ADNOC",
-        "id": "9db67a958699"
-      },
       {
         "value": "2040",
         "label": "year Abu Dhabi's F1 hosting agreement now runs to",
         "id": "8a3b7a731ae9"
       },
       {
-        "value": "0.117s",
-        "label": "Hadjar's pole margin over Antonelli in Abu Dhabi",
-        "id": "40e9d8250d73"
+        "value": "100",
+        "label": "free tickets ADNOC is giving away for the Abu Dhabi",
+        "id": "9db67a958699"
       },
       {
         "value": "22",
         "label": "points: Al Wasl top the ADNOC Pro League",
         "id": "0cf1c985ae12"
+      },
+      {
+        "value": "15 Feb",
+        "label": "Pogačar's 2027 season opener at the UAE Tour",
+        "id": "3d3ee5e49fab"
       }
     ],
     "watch": {
       "id": "8a3b7a731ae9",
-      "lead": "Abu Dhabi Grand Prix is secured to 2040, with a new title partner from 2027.",
-      "text": "[Gulf News] reports L'Imad Holding becomes title partner from the 2027 season. ADNOC is founding partner of the race, so it should clarify how its own role and activation sit alongside the new title partner."
+      "lead": "The Abu Dhabi Grand Prix now runs to 2040, with a new title partner.",
+      "text": "[Gulf News] reports that L'Imad Holding becomes title partner from the 2027 season. As founding partner of the race, ADNOC should be ready to set out how its role sits alongside the new title partner."
     }
   }
 }
