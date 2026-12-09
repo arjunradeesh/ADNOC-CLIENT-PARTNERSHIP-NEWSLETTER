@@ -150,7 +150,7 @@
 <div class="wrap">
   <div class="howto" id="howto">
     <ol>
-      <li><span class="num">1</span><span><b>Pick stories.</b> On each story, choose where it goes: <b>60 seconds</b>, <b>Business</b>, <b>Activation</b>, <b>Watch this</b> or <b>Stat</b>. Claude has already drafted the text.</span></li>
+      <li><span class="num">1</span><span><b>Pick stories.</b> On each story, choose where it goes: <b>Did you know?</b>, <b>Business</b>, <b>Activation</b>, <b>Watch this</b> or <b>Stat</b>. Claude has already drafted the text.</span></li>
       <li><span class="num">2</span><span><b>Edit &amp; preview.</b> Check Claude's headline and stats, rewrite anything, and update On the radar. The preview is exactly what will paste.</span></li>
       <li><span class="num">3</span><span><b>Copy newsletter.</b> Paste into a new email. Your edition is saved in this browser until you click <b>Start new edition</b>.</span></li>
     </ol>
@@ -179,13 +179,13 @@
     </main>
     <aside class="side">
       <h2>This edition</h2>
-      <div class="rowc"><span>The week in 60 seconds</span><b id="cWeek">0</b></div>
+      <div class="rowc"><span>Did you know?</span><b id="cWeek">0</b></div>
       <div class="rowc"><span>The business of sport</span><b id="cBiz">0/3</b></div>
       <div class="rowc"><span>Activations worth stealing</span><b id="cActs">0/3</b></div>
       <div class="rowc"><span>Watch this</span><b id="cWatch">–</b></div>
       <div class="rowc"><span>Stat boxes</span><b id="cStats">0/4</b></div>
       <button class="btn" id="goEdit">Edit &amp; preview →</button>
-      <p>Aim for 5–7 rows in 60 seconds, 2–3 business stories, 3 activations and one Watch this.</p>
+      <p>Aim for 5–7 rows in Did you know?, 2–3 business stories, 3 activations and one Watch this.</p>
     </aside>
   </div>
 
@@ -349,7 +349,7 @@ function card(s){
     ${extras.length ? `<div class="extras">${extras.join('')}</div>` : ''}
     ${ready ? `<details><summary>Full summary</summary><ul>${s.bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></details>` : ''}
     <div class="acts">
-      <button data-a="week" class="${inWeek(s.id)?'on':''}">${inWeek(s.id)?'✓':'+'} 60 seconds</button>
+      <button data-a="week" class="${inWeek(s.id)?'on':''}">${inWeek(s.id)?'✓':'+'} Did you know?</button>
       <button data-a="biz" class="${inBiz(s.id)?'on':''}">${inBiz(s.id)?'✓':'+'} Business</button>
       <button data-a="act" class="${inActs(s.id)?'on':''}">${inActs(s.id)?'✓':'+'} Activation</button>
       <button data-a="watch" class="${isWatch(s.id)?'on':''}">${isWatch(s.id)?'✓':'★'} Watch this</button>
@@ -435,11 +435,11 @@ function renderEditor(){
   } else h += `<p class="empty">Pick one story with ★ Watch this.</p>`;
   h += `</div>`;
 
-  h += `<div class="panel"><h3>The week in 60 seconds</h3>
+  h += `<div class="panel"><h3>Did you know?</h3>
     <p class="help">Lines with the same label share a row. [Square brackets] mark the linked words.</p>`;
   h += ed.week.length ? ed.week.map((w,i)=>`<div class="item">${itemTop('week',i,w.id)}
       <div class="grid2" style="grid-template-columns:130px 1fr">${field('Label', w.label, `week.${i}.label`)}${field('Line', w.line, `week.${i}.line`, true)}</div></div>`).join('')
-    : `<p class="empty">Add stories with + 60 seconds.</p>`;
+    : `<p class="empty">Add stories with + Did you know?.</p>`;
   h += `</div>`;
 
   h += `<div class="panel"><h3>The business of sport</h3>
@@ -559,7 +559,7 @@ function buildEmail(){
       </td></tr></table></td></tr>`;
   }
 
-  // the week in 60 seconds (rows grouped by label, in order)
+  // did you know? (rows grouped by label, in order)
   if(ed.week.length){
     const rows = [];
     for(const w of ed.week){
@@ -567,7 +567,7 @@ function buildEmail(){
       let r = rows.find(x=>x.label===lab); if(!r) rows.push(r = {label:lab, parts:[]});
       r.parts.push(linked(w.line, byId.get(w.id), C.blue));
     }
-    o += h2('The week in 60 seconds');
+    o += h2('Did you know?');
     o += `<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FFFFFF;border:1px solid ${C.line};border-radius:12px">
       ${rows.map((r,i)=>`<tr>
         <td width="120" valign="top" style="padding:16px 10px 16px 20px;${i?`border-top:1px solid ${C.line};`:''}font-family:${HEAD};font-size:15px;font-weight:800;color:${C.blue};text-transform:uppercase;letter-spacing:.3px">${esc(r.label)}</td>
@@ -637,7 +637,7 @@ function buildText(){
   ed.stats.filter(x=>x&&x.value).forEach(x=>lines.push(`${x.value}  ${x.label}`));
   const plain = (t,s)=> (t||'').replace(/\[|\]/g,'') + (s ? ` (${s.link})` : '');
   if(ed.watch) lines.push('', 'WATCH THIS', `${ed.watch.lead} ${plain(ed.watch.text, byId.get(ed.watch.id))}`);
-  if(ed.week.length){ lines.push('', 'THE WEEK IN 60 SECONDS'); ed.week.forEach(w=>lines.push(`${w.label}: ${plain(w.line, byId.get(w.id))}`)); }
+  if(ed.week.length){ lines.push('', 'DID YOU KNOW?'); ed.week.forEach(w=>lines.push(`${w.label}: ${plain(w.line, byId.get(w.id))}`)); }
   if((ed.biz||[]).length){ lines.push('', 'THE BUSINESS OF SPORT'); ed.biz.forEach(x=>lines.push(`${x.figure ? x.figure+'  ' : ''}${x.head}: ${x.line} Why it matters: ${x.why} (${(byId.get(x.id)||{}).link||''})`)); }
   if(ed.acts.length){ lines.push('', 'ACTIVATIONS WORTH STEALING'); ed.acts.forEach(a=>lines.push(`${a.title}: ${a.what} Borrow: ${a.borrow}`)); }
   const r = (ed.radar||[]).filter(x=>x.event); if(r.length){ lines.push('', 'ON THE RADAR'); r.forEach(x=>lines.push(`${x.dates}  ${x.event}`)); }
@@ -650,7 +650,7 @@ async function copyNewsletter(){
   const missing = [];
   if(!ed.headline[0]) missing.push('headline');
   if(!ed.watch) missing.push('Watch this');
-  if(!ed.week.length) missing.push('60 seconds');
+  if(!ed.week.length) missing.push('Did you know?');
   try{
     await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([text],{type:'text/plain'})})]);
     toast(missing.length ? `Copied. Still empty: ${missing.join(', ')}` : 'Copied. Paste it into a new email.');

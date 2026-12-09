@@ -76,11 +76,11 @@ bullets, Claude drafts these for every story it summarises. They are first draft
 the team edits them on the page before sending.
 
 - **label:** one to three words in capitals naming the topic, used as the row label
-  in "The week in 60 seconds". Prefer these: PRO LEAGUE, GCC FOOTBALL, F1, F1 BUSINESS,
+  in "Did you know?". Prefer these: PRO LEAGUE, GCC FOOTBALL, F1, F1 BUSINESS,
   MOTORSPORT, CYCLING, RUNNING, GOLF, SPORTS BUSINESS, COMPETITORS, ADNOC. Use another
   short label only if none fit.
 - **line:** one sentence, 25 words at most, that gives the whole story at a glance for
-  "The week in 60 seconds". Lead with the fact and keep the key number or date,
+  "Did you know?". Lead with the fact and keep the key number or date,
   Put [square brackets] around the three to six words that should link to the article,
   e.g. "[Al Jazira beat Al Wasl 2-1] to go top of the ADNOC Pro League on 17 points."
 - **angle:** one sentence, 30 words at most, on what the story means for ADNOC or
