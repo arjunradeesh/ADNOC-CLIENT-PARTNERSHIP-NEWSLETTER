@@ -180,7 +180,7 @@
     <aside class="side">
       <h2>This edition</h2>
       <div class="rowc"><span>The week in 60 seconds</span><b id="cWeek">0</b></div>
-      <div class="rowc"><span>The business end</span><b id="cBiz">0/3</b></div>
+      <div class="rowc"><span>The business of sport</span><b id="cBiz">0/3</b></div>
       <div class="rowc"><span>Activations worth stealing</span><b id="cActs">0/3</b></div>
       <div class="rowc"><span>Watch this</span><b id="cWatch">–</b></div>
       <div class="rowc"><span>Stat boxes</span><b id="cStats">0/4</b></div>
@@ -273,7 +273,7 @@ function timeAgo(ts){
 }
 const isOff = s => s.summary_status === 'skipped';
 const lineOf = s => s.line || ((s.bullets||[])[0]||'').split(/(?<=\.)\s/)[0] || '';
-const labelOf = s => s.label || ({'ADNOC & Partner News':'ADNOC','Competitor News':'COMPETITORS','Wider Sports News':'SPORTS BUSINESS',
+const labelOf = s => s.label || ({'ADNOC & Partner News':'ADNOC','Competitor News':'COMPETITORS','Business of Sport':'SPORTS BUSINESS','Wider Sports News':'SPORTS BUSINESS',
   'Formula 1 & Motorsport':'F1','Cycling':'CYCLING','UAE Pro League & GCC Football':'PRO LEAGUE','Running & Endurance':'RUNNING'}[s.section] || 'NEWS');
 
 /* ---------- PICK tab ---------- */
@@ -367,7 +367,7 @@ function toggle(kind, s){
     ed.biz = ed.biz || [];
     if(inBiz(id)) ed.biz = ed.biz.filter(x=>x.id!==id);
     else{
-      if(ed.biz.length >= MAX_BIZ) return toast(`The business end holds ${MAX_BIZ} stories. Remove one first.`);
+      if(ed.biz.length >= MAX_BIZ) return toast(`The business of sport holds ${MAX_BIZ} stories. Remove one first.`);
       ed.biz.push({id, figure:(s.stat||{}).value||'', head:s.title, line:lineOf(s).replace(/\[|\]/g,''), why:s.angle||''});
     }
   }else if(kind==='act'){
@@ -442,7 +442,7 @@ function renderEditor(){
     : `<p class="empty">Add stories with + 60 seconds.</p>`;
   h += `</div>`;
 
-  h += `<div class="panel"><h3>The business end</h3>
+  h += `<div class="panel"><h3>The business of sport</h3>
     <p class="help">Up to three sports-business deals. The figure is the big number on the left (leave it empty if there isn't one).</p>`;
   h += (ed.biz||[]).length ? ed.biz.map((x,i)=>`<div class="item">${itemTop('biz',i,x.id)}
       <div class="grid2">${field('Figure', x.figure, `biz.${i}.figure`)}${field('Headline', x.head, `biz.${i}.head`)}</div>
@@ -575,10 +575,10 @@ function buildEmail(){
       </tr>`).join('')}</table></td></tr>`;
   }
 
-  // the business end
+  // the business of sport
   const biz = (ed.biz||[]).filter(x=>x.head||x.line);
   if(biz.length){
-    o += h2('The business end');
+    o += h2('The business of sport');
     o += `<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FFFFFF;border:1px solid ${C.line};border-radius:12px">
       ${biz.map((x,i)=>{ const s = byId.get(x.id); const top = i ? `border-top:1px solid ${C.line};` : '';
         return `<tr>
@@ -638,7 +638,7 @@ function buildText(){
   const plain = (t,s)=> (t||'').replace(/\[|\]/g,'') + (s ? ` (${s.link})` : '');
   if(ed.watch) lines.push('', 'WATCH THIS', `${ed.watch.lead} ${plain(ed.watch.text, byId.get(ed.watch.id))}`);
   if(ed.week.length){ lines.push('', 'THE WEEK IN 60 SECONDS'); ed.week.forEach(w=>lines.push(`${w.label}: ${plain(w.line, byId.get(w.id))}`)); }
-  if((ed.biz||[]).length){ lines.push('', 'THE BUSINESS END'); ed.biz.forEach(x=>lines.push(`${x.figure ? x.figure+'  ' : ''}${x.head}: ${x.line} Why it matters: ${x.why} (${(byId.get(x.id)||{}).link||''})`)); }
+  if((ed.biz||[]).length){ lines.push('', 'THE BUSINESS OF SPORT'); ed.biz.forEach(x=>lines.push(`${x.figure ? x.figure+'  ' : ''}${x.head}: ${x.line} Why it matters: ${x.why} (${(byId.get(x.id)||{}).link||''})`)); }
   if(ed.acts.length){ lines.push('', 'ACTIVATIONS WORTH STEALING'); ed.acts.forEach(a=>lines.push(`${a.title}: ${a.what} Borrow: ${a.borrow}`)); }
   const r = (ed.radar||[]).filter(x=>x.event); if(r.length){ lines.push('', 'ON THE RADAR'); r.forEach(x=>lines.push(`${x.dates}  ${x.event}`)); }
   return lines.join('\n');

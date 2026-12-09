@@ -24,7 +24,7 @@ Section names must match EDITORIAL_GUIDE.md and SUMMARY_STYLE.md exactly.
 SECTION_ORDER = [
     "ADNOC & Partner News",
     "Competitor News",
-    "Wider Sports News",
+    "Business of Sport",
     "Formula 1 & Motorsport",
     "Cycling",
     "UAE Pro League & GCC Football",
@@ -32,7 +32,7 @@ SECTION_ORDER = [
 ]
 
 # Sections that have been renamed or merged, so older saved stories move across.
-SECTION_RENAMES = {}
+SECTION_RENAMES = {"Wider Sports News": "Business of Sport"}
 
 # How many hours back each run collects. Runs are daily; the archive keeps
 # KEEP_DAYS (14, set in the workflow) so a bi-weekly edition has the full fortnight.
@@ -41,17 +41,31 @@ DEFAULT_WINDOW_HOURS = 48
 ADNOC_NAMES = ["ADNOC", "Adnoc", "XRG", "أدنوك"]
 
 SOURCES = [
-    # ---- Wider Sports News: trade press ----
-    {"section": "Wider Sports News", "name": "Sportcal",       "kind": "gnews",  "query": "site:sportcal.com"},
-    {"section": "Wider Sports News", "name": "SportsPro",      "kind": "direct", "url": "https://www.sportspro.com/feed/"},
-    {"section": "Wider Sports News", "name": "Sport Industry", "kind": "direct", "url": "https://sportindustry.co.uk/feed/"},
-    {"section": "Wider Sports News", "name": "SportBusiness",  "kind": "direct", "url": "https://www.sportbusiness.com/feed/"},
+    # ---- Business of Sport: trade press ----
+    {"section": "Business of Sport", "name": "Sportcal",       "kind": "gnews",  "query": "site:sportcal.com"},
+    {"section": "Business of Sport", "name": "SportsPro",      "kind": "direct", "url": "https://www.sportspro.com/feed/"},
+    {"section": "Business of Sport", "name": "Sport Industry", "kind": "direct", "url": "https://sportindustry.co.uk/feed/"},
+    {"section": "Business of Sport", "name": "SportBusiness",  "kind": "direct", "url": "https://www.sportbusiness.com/feed/"},
 
-    # ---- Wider Sports News: Gulf outlets ----
-    {"section": "Wider Sports News", "name": "The National",   "kind": "gnews", "max": 10,
+    # ---- Business of Sport: Gulf outlets ----
+    {"section": "Business of Sport", "name": "The National",   "kind": "gnews", "max": 10,
      "query": "site:thenationalnews.com/sport (sponsorship OR partnership OR deal OR rights OR hosting)"},
-    {"section": "Wider Sports News", "name": "Arab News",      "kind": "gnews", "max": 8,
+    {"section": "Business of Sport", "name": "Arab News",      "kind": "gnews", "max": 8,
      "query": "site:arabnews.com/sport (sponsorship OR partnership OR deal OR rights OR hosting)"},
+
+    # ---- Business of Sport: Gulf business press ----
+    # The money side of sport often runs here first (hosting contracts, title sponsors,
+    # hospitality, tourism impact, investment), not in the sports pages.
+    {"section": "Business of Sport", "name": "Arabian Business", "kind": "gnews", "max": 10,
+     "query": "site:arabianbusiness.com (sport OR sports OR F1 OR \"Formula 1\" OR \"Grand Prix\" OR football OR golf OR tennis OR marathon OR cycling)"},
+    {"section": "Business of Sport", "name": "Gulf Business", "kind": "gnews", "max": 10,
+     "query": "site:gulfbusiness.com (sport OR sports OR F1 OR \"Formula 1\" OR \"Grand Prix\" OR football OR golf OR tennis OR marathon OR cycling)"},
+    {"section": "Business of Sport", "name": "Zawya", "kind": "gnews", "max": 10,
+     "query": "site:zawya.com (sport OR sports OR F1 OR \"Grand Prix\" OR football OR golf OR marathon) (sponsor OR partnership OR deal OR hosting OR investment)"},
+    {"section": "Business of Sport", "name": "Forbes Middle East", "kind": "gnews", "max": 8,
+     "query": "site:forbesmiddleeast.com (sport OR sports OR F1 OR \"Grand Prix\" OR football OR golf)"},
+    {"section": "Business of Sport", "name": "AGBI", "kind": "gnews", "max": 8,
+     "query": "site:agbi.com (sport OR sports OR F1 OR \"Grand Prix\" OR football OR golf)"},
 
     # ---- Formula 1 & Motorsport ----
     {"section": "Formula 1 & Motorsport", "name": "BBC Sport",    "kind": "direct", "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml"},
@@ -102,12 +116,16 @@ SOURCES = [
     # ---- Wider Google searches per section ------------------------------------
     # Broad searches to catch what the fixed sources miss. They bring in noise too,
     # so Claude checks every headline against EDITORIAL_GUIDE.md before summarising.
-    {"section": "Wider Sports News", "name": "Sports business search", "kind": "gnews", "max": 15, "wide": True,
+    {"section": "Business of Sport", "name": "Sports business search", "kind": "gnews", "max": 15, "wide": True,
      "query": '(sport OR sports) (sponsorship OR "media rights" OR "broadcast rights" OR "naming rights" '
               'OR "commercial partner" OR "title partner") when:1d'},
-    {"section": "Wider Sports News", "name": "Gulf sports business search", "kind": "gnews", "max": 12, "wide": True,
+    {"section": "Business of Sport", "name": "Gulf sports business search", "kind": "gnews", "max": 12, "wide": True,
      "query": '(UAE OR "Abu Dhabi" OR Dubai OR Saudi OR Qatar) sport (sponsorship OR partnership '
               'OR "naming rights" OR hosting) when:2d'},
+    {"section": "Business of Sport", "name": "Event economics search", "kind": "gnews", "max": 12, "wide": True,
+     "query": '("Grand Prix" OR F1 OR marathon OR tournament OR "sporting event") (hospitality OR tourism '
+              'OR "economic impact" OR "hosting contract" OR "hosting deal" OR "title sponsor" OR "title partner" '
+              'OR investment) (UAE OR "Abu Dhabi" OR Dubai OR Saudi OR Qatar OR Gulf) when:2d'},
     {"section": "Formula 1 & Motorsport", "name": "F1 search", "kind": "gnews", "max": 15, "wide": True,
      "query": '"Formula 1" OR F1 (team OR driver OR "Grand Prix") when:1d'},
     {"section": "Cycling", "name": "Cycling search", "kind": "gnews", "max": 12, "wide": True,
