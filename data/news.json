@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T18:30:15.957526+00:00",
-  "generated_label": "Wednesday 09 December 2026, 22:30 GST",
+  "generated_at": "2026-12-09T19:28:11.240253+00:00",
+  "generated_label": "Wednesday 09 December 2026, 23:28 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -58,6 +58,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-09T18:30:15.957526+00:00"
+      },
+      {
+        "section": "ADNOC & Partner News",
+        "source": "Deccan Chronicle",
+        "search": "ADNOC watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Lanxess, ADNOC Expand Voyager into Aviation, Data Centres and Specialty Markets",
+        "feed_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPN1d4ZEZNUEdUcDF6U0M4YXMwSC1LNzB6N3Z0SHpYOHpQYUVkM3FqRV9sYmllYjRoY3VJQ1BJUlczbDdIYmZFMWVPaElPYUVnbkkzOFJ5amp2a3o0aTR5REY1TDh2ei12TVo2NHBIVmxzdWQ3Yl9OcTVLZzl2dW5fVTkzc0h3QzMzUUhNWno5ckJoRnR4OF9LZGhYc0JydjRKZVh4ZHBudXB2VHpWVHdFcHRZRGpmQ3hETllLY095LVpFM3FnakpISXI5NF9yamd3VVd2RW1IaG9DZzlTc2pBdjJfeTEwcjBfcnFuOEZwM3hVcFhkZzg5M0xMUTBlc2RVaGhKYkV0Z9IBhwJBVV95cUxPN1d4ZEZNUEdUcDF6U0M4YXMwSC1LNzB6N3Z0SHpYOHpQYUVkM3FqRV9sYmllYjRoY3VJQ1BJUlczbDdIYmZFMWVPaElPYUVnbkkzOFJ5amp2a3o0aTR5REY1TDh2ei12TVo2NHBIVmxzdWQ3Yl9OcTVLZzl2dW5fVTkzc0h3QzMzUUhNWno5ckJoRnR4OF9LZGhYc0JydjRKZVh4ZHBudXB2VHpWVHdFcHRZRGpmQ3hETllLY095LVpFM3FnakpISXI5NF9yamd3VVd2RW1IaG9DZzlTc2pBdjJfeTEwcjBfcnFuOEZwM3hVcFhkZzg5M0xMUTBlc2RVaGhKYkV0Zw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPN1d4ZEZNUEdUcDF6U0M4YXMwSC1LNzB6N3Z0SHpYOHpQYUVkM3FqRV9sYmllYjRoY3VJQ1BJUlczbDdIYmZFMWVPaElPYUVnbkkzOFJ5amp2a3o0aTR5REY1TDh2ei12TVo2NHBIVmxzdWQ3Yl9OcTVLZzl2dW5fVTkzc0h3QzMzUUhNWno5ckJoRnR4OF9LZGhYc0JydjRKZVh4ZHBudXB2VHpWVHdFcHRZRGpmQ3hETllLY095LVpFM3FnakpISXI5NF9yamd3VVd2RW1IaG9DZzlTc2pBdjJfeTEwcjBfcnFuOEZwM3hVcFhkZzg5M0xMUTBlc2RVaGhKYkV0Z9IBhwJBVV95cUxPN1d4ZEZNUEdUcDF6U0M4YXMwSC1LNzB6N3Z0SHpYOHpQYUVkM3FqRV9sYmllYjRoY3VJQ1BJUlczbDdIYmZFMWVPaElPYUVnbkkzOFJ5amp2a3o0aTR5REY1TDh2ei12TVo2NHBIVmxzdWQ3Yl9OcTVLZzl2dW5fVTkzc0h3QzMzUUhNWno5ckJoRnR4OF9LZGhYc0JydjRKZVh4ZHBudXB2VHpWVHdFcHRZRGpmQ3hETllLY095LVpFM3FnakpISXI5NF9yamd3VVd2RW1IaG9DZzlTc2pBdjJfeTEwcjBfcnFuOEZwM3hVcFhkZzg5M0xMUTBlc2RVaGhKYkV0Zw?oc=5",
+        "published": "2026-12-09T16:31:20+00:00",
+        "published_label": "Wed 09 Dec, 20:31",
+        "summary": "Lanxess, ADNOC Expand Voyager into Aviation, Data Centres and Specialty Markets Deccan Chronicle",
+        "id": "4aa893fa4c5d",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "ADNOC corporate and industrial deal, not sport",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "ADNOC & Partner News",
@@ -137,6 +160,29 @@
           "value": "78",
           "label": "victories for UAE Team Emirates-XRG in 2026"
         }
+      },
+      {
+        "section": "ADNOC & Partner News",
+        "source": "وكالة Mea News",
+        "search": "ADNOC watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "قرية ماراثون أدنوك أبوظبي تستقبل الجمهور حتى 11 ديسمبر استعداداً للنسخة الثامنة السبت",
+        "feed_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjVFYW0ydmJka3VySXh2bmFiYzk1ZllhV0llRWFZbE1XMGNERjczSkljTFJSaHNVYnhlSWFpWjQtY1BnaHlodlV5UkpUdzhNOUtOSVBma0NZMmxWTUlNZThHN2pMZmliVjVPcHhqeTJKWEo3N2Y1bHVQVkVTcVc2akFKekh0YmZBNDh2bkNUT3VUb3pkQnpTTGZR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjVFYW0ydmJka3VySXh2bmFiYzk1ZllhV0llRWFZbE1XMGNERjczSkljTFJSaHNVYnhlSWFpWjQtY1BnaHlodlV5UkpUdzhNOUtOSVBma0NZMmxWTUlNZThHN2pMZmliVjVPcHhqeTJKWEo3N2Y1bHVQVkVTcVc2akFKekh0YmZBNDh2bkNUT3VUb3pkQnpTTGZR?oc=5",
+        "published": "2026-12-09T11:42:55+00:00",
+        "published_label": "Wed 09 Dec, 15:42",
+        "summary": "قرية ماراثون أدنوك أبوظبي تستقبل الجمهور حتى 11 ديسمبر استعداداً للنسخة الثامنة السبت وكالة Mea News",
+        "id": "488b0fc85a75",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "ADNOC & Partner News",
@@ -4102,6 +4148,29 @@
     "Business of Sport": [
       {
         "section": "Business of Sport",
+        "source": "Wealth Management",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "8 RIA Sports Sponsorship Deals From Stadiums to Athletes",
+        "feed_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3RmXzJReWhwdDZJeTh2NnBWeUhROE5aNzVSZnZGRUplNjBBelh6YXFtSUVuTmxoRUJYZTV4bnV2QWo4LUFUb251allHQzZyMERwTi1Edkd1UmFvMTdoVFRGUUZ6eVA2dXNVdmxad1ZVTnI3SVRiLUtnWEtXYW5xTHRTZVNFcVhJYU9uUVdRZThKTDFURDNnSEJKUTk?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3RmXzJReWhwdDZJeTh2NnBWeUhROE5aNzVSZnZGRUplNjBBelh6YXFtSUVuTmxoRUJYZTV4bnV2QWo4LUFUb251allHQzZyMERwTi1Edkd1UmFvMTdoVFRGUUZ6eVA2dXNVdmxad1ZVTnI3SVRiLUtnWEtXYW5xTHRTZVNFcVhJYU9uUVdRZThKTDFURDNnSEJKUTk?oc=5",
+        "published": "2026-12-09T18:59:34+00:00",
+        "published_label": "Wed 09 Dec, 22:59",
+        "summary": "8 RIA Sports Sponsorship Deals From Stadiums to Athletes Wealth Management",
+        "id": "81f9ccd4a02e",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "listicle of financial-adviser sponsorships, low relevance",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
+      },
+      {
+        "section": "Business of Sport",
         "source": "Media Play News",
         "search": "Sports business search",
         "lang": "en",
@@ -4235,6 +4304,29 @@
         "read_attempts": 1,
         "copy": "The Professional Darts Corporation (PDC) has announced a long-term partnership with multinational events and ticketing company Live Nation to launch a new competition in North America next year.\n\nThe North American Premier League will debut with six live events taking place in the United States between August and October 2027. Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
         "first_seen": "2026-12-09T18:30:15.957526+00:00"
+      },
+      {
+        "section": "Business of Sport",
+        "source": "NewsBreak: Local News & Alerts",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Veteran Journalist Expresses Disbelief Over Carson Hocevar’s Sold-Out Sponsorship Deal",
+        "feed_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOG92aVFKTXZqUGFkNDhsaEJac3lRbkQ4LXp3NGZJU0k0V1FVd1RIYVd6NVFHWkk5cUFyRG1ZQlh1M016cHFPWVBFWTV4MkNuanl2QmJNcDhoLWRoUHJzYjRaMXZvVThNTDJraV9YZU1vcmlmVDdHdERHWXBzZXR1M2dmY1NOclJMcF9KbTdORXR3SVNIYjZUeXN2X295ck5Pam9Nb1M5UzhGNURhd2hMZUlrSWZCQ1YyaTFoT2VSR2tIeGpzNWhod2E4TmFfYkplU3AxVHo4dnpkcEM4cDFZWG1zUWxGMTNnYUJr?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOG92aVFKTXZqUGFkNDhsaEJac3lRbkQ4LXp3NGZJU0k0V1FVd1RIYVd6NVFHWkk5cUFyRG1ZQlh1M016cHFPWVBFWTV4MkNuanl2QmJNcDhoLWRoUHJzYjRaMXZvVThNTDJraV9YZU1vcmlmVDdHdERHWXBzZXR1M2dmY1NOclJMcF9KbTdORXR3SVNIYjZUeXN2X295ck5Pam9Nb1M5UzhGNURhd2hMZUlrSWZCQ1YyaTFoT2VSR2tIeGpzNWhod2E4TmFfYkplU3AxVHo4dnpkcEM4cDFZWG1zUWxGMTNnYUJr?oc=5",
+        "published": "2026-12-09T15:50:04+00:00",
+        "published_label": "Wed 09 Dec, 19:50",
+        "summary": "Veteran Journalist Expresses Disbelief Over Carson Hocevar’s Sold-Out Sponsorship Deal NewsBreak: Local News & Alerts",
+        "id": "0a96f9457dfb",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "opinion-style piece on a NASCAR driver deal",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "Business of Sport",
@@ -20761,6 +20853,29 @@
       },
       {
         "section": "Formula 1 & Motorsport",
+        "source": "Yahoo Sports",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Sebastian Vettel’s Fastest Penalty Ever, and Other Unbreakable Formula 1 Records",
+        "feed_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNam5ISWNPU1RfZTIxSzNPMDlsVnJvd051N2Jjb3dmTXR5eFdlbGZ3ODFRQTh1ZFY4Yy1nVGd1OXNSdXNhcmVOWUY3aTFaS0MzZ2xKdmhua2pEU1pwN0lpa1BhS1hBRkFxeXl5QUFpRXVleWxjS0loT1R3LUVqdWp4eVB3RjgzcDZselJZM2NyRjVrdW8?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNam5ISWNPU1RfZTIxSzNPMDlsVnJvd051N2Jjb3dmTXR5eFdlbGZ3ODFRQTh1ZFY4Yy1nVGd1OXNSdXNhcmVOWUY3aTFaS0MzZ2xKdmhua2pEU1pwN0lpa1BhS1hBRkFxeXl5QUFpRXVleWxjS0loT1R3LUVqdWp4eVB3RjgzcDZselJZM2NyRjVrdW8?oc=5",
+        "published": "2026-12-09T16:55:00+00:00",
+        "published_label": "Wed 09 Dec, 20:55",
+        "summary": "Sebastian Vettel’s Fastest Penalty Ever, and Other Unbreakable Formula 1 Records Yahoo Sports",
+        "id": "a17af017cbf1",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "F1 trivia listicle, no new facts",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
         "source": "Motorsport.com",
         "search": "Motorsport.com",
         "lang": "en",
@@ -20941,7 +21056,7 @@
         "read_attempts": 2,
         "copy": "",
         "first_seen": "2026-12-09T15:32:38.013549+00:00",
-        "summary_attempts": 1,
+        "summary_attempts": 2,
         "summary_status": "unavailable"
       },
       {
@@ -45019,29 +45134,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-26T09:59:45.732108+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "Reuters",
-        "search": "Abu Dhabi GP watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Top Gear to return in 2028 with celebrity chef Gordon Ramsay as lead host",
-        "feed_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV294czllbkR1Y0poNzNDRm05RGk1QVpoQnFHTWNRSEhLdjlVZ0k0MFVxdk5NMmtaSExaY0xMSm5lN2JYR2h5Vml4ZldqaE1GUWN3azI3QWpDRnZpMGx4SnJlazJyUWl2RjVhb055MnF0YXBhZC1yNjFMelUtSWFmNy1WVFNFWk8tN3VGWE54RmI0eU1QaWZMVEpKaVBDOVA5RlBzWllkalNiSUtPd0pNeXJUZnp6SDhveEZVM0QwSzc?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV294czllbkR1Y0poNzNDRm05RGk1QVpoQnFHTWNRSEhLdjlVZ0k0MFVxdk5NMmtaSExaY0xMSm5lN2JYR2h5Vml4ZldqaE1GUWN3azI3QWpDRnZpMGx4SnJlazJyUWl2RjVhb055MnF0YXBhZC1yNjFMelUtSWFmNy1WVFNFWk8tN3VGWE54RmI0eU1QaWZMVEpKaVBDOVA5RlBzWllkalNiSUtPd0pNeXJUZnp6SDhveEZVM0QwSzc?oc=5",
-        "published": "2026-11-25T18:37:46+00:00",
-        "published_label": "Wed 25 Nov, 22:37",
-        "summary": "Top Gear to return in 2028 with celebrity chef Gordon Ramsay as lead host Reuters",
-        "id": "d549bdd668cb",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "TV show news, not sport",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-26T09:59:45.732108+00:00"
       }
     ],
     "Cycling": [
@@ -45067,6 +45159,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-09T18:30:15.957526+00:00"
+      },
+      {
+        "section": "Cycling",
+        "source": "Yahoo Sports",
+        "search": "UAE Team Emirates watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "All the pro cycling kits for 2027: UAE, Decathlon and NSN among early announcements",
+        "feed_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzBZM1JpTDJfSEtMSS1VeEJ4dlZFZ1U4TzZVc1lTbnhpR3ZsTnEycmgwNHNSaVVIT0R3OHlUNmd3T1dxb08zcnBSMGNHR2s2RUVXeFNyTm96aHd2OTBpSzl3bHlXTjliVnJQaS1JTEFVTGZPMGVIV21VU3VycDQyNTdWSndqMThtMnc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzBZM1JpTDJfSEtMSS1VeEJ4dlZFZ1U4TzZVc1lTbnhpR3ZsTnEycmgwNHNSaVVIT0R3OHlUNmd3T1dxb08zcnBSMGNHR2s2RUVXeFNyTm96aHd2OTBpSzl3bHlXTjliVnJQaS1JTEFVTGZPMGVIV21VU3VycDQyNTdWSndqMThtMnc?oc=5",
+        "published": "2026-12-09T16:52:00+00:00",
+        "published_label": "Wed 09 Dec, 20:52",
+        "summary": "All the pro cycling kits for 2027: UAE, Decathlon and NSN among early announcements Yahoo Sports",
+        "id": "987a8be745ab",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "kit roundup, gear-style; UAE kit already covered",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "Cycling",
@@ -45136,6 +45251,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-09T18:30:15.957526+00:00"
+      },
+      {
+        "section": "Cycling",
+        "source": "CyclingUpToDate.com",
+        "search": "UAE Team Emirates watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Tadej Pogacar returns to team colours as UAE Team Emirates - XRG ditch traditional look for 2027 kit",
+        "feed_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWNWQzNOWnljRkpMMHVySy1ZMXZWc3BoQS1Kb0ZGTHF4b2JTaUZSZFlsa0ZhTTNRSm1CY1JoY1FvTUduRTlGanZOSnJ2dXE3bzRqQnJyV0hSZW9pblRteVRsZTR1UllhNHNtTHVBUmtSek01RVBhRUlWZjNvbmpCTlR4X0VSQm5hVFo4cDVXcG5DX251TzVFMGhLS0NkNkhaWllINUxxYnRSbzh0OEZpMy1vd1BtUjFFZEt2NHU1LVBEUWlfRE9CZzhXQXBRVGs?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWNWQzNOWnljRkpMMHVySy1ZMXZWc3BoQS1Kb0ZGTHF4b2JTaUZSZFlsa0ZhTTNRSm1CY1JoY1FvTUduRTlGanZOSnJ2dXE3bzRqQnJyV0hSZW9pblRteVRsZTR1UllhNHNtTHVBUmtSek01RVBhRUlWZjNvbmpCTlR4X0VSQm5hVFo4cDVXcG5DX251TzVFMGhLS0NkNkhaWllINUxxYnRSbzh0OEZpMy1vd1BtUjFFZEt2NHU1LVBEUWlfRE9CZzhXQXBRVGs?oc=5",
+        "published": "2026-12-09T12:36:00+00:00",
+        "published_label": "Wed 09 Dec, 16:36",
+        "summary": "Tadej Pogacar returns to team colours as UAE Team Emirates - XRG ditch traditional look for 2027 kit CyclingUpToDate.com",
+        "id": "d864d61423ac",
+        "bullets": [],
+        "triaged": true,
+        "priority": 7,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "Cycling",
@@ -53804,32 +53942,65 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-26T09:59:45.732108+00:00"
-      },
-      {
-        "section": "Cycling",
-        "source": "Daniel Benson's Cycling Substack",
-        "search": "Cycling search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Exclusive: 24 questions with Primož Roglič 🇸🇮",
-        "feed_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpMFloenA1QVE2ZkVxZld1LUdINjZyLWZZUmJvNEhNbkdjdGhweW5vdHpoYUZEbEJWa0pHYTVBTTU2X2swdXJiN0wzd3hXZ2hLTll2eGJRSmhlWVRpNVUtSjYzTTJRNTlTODU0QVROLThEcldxSEE?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpMFloenA1QVE2ZkVxZld1LUdINjZyLWZZUmJvNEhNbkdjdGhweW5vdHpoYUZEbEJWa0pHYTVBTTU2X2swdXJiN0wzd3hXZ2hLTll2eGJRSmhlWVRpNVUtSjYzTTJRNTlTODU0QVROLThEcldxSEE?oc=5",
-        "published": "2026-11-25T18:33:43+00:00",
-        "published_label": "Wed 25 Nov, 22:33",
-        "summary": "Exclusive: 24 questions with Primož Roglič 🇸🇮 Daniel Benson's Cycling Substack",
-        "id": "f04986c88b0c",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "rider Q&A interview with no UAE or commercial angle",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-26T15:47:00.534034+00:00"
       }
     ],
     "UAE Pro League & GCC Football": [
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "Sharjah24",
+        "search": "Pro League watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "الوحدة ينفرد بصدارة المجموعة الأولى في دوري أبطال آسيا 2",
+        "feed_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02NlRFQjNvb1d3SXZKaVV1QUJtdkFlNVZoYWcydllKTDdjZlN0MFlOWEw2MEt1RWhtRnZ5X1IzR1BhUTBOSGN4RTd2QnY0RGlja2YyRERzcGktNU5Qanc?oc=5",
+        "link": "https://sharjah24.ae/ar/Articles/2026/12/09/AL041",
+        "published": "2026-12-09T19:26:56+00:00",
+        "published_label": "Wed 09 Dec, 23:26",
+        "summary": "الوحدة ينفرد بصدارة المجموعة الأولى في دوري أبطال آسيا 2 Sharjah24",
+        "id": "8c57c52c7003",
+        "bullets": [
+          "Al Wahda beat Uzbekistan's Nasaf 2-1 at Al Nahyan Stadium on Wednesday, in the sixth and final round of the AFC Champions League Two group stage. The result took them to 15 points, top of Group A on their own, and confirmed their place in the round of 16.",
+          "Christian Pentke opened the scoring in the 21st minute, and Arnau Paradis made it 2-0 in the 52nd. Nasaf pulled one back in the 80th minute but could not find an equaliser. They finished third in the group on 7 points."
+        ],
+        "triaged": true,
+        "priority": 6,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "فاز الوحدة على ناساف الأوزبكي 2-1 الأربعاء بختام مرحلة المجموعات من دوري أبطال آسيا 2 لكرة القدم، ليتأهل إلى دور الستة عشر متصدراً ومنفرداً المركز الأول للمجموعة الأولى. حقق فريق الوحدة الفوز على ناساف الأوزبكي بهدفين مقابل هدف في المباراة التي جمعتهما مساء اليوم الأربعاء، على ستاد آل نهيان بالجولة السادسة والأخيرة للمجموعة الأولى ببطولة دوري أبطال آسيا 2.\n\nوفرض الوحدة تفوقه خلال اللقاء، حيث افتتح كريستيان بنتيكي التسجيل في الدقيقة 21، قبل أن يعزز أرناو باراديس تقدم أصحاب الأرض بإحراز الهدف الثاني في الدقيقة 52، وبعدها قلل ناساف الفارق بهدف في الدقيقة 80.",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00",
+        "summary_status": "done",
+        "label": "GCC FOOTBALL",
+        "line": "[Al Wahda beat Nasaf 2-1] to top their AFC Champions League Two group on 15 points and reach the last 16.",
+        "angle": "A UAE club advancing in continental competition keeps Emirati football visible in the region. It is relevant to ADNOC's Pro League audience.",
+        "stat": {
+          "value": "15",
+          "label": "points: Al Wahda top their AFC Champions League Two group"
+        }
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "World Soccer Talk",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Cristiano Ronaldo’s Al-Nassr could look very different after Saudi Pro League’s three major rule changes wi...",
+        "feed_link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX3JaMG1Ibi15RDgxSXZzYUNDMEp0dmxJMmVXdFBMQ21jbDZDMUx6dmNBMlZRclc1SkZLS2NWMHpyMzFqNmVUU2xXQ0hGYUhNNUhoWkRQYVlZQ2xJZkQzeWM3TU10MEhfNlhFRUs0cVhqMmNySlI4R05Ed2lOV2otZmFTVDNNTDRmVTlIRVBRUGJXQWZVNldlS2tTb3lFcjJKZGZsR0pMc0ItWmVmUTgzWWtJd2MwVTZ0OGJoYUdKandaeTQ5UGhHQm9ER2trV0c5SGpMS2pXYVNFTC1iZU9pa3pqOGFkclpUUkh5WkM0dVAtOVNUbFJjaTNDRmJ0NG9YbldPcXRYZW_SAYwCQVVfeXFMUHdoOUdQWVNaZ0Nwc2JzRDYyM01USW56Q3Y2TUw5Q3lPUkVkaERhbTQ0Smozd2RtOGpYTUtySUFOVUttSDBUOF9Qbm0tbThlX1NJTDFCRm5wY2p1UUZlZVRJU3BsaHVnQnhuZkRVUndINzhxX1hzbE45cVg5dGxUNVJDOENmeDNCU29fOFNQcDRDNVdCVDBMUVRkaFNvQ3ZnWllubzlGVFpFNk9LUmpiZjd2Mk1fVlBkSHBqWEtsOTdPZkpmWi1jdmJmVnRHWThmZkhha0ZLVUpSM1FNX1ZNc1Y2X3J5ZDJuSWxtS2tiekxmeUYxTEhBX3R2VlJhQmlyVHpGS01jbnhEc0M0ag?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX3JaMG1Ibi15RDgxSXZzYUNDMEp0dmxJMmVXdFBMQ21jbDZDMUx6dmNBMlZRclc1SkZLS2NWMHpyMzFqNmVUU2xXQ0hGYUhNNUhoWkRQYVlZQ2xJZkQzeWM3TU10MEhfNlhFRUs0cVhqMmNySlI4R05Ed2lOV2otZmFTVDNNTDRmVTlIRVBRUGJXQWZVNldlS2tTb3lFcjJKZGZsR0pMc0ItWmVmUTgzWWtJd2MwVTZ0OGJoYUdKandaeTQ5UGhHQm9ER2trV0c5SGpMS2pXYVNFTC1iZU9pa3pqOGFkclpUUkh5WkM0dVAtOVNUbFJjaTNDRmJ0NG9YbldPcXRYZW_SAYwCQVVfeXFMUHdoOUdQWVNaZ0Nwc2JzRDYyM01USW56Q3Y2TUw5Q3lPUkVkaERhbTQ0Smozd2RtOGpYTUtySUFOVUttSDBUOF9Qbm0tbThlX1NJTDFCRm5wY2p1UUZlZVRJU3BsaHVnQnhuZkRVUndINzhxX1hzbE45cVg5dGxUNVJDOENmeDNCU29fOFNQcDRDNVdCVDBMUVRkaFNvQ3ZnWllubzlGVFpFNk9LUmpiZjd2Mk1fVlBkSHBqWEtsOTdPZkpmWi1jdmJmVnRHWThmZkhha0ZLVUpSM1FNX1ZNc1Y2X3J5ZDJuSWxtS2tiekxmeUYxTEhBX3R2VlJhQmlyVHpGS01jbnhEc0M0ag?oc=5",
+        "published": "2026-12-09T18:29:04+00:00",
+        "published_label": "Wed 09 Dec, 22:29",
+        "summary": "Cristiano Ronaldo’s Al-Nassr could look very different after Saudi Pro League’s three major rule changes wi... World Soccer Talk",
+        "id": "44e4be0807b7",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
+      },
       {
         "section": "UAE Pro League & GCC Football",
         "source": "The AFC",
@@ -53920,6 +54091,53 @@
         "label": "GCC FOOTBALL",
         "line": "[Kuwait SC drew 0-0 at Al Khaldiya] to advance from AFC Champions League Two Group A alongside winners Al Wahda on goal difference.",
         "angle": "Al Wahda, a UAE club, won its AFC Champions League Two group and moves into the knockout stage, adding UAE visibility in the continental competition."
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "The AFC",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Group C: Al Nahda (OMA) 3-2 Al Faisaly (JOR)",
+        "feed_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmp4bmZ3N3FJTHRUeWFubFdmWHFhbnJBTFdSU0VINkZNWDZOVnZMS2N2c0dLOUZ5dzFhQ3FudmwtWTdtWVRwc0lLbjlvdkJIUXJhVzJodnJTVWM1ZnlIYUhRSmF1WjJWbF9NSkFjMTFRXzRKc19LOFQxNE1XU1oyMHhMVnRTM2ZYUFliWkRVdDRFYzVHVVAwWkcza0FPaGEyN0Fpb1JmMGFRdw?oc=5",
+        "link": "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-c-al-nahda-oma-3-2-al-faisaly-jor",
+        "published": "2026-12-09T17:57:17+00:00",
+        "published_label": "Wed 09 Dec, 21:57",
+        "summary": "Group C: Al Nahda (OMA) 3-2 Al Faisaly (JOR) The AFC",
+        "id": "a03372354401",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "The result was a mere consolation as both had already been eliminated going into the tie with Oman’s Al Nahda finishing on five points and Jordan’s Al Faisaly two behind. Al Nahda put the squeeze on the visitors in the opening 15 minutes with Al Faisaly custodian Abdelrahman Suleiman having to react quickly to parry a Mohammed Faraj overhead kick and a Mohammed Mubarak low strike.\n\nAgainst the run of play, Al Faisaly found the breakthrough in the 19th minute with Reziq Banihani surging up the right flank, with his cross then struck low and hard by Anas Hammad to beat Faiyz Al Rusheidi.",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00",
+        "summary_status": "skipped",
+        "skip_reason": "Oman v Jordan eliminated clubs; no UAE or Gulf commercial angle"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "The Straits Times",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Saudi Pro raises foreign player limit, introduces youth playing-time rules",
+        "feed_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDNjSmJ6bmpIUEJWNDlsX1gwWWVYcWdJVDUyVlJJX3ZOMkZWQnU4bE5RQXlrZTJka1pJYkpmdUNWb3JlODhFSl9CdmZleElselVISnFWNHhkUVVzbHlFYzlKYTRpcmcwOWNHWU5pRk5ESHBFVHlpR29KU2FJcnd5WUstYnRHTU85RWRKdFBFTnl4dS1EMzVWd2U0UFJrVzhtN2JIakVpdmVDd3FCWHlRby1OYlIyZUND?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDNjSmJ6bmpIUEJWNDlsX1gwWWVYcWdJVDUyVlJJX3ZOMkZWQnU4bE5RQXlrZTJka1pJYkpmdUNWb3JlODhFSl9CdmZleElselVISnFWNHhkUVVzbHlFYzlKYTRpcmcwOWNHWU5pRk5ESHBFVHlpR29KU2FJcnd5WUstYnRHTU85RWRKdFBFTnl4dS1EMzVWd2U0UFJrVzhtN2JIakVpdmVDd3FCWHlRby1OYlIyZUND?oc=5",
+        "published": "2026-12-09T17:41:00+00:00",
+        "published_label": "Wed 09 Dec, 21:41",
+        "summary": "Saudi Pro raises foreign player limit, introduces youth playing-time rules The Straits Times",
+        "id": "91150b0a5692",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -54129,6 +54347,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-09T15:32:38.013549+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "Insider Sport",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Saudi Pro League to allow 16 foreign players from 2028/29",
+        "feed_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYbFc2c0djN0dCQkVmYlhYSkg3Y1VYVDlGcUMtdTdpbEcyNGJUNUllNGJieGUtcEZpaFlEUWV3YmY4cUNTcTBZSkdtSXBsMl82X3YzeG5XRHdXRmVfOURXbjJ1aWQ1alFuV1hXbzJwV2lTSTZ3djgyT0NsY3c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYbFc2c0djN0dCQkVmYlhYSkg3Y1VYVDlGcUMtdTdpbEcyNGJUNUllNGJieGUtcEZpaFlEUWV3YmY4cUNTcTBZSkdtSXBsMl82X3YzeG5XRHdXRmVfOURXbjJ1aWQ1alFuV1hXbzJwV2lTSTZ3djgyT0NsY3c?oc=5",
+        "published": "2026-12-09T15:14:42+00:00",
+        "published_label": "Wed 09 Dec, 19:14",
+        "summary": "Saudi Pro League to allow 16 foreign players from 2028/29 Insider Sport",
+        "id": "526998abe330",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -55627,6 +55868,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-08T12:20:50.887213+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "البيان",
+        "search": "Pro League watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "10 ملايين يورو القيمة السوقية لأغلى لاعب في دوري المحترفين",
+        "feed_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fTVZNU3Y0c1VCQ2dxMzJoMXZTcUxYZnJ2ckZDN2xmbXpyX3BCcG5oOE43aTdheFhaR2JrUTBnajhvb2tfNEJINXZ1NVgwS1ZPNkEwc0NCSTZvMlp2ZGpFenlVaVczdnRjTHVwUnc1bk1kMUNNU3c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fTVZNU3Y0c1VCQ2dxMzJoMXZTcUxYZnJ2ckZDN2xmbXpyX3BCcG5oOE43aTdheFhaR2JrUTBnajhvb2tfNEJINXZ1NVgwS1ZPNkEwc0NCSTZvMlp2ZGpFenlVaVczdnRjTHVwUnc1bk1kMUNNU3c?oc=5",
+        "published": "2026-12-07T22:49:00+00:00",
+        "published_label": "Tue 08 Dec, 02:49",
+        "summary": "10 ملايين يورو القيمة السوقية لأغلى لاعب في دوري المحترفين البيان",
+        "id": "dbec59cf3d1d",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "player valuation ranking, no league or ADNOC news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-09T19:28:11.240253+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -65747,29 +66011,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-26T09:59:45.732108+00:00"
-      },
-      {
-        "section": "UAE Pro League & GCC Football",
-        "source": "Sharjah24",
-        "search": "Pro League watch (Arabic)",
-        "lang": "ar",
-        "kind": "gnews",
-        "wide": true,
-        "title": "في أبطال آسيا 2.. الوحدة يواصل الصدارة بالفوز على الكويت الكويتي",
-        "feed_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zcnd4ZUM2QXZlZ1hRMFZWSDl4Rmh0eTZSUDI0NWg0NUdqVE83NlhKcTNvUEhWWGY2NnkwTGstWWRmTmhLMmx4UDM3bDFTdkhhY2JOT3U0U2h0dlpT?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zcnd4ZUM2QXZlZ1hRMFZWSDl4Rmh0eTZSUDI0NWg0NUdqVE83NlhKcTNvUEhWWGY2NnkwTGstWWRmTmhLMmx4UDM3bDFTdkhhY2JOT3U0U2h0dlpT?oc=5",
-        "published": "2026-11-25T18:58:26+00:00",
-        "published_label": "Wed 25 Nov, 22:58",
-        "summary": "في أبطال آسيا 2.. الوحدة يواصل الصدارة بالفوز على الكويت الكويتي Sharjah24",
-        "id": "b6bfed5a196e",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-26T09:59:45.732108+00:00"
       }
     ],
     "Running & Endurance": [
@@ -65845,13 +66086,13 @@
       }
     ]
   },
-  "total": 2697,
+  "total": 2707,
   "edition": {
-    "drafted_at": "2026-12-09T18:33:01.429289+00:00",
+    "drafted_at": "2026-12-09T19:29:14.562797+00:00",
     "days": 14,
     "headline": [
-      "Abu Dhabi is secured to 2040.",
-      "L'Imad joins in 2027."
+      "ABU DHABI F1 RUNS TO 2040.",
+      "L'IMAD TAKES OVER IN 2027."
     ],
     "stats": [
       {
@@ -65865,20 +66106,20 @@
         "id": "9db67a958699"
       },
       {
-        "value": "14",
-        "label": "teams in SailGP once the UAE joins in 2027",
-        "id": "d203e9970c8c"
+        "value": "22",
+        "label": "points: Al Wasl top the ADNOC Pro League",
+        "id": "0cf1c985ae12"
       },
       {
-        "value": "15 Feb",
-        "label": "Pogačar's 2027 season opener at the UAE Tour",
-        "id": "3d3ee5e49fab"
+        "value": "2029",
+        "label": "target year for an Emirati driver in Formula 1",
+        "id": "de07971e8c71"
       }
     ],
     "watch": {
       "id": "6ebeb2c3ffa3",
       "lead": "L'Imad Holding replaces Etihad as Abu Dhabi Grand Prix title sponsor from 2027.",
-      "text": "[Gulf News] reports the change as the race is extended to 2040. ADNOC, as founding partner of the Grand Prix, should plan how its own role and activation sit alongside the new title sponsor."
+      "text": "A new title sponsor changes the commercial picture around a race where ADNOC is founding partner. The race is now extended to 2040. [Gulf News] profiles the incoming sponsor."
     }
   }
 }
