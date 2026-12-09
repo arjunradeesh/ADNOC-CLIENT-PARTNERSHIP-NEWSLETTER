@@ -57,7 +57,7 @@ for example:
 
 **For every story in every section**, set `"competitor": true` if the story is
 mainly about a listed brand's sports deal. It will then be moved into Competitor News.
-For example, a Sportcal story in Wider Sports News about Emirates renewing a club
+For example, a Sportcal story in Business of Sport about Emirates renewing a club
 sponsorship should be flagged. Never flag a story that is mainly about ADNOC or XRG.
 
 ## When to skip a story
@@ -66,7 +66,7 @@ Mark a story as skipped (no bullets) if any of these apply:
 - It isn't a real news article, for example a video page, gallery, live blog, podcast, product review, betting tips, racecards or a homepage.
 - **ADNOC & Partner News** only: the story is about ADNOC's oil, gas, finance, trading or corporate news rather than sport, sponsorship or community sport programmes.
 - **Competitor News** only: the story doesn't meet the definition above.
-- **Wider Sports News** only: the story isn't about sport or the business of sport (rights, sponsorship, media, events, governing bodies). General business, politics or lifestyle pieces are skipped.
+- **Business of Sport** only: the story isn't about sport or the business of sport (rights, sponsorship, media, events, governing bodies). General business, politics or lifestyle pieces are skipped.
 - Any section: the story falls under "Never included" or a section's "Drop" list in EDITORIAL_GUIDE.md.
 
 ## The Bigger Game extras

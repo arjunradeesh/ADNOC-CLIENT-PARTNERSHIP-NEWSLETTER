@@ -24,7 +24,7 @@ then picks the stories they want and copies a ready-formatted bulletin into an e
 
 The page builds **The Bigger Game**, ADNOC's sports and partnership newsletter, in the
 house layout: headline, four stat boxes, Watch this, The week in 60 seconds,
-The business end (up to three sports-business deals), Activations worth stealing
+The business of sport (up to three sports-business deals), Activations worth stealing
 and On the radar.
 
 - **Claude drafts the words** on every run: a one-line summary, a row label, an ADNOC

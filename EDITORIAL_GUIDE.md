@@ -77,19 +77,37 @@ Past headlines:
 
 ---
 
-## Wider Sports News
+## Business of Sport
 
-**Keep:** sports-industry and trade news, which doesn't need to involve ADNOC: rights
-deals, sponsorship and naming-rights announcements, media partnerships, event hosting
-and bids, governing-body decisions, league and club commercial moves, and agency or
-brand moves. Gulf sports-business stories (Saudi, Qatari and UAE hosting, investment
-and sponsorship moves) get priority.
+The money side of sport. These stories feed the newsletter's "The business of sport"
+section, so they need a clear commercial point: who is paying, earning, investing or
+committing, and for how long.
+
+**Keep:** sports-industry and trade news, which doesn't need to involve ADNOC:
+- hosting contracts and extensions, event bids and calendar deals;
+- title sponsors, naming rights and sponsorship deals;
+- media and broadcast rights;
+- hospitality, premium and VIP experiences, and teams or events expanding into
+  hospitality and lifestyle businesses;
+- tourism and economic impact of events (visitor numbers, hotel occupancy, spend);
+- investment in sport: funds, ownership, venues and infrastructure;
+- governing-body decisions, league and club commercial moves, agency and brand moves.
+
+Gulf sports-business stories (UAE, Saudi and Qatari hosting, investment, hospitality
+and sponsorship) get priority, and the Gulf business press (Arabian Business, Gulf
+Business, Zawya, Forbes Middle East, AGBI) counts as a preferred source. Commercial
+news about an ADNOC property (the Abu Dhabi Grand Prix, the ADNOC Pro League, the ADNOC
+Abu Dhabi Marathon, UAE Team Emirates XRG) is a must-include (priority 9–10) even when
+ADNOC isn't named.
 
 **Drop:** match reports, transfer gossip and player news (unless it's a major
-commercial story), and general business or politics.
+commercial story), lifestyle product launches that only borrow a team's name (a
+branded watch, furniture or a phone case), and general business or politics.
 
 Past headlines:
-- (add past Wider Sports News headlines from ADNOC bulletins here)
+- Gulf Business: Formula 1 Abu Dhabi Grand Prix extends contract until 2040, L'Imad named new title sponsor
+- Arabian Business: Mercedes F1 eyes global luxury hospitality expansion following Abu Dhabi Grand Prix
+- Sportcal: On Location snags hospitality remit for FIFA WWC 2027, 2031
 
 ---
 
