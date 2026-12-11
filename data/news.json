@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:29:40.240689+00:00",
-  "generated_label": "Saturday 12 December 2026, 01:29 GST",
+  "generated_at": "2026-12-11T22:25:07.360114+00:00",
+  "generated_label": "Saturday 12 December 2026, 02:25 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -13,6 +13,29 @@
   ],
   "sections": {
     "ADNOC & Partner News": [
+      {
+        "section": "ADNOC & Partner News",
+        "source": "شبكة تواصل الإخبارية",
+        "search": "ADNOC watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "تشكيل شباب الأهلي ضد بني ياس بالجولة 11 من دوري أدنوك 2026/2027",
+        "feed_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44cThuT2t2eFY1OUJqRFRkNHU5UU5wVGg1clRzdDVaYWZvRk1VT2JlcWNrblpyTWxTOFB0MkVOR2pGQjNvbmxlaWdNenRNeTIxQTl3?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44cThuT2t2eFY1OUJqRFRkNHU5UU5wVGg1clRzdDVaYWZvRk1VT2JlcWNrblpyTWxTOFB0MkVOR2pGQjNvbmxlaWdNenRNeTIxQTl3?oc=5",
+        "published": "2026-12-11T21:58:18+00:00",
+        "published_label": "Sat 12 Dec, 01:58",
+        "summary": "تشكيل شباب الأهلي ضد بني ياس بالجولة 11 من دوري أدنوك 2026/2027 شبكة تواصل الإخبارية",
+        "id": "442396e97815",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "routine team-news lineup",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
+      },
       {
         "section": "ADNOC & Partner News",
         "source": "شبكة تواصل الإخبارية",
@@ -35,6 +58,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-11T21:29:40.240689+00:00"
+      },
+      {
+        "section": "ADNOC & Partner News",
+        "source": "worldathletics.org",
+        "search": "ADNOC watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Livestream coming soon | ADNOC Abu Dhabi Marathon",
+        "feed_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM190YjV5RTFSOUh4VTBTdURGRzdTdTY0ZzZ2VHNzaXV3Qm5vSElvSGpsLXIxRGstRU9YNmtud2tEb3M2OXg2Um0tdEp1OGNBdGpKbzF6Y0o2TjlDTmFoWWhXbTZHVkZWdFYtN1drRGw4YURKYkdmUkllallYb01sMjc2eHpuY0x4?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM190YjV5RTFSOUh4VTBTdURGRzdTdTY0ZzZ2VHNzaXV3Qm5vSElvSGpsLXIxRGstRU9YNmtud2tEb3M2OXg2Um0tdEp1OGNBdGpKbzF6Y0o2TjlDTmFoWWhXbTZHVkZWdFYtN1drRGw4YURKYkdmUkllallYb01sMjc2eHpuY0x4?oc=5",
+        "published": "2026-12-11T19:55:20+00:00",
+        "published_label": "Fri 11 Dec, 23:55",
+        "summary": "Livestream coming soon | ADNOC Abu Dhabi Marathon worldathletics.org",
+        "id": "01e1e59891fa",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "livestream page, not news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "ADNOC & Partner News",
@@ -328,6 +374,29 @@
         "first_seen": "2026-12-10T15:57:38.721648+00:00",
         "summary_attempts": 2,
         "summary_status": "unavailable"
+      },
+      {
+        "section": "ADNOC & Partner News",
+        "source": "TradeArabia",
+        "search": "ADNOC watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "DoE and Adnoc Technical Academy strengthen tie-up",
+        "feed_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEE2Y1RvdUlGLUZOcTN6andpaUh2OVFla3VVXzBQc3VYbUpyNGNBRGRhTnQzSDJZcVZOUlVmbEplQjdSYV9HaGNGRnRVUmE4N3JuWUF0eWlCUjRIYWlsUG82Z2doZjFnbjFtanFKckR3NkR1ZElGZl9HZmJjT2ZfVUtFeWhXMXBxUUJ3d0ZYR1otM00?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEE2Y1RvdUlGLUZOcTN6andpaUh2OVFla3VVXzBQc3VYbUpyNGNBRGRhTnQzSDJZcVZOUlVmbEplQjdSYV9HaGNGRnRVUmE4N3JuWUF0eWlCUjRIYWlsUG82Z2doZjFnbjFtanFKckR3NkR1ZElGZl9HZmJjT2ZfVUtFeWhXMXBxUUJ3d0ZYR1otM00?oc=5",
+        "published": "2026-12-10T11:05:11+00:00",
+        "published_label": "Thu 10 Dec, 15:05",
+        "summary": "DoE and Adnoc Technical Academy strengthen tie-up TradeArabia",
+        "id": "0269bd884a43",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "ADNOC education/corporate news, not sport",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "ADNOC & Partner News",
@@ -2912,6 +2981,29 @@
     "Competitor News": [
       {
         "section": "Competitor News",
+        "source": "ziregolf.com",
+        "search": "DP World search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Who Is Peter Finch? Age, YouTube Career, Rick Shiels Partnership and DP World Tour Debut",
+        "feed_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rdjR4VHN4RVpCMkNGOENEVDdQSDREZXlmUU5oQ0lROTlQNnFJcy10MUx5empxc01DbWlaSDhmWVlUV0M1NjhGMWowSUJPRV9Remc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rdjR4VHN4RVpCMkNGOENEVDdQSDREZXlmUU5oQ0lROTlQNnFJcy10MUx5empxc01DbWlaSDhmWVlUV0M1NjhGMWowSUJPRV9Remc?oc=5",
+        "published": "2026-12-11T21:31:20+00:00",
+        "published_label": "Sat 12 Dec, 01:31",
+        "summary": "Who Is Peter Finch? Age, YouTube Career, Rick Shiels Partnership and DP World Tour Debut ziregolf.com",
+        "id": "1f95ea99369e",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "golfer profile, no brand sponsorship deal",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
+      },
+      {
+        "section": "Competitor News",
         "source": "Arab News",
         "search": "Aramco search",
         "lang": "en",
@@ -5017,32 +5109,55 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-28T13:39:29.778492+00:00"
-      },
-      {
-        "section": "Competitor News",
-        "source": "Yahoo Sports",
-        "search": "Shell search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Steelers Players ‘Shell-Shocked’ by Aaron Rodgers Fallout",
-        "feed_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR0Y3N2hoXzVaT3ZlYjRUWGxreWdxS1g5VmotYTZUU21tYmdJUk1wRDFnXy0wUzNMdTJkSjc5WXBBWFczdEpqd0lHaFJxTEVoYlhxVTlYYWQyTTY3azQyWTNvSF93RDNCZmljdF9FY21rUi13OHRoekpmS3A4Zmk3a25zTVdJTVRKVmw0MnFMUGJEZHM?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR0Y3N2hoXzVaT3ZlYjRUWGxreWdxS1g5VmotYTZUU21tYmdJUk1wRDFnXy0wUzNMdTJkSjc5WXBBWFczdEpqd0lHaFJxTEVoYlhxVTlYYWQyTTY3azQyWTNvSF93RDNCZmljdF9FY21rUi13OHRoekpmS3A4Zmk3a25zTVdJTVRKVmw0MnFMUGJEZHM?oc=5",
-        "published": "2026-11-27T21:32:54+00:00",
-        "published_label": "Sat 28 Nov, 01:32",
-        "summary": "Steelers Players ‘Shell-Shocked’ by Aaron Rodgers Fallout Yahoo Sports",
-        "id": "8c46db9c1070",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "NFL player story, not a tracked brand sports deal",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-28T09:22:16.248049+00:00"
       }
     ],
     "Business of Sport": [
+      {
+        "section": "Business of Sport",
+        "source": "Boston Herald",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Netflix wins US broadcast rights to the 2030 and 2034 Men’s World Cups, AP sources say",
+        "feed_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMR25OUjdDMDJrbEY0LXBhSkhnN3JmNWhTVDE1dnpBTHhuZnh6RXN6QlFXSUFPZmJMYjY1NE50M08ydUR3TmZ3cjdUeHhzc1lIc3VNRklzOEFIeGxLNFJEYktsUDUxSmlxam1CSDk3YlNYZzFRd1NN?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMR25OUjdDMDJrbEY0LXBhSkhnN3JmNWhTVDE1dnpBTHhuZnh6RXN6QlFXSUFPZmJMYjY1NE50M08ydUR3TmZ3cjdUeHhzc1lIc3VNRklzOEFIeGxLNFJEYktsUDUxSmlxam1CSDk3YlNYZzFRd1NN?oc=5",
+        "published": "2026-12-11T22:07:30+00:00",
+        "published_label": "Sat 12 Dec, 02:07",
+        "summary": "Netflix wins US broadcast rights to the 2030 and 2034 Men’s World Cups, AP sources say Boston Herald",
+        "id": "e0efc70a4ed0",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Yahoo Sports",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "FOX Loses Broadcast Rights For 2030 FIFA World Cup",
+        "feed_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3ZaY2ZSa0Z3NWdDVGxDZ0RuY3MyTGxaalNSTnhKb2c4WGU2YjVWZnpCcUxqQ2xJcUJCaVh0RlJ0RWtROFpsZzNMQ0dRdjJSUEhxOXg5dGxhZjF0MmZMZHhLcF9URzlZMmpiM1J2UHlOSlVlclkwdmthOThtekgzMk53Nko3NTlMYlpKYVFtanc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3ZaY2ZSa0Z3NWdDVGxDZ0RuY3MyTGxaalNSTnhKb2c4WGU2YjVWZnpCcUxqQ2xJcUJCaVh0RlJ0RWtROFpsZzNMQ0dRdjJSUEhxOXg5dGxhZjF0MmZMZHhLcF9URzlZMmpiM1J2UHlOSlVlclkwdmthOThtekgzMk53Nko3NTlMYlpKYVFtanc?oc=5",
+        "published": "2026-12-11T21:33:22+00:00",
+        "published_label": "Sat 12 Dec, 01:33",
+        "summary": "FOX Loses Broadcast Rights For 2030 FIFA World Cup Yahoo Sports",
+        "id": "bdb7e33bd055",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
+      },
       {
         "section": "Business of Sport",
         "source": "CBC",
@@ -5088,6 +5203,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-11T21:29:40.240689+00:00"
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Scripps News",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Netflix wins US broadcast rights to the 2030 and 2034 Men's World Cups",
+        "feed_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHNFYy1rNHhKVDVmOUlobW5xbGMtMnRHdkhISmlZdWFHZ0pwdjJiVGg2NlNQZ2MtbnQ0TXRybFljNm9ueVR3VmlEVkxNNi1yUUpwRHp5MmR1dGJnYTUwS0FSN1pYVXBxbVNvMzFzWG1RMnl1Y0tjTk5QVXNlMkdWVWRVMTl3SERtWG83SXdvNmF1LVZFM1Fqd0ttZFRwdTZVamhXV3MtdTZMSzJtLWRLNw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHNFYy1rNHhKVDVmOUlobW5xbGMtMnRHdkhISmlZdWFHZ0pwdjJiVGg2NlNQZ2MtbnQ0TXRybFljNm9ueVR3VmlEVkxNNi1yUUpwRHp5MmR1dGJnYTUwS0FSN1pYVXBxbVNvMzFzWG1RMnl1Y0tjTk5QVXNlMkdWVWRVMTl3SERtWG83SXdvNmF1LVZFM1Fqd0ttZFRwdTZVamhXV3MtdTZMSzJtLWRLNw?oc=5",
+        "published": "2026-12-11T19:47:46+00:00",
+        "published_label": "Fri 11 Dec, 23:47",
+        "summary": "Netflix wins US broadcast rights to the 2030 and 2034 Men's World Cups Scripps News",
+        "id": "d6054bf3637b",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Business of Sport",
@@ -5440,7 +5578,7 @@
         "read_attempts": 2,
         "copy": "",
         "first_seen": "2026-12-11T21:29:40.240689+00:00",
-        "summary_attempts": 1,
+        "summary_attempts": 2,
         "summary_status": "unavailable"
       },
       {
@@ -5475,6 +5613,28 @@
           "value": "1.4bn",
           "label": "views for the SPL's TikTok account in 2025-26"
         }
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Powerboat News",
+        "search": "Gulf sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Abu Dhabi to Open 2027 F1H2O Season in January",
+        "feed_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4eVZLM0FSNTh6OS1kcUNTTU5OVGxHTHFrUXNFNDFZYmpEbC1sOGNoQTV6QWprLTZSU2Qtek92dVFwT0lndzFPWXdWX2FXUERmMmpZV3FrWUlKSWI0MkFpQzNGS1ZERHU0eG5faFE3bTJBQQ?oc=5",
+        "link": "https://powerboat.news/abu-dhabi-open-2027-f1h2o-season-january/",
+        "published": "2026-12-11T15:43:40+00:00",
+        "published_label": "Fri 11 Dec, 19:43",
+        "summary": "Abu Dhabi to Open 2027 F1H2O Season in January Powerboat News",
+        "id": "b9cf121d82bb",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "Abu Dhabi will host the opening round of the 2027 UIM F1H2O World Championship from January 15 to 17, 2027, H2O Racing and Abu Dhabi Marine Sports Club announced on Friday, December 11.\n\nIt will be the championship’s first Grand Prix in the UAE capital since 2018. The race weekend begins 26 days after the 2026 season ends at the Grand Prix of Sharjah on December 20.",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Business of Sport",
@@ -5930,6 +6090,35 @@
           "value": "32",
           "label": "teams at the 2027 FIBA World Cup in Qatar"
         }
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Zawya",
+        "search": "Zawya",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "HP and ASPIRE’s A2RL announce partnership to advance autonomous racing from Abu Dhabi to the World",
+        "feed_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTJ3aTZwb2QyQVM4THZiWGFYeVNKSXpEQWJ4RHVlZHNUbjlwMGl6SFZwbldVX3lhSm8wQ2pMdjQ4aWl5TnMzUUdmVzU4djZRay1sWm5JWnVYeHd5ZkFUVnJva1N3QV82SXJxbnl2bmVjMTYteXdUdmZWcEl3MWpvWUFzX2E4YTJSVXJiVl9MMEpwMVBfVkFDWnJ5N2wzTWlIQ3NSR3hsRDdfUGFpdkp4UllhX0ZhYjQycHhBajg0ODRQSHQyLW53SHhhdlRxVjZBX0RKRjRsVWM2NWxkT0g1dE42YVZGZ3o3WTcwYmFLWVY?oc=5",
+        "link": "https://www.zawya.com/en/press-release/companies-news/hp-and-aspires-a2rl-announce-partnership-to-advance-autonomous-racing-from-abu-dhabi-to-the-world-2909419",
+        "published": "2026-12-11T09:31:00+00:00",
+        "published_label": "Fri 11 Dec, 13:31",
+        "summary": "HP and ASPIRE’s A2RL announce partnership to advance autonomous racing from Abu Dhabi to the World Zawya",
+        "id": "928704c49bef",
+        "bullets": [
+          "HP Inc. has announced a partnership with the Abu Dhabi Autonomous Racing League (A2RL), the autonomous motorsport competition developed by ASPIRE, the business development and grand challenges arm of Abu Dhabi's Advanced Technology Research Council. Announced on the sidelines of GITEX 2026, the deal supplies high-performance computing for developing, testing and operating autonomous racing vehicles in the UAE.",
+          "A2RL has run since its inaugural race at Yas Marina Circuit in 2024, with university and research teams programming identical autonomous cars. HP Z Workstations are used for vehicle commissioning, software development, simulation and data analytics, and Z8 units run safety-critical checks before cars take to the track. ASPIRE CEO Stephane Timpano said the partnership reinforces Abu Dhabi's position as a global hub for frontier research."
+        ],
+        "triaged": true,
+        "priority": 6,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "- HP Z Workstations are being tested and used across A2RL's racing operations, enabling engineers to analyze vehicle data, prepare cars for competition, and manage demanding engineering workloads.\n\n- Simulation and software validation capabilities allow engineers to conduct safety-critical checks and identify potential faults before autonomous vehicles enter the track. Dubai, UAE, HP Inc. (NYSE: HPQ) today announced a partnership with the Abu Dhabi Autonomous Racing League (A2RL), the pioneering autonomous motorsport competition developed by ASPIRE, the business development and grand challenges arm of Abu Dhabi’s Advanced Technology Research Council (ATRC), on the sidelines of GITEX 2026, providing high-performance computing technology for the development, testing, and operation of autonomous racing vehicles in the UAE.",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00",
+        "summary_status": "done",
+        "label": "MOTORSPORT",
+        "line": "[HP partners with Abu Dhabi's A2RL] to supply workstations for autonomous racing, announced at GITEX 2026.",
+        "angle": "A2RL is an Abu Dhabi motorsport property that runs at Yas Marina Circuit, so its technology partnerships show how the emirate's racing ecosystem is attracting commercial partners."
       },
       {
         "section": "Business of Sport",
@@ -21281,85 +21470,6 @@
         "is_article": false,
         "copy": "",
         "first_seen": "2026-11-28T09:22:16.248049+00:00"
-      },
-      {
-        "section": "Business of Sport",
-        "source": "Sportcal",
-        "search": "Sportcal",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": false,
-        "title": "Canal+ agrees free-to-air UCL, Europa League sublicenses in Belgium",
-        "feed_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1NTWld3LWlxSVFBU1J3NjFZNWRodGhsS2RkXzZ1ejU4YWg0TGpqMDZIcUQzUUNpaEtMWHYxLXZicE5GeS16WWQ5ZEZjVkUwdXI4Z2pTeW1Ydk9ydlhxbmgxLS0zVHNHWkNYSUlrR1k3NXpKVXYxSGloNDFzN3hGVzV6dVBXUHlhemxqNkRKYkZsMk12YXlSSTJBV2Q?oc=5",
-        "link": "https://www.sportcal.com/news/canal-agrees-free-to-air-ucl-europa-league-sublicenses-in-belgium/",
-        "published": "2026-11-27T22:19:25+00:00",
-        "published_label": "Sat 28 Nov, 02:19",
-        "summary": "Canal+ agrees free-to-air UCL, Europa League sublicenses in Belgium Sportcal",
-        "id": "c9cf08a6c6ab",
-        "bullets": [
-          "Canal+ has agreed a strategic partnership in Belgium with DPG Media, owner of VTM, and RTL to keep UEFA club football featuring Belgian teams free-to-air. Canal+ won exclusive rights in April and will broadcast the Champions League, Europa League and Conference League from 2027-28 to 2030-31. VTM and RTL retain Champions League rights and add the Europa League.",
-          "VTM will also show the Champions League and Europa League semi-finals and finals, while home games of Belgian sides are protected events that must be free-to-air. Current Europa League holders VRT, RTBF, Telenet and BeTV lose out, and Conference League rights are not included. DPG Media and RTL will also carry Canal+ entertainment programming and distribute its channels, with the three collaborating on content investment."
-        ],
-        "triaged": true,
-        "priority": 4,
-        "is_article": true,
-        "read_attempts": 1,
-        "copy": "French broadcast giant Canal+ has agreed a strategic partnership in the Belgian market with broadcasters DPG Media (owner of channel VTM) and RTL, that will ensure UEFA club soccer coverage featuring Belgian teams remains free-to-air (FTA).\n\nElite UEFA Champions League, secondary Europa League, and tertiary Conference League games will be broadcast by a Canal+-owned channel in Belgium from the 2027-2028 season through to 2030-2031 after the company secured exclusive rights back in April.",
-        "first_seen": "2026-11-28T13:39:29.778492+00:00",
-        "summary_status": "done",
-        "label": "SPORTS BUSINESS",
-        "line": "[Canal+ agrees free-to-air sublicenses] with DPG Media and RTL for Belgian UEFA club games from 2027-28 to 2030-31.",
-        "angle": "Shows how rights holders use free-to-air sublicensing to meet protected-event rules, a model relevant to reach for ADNOC Pro League broadcast partners.",
-        "stat": {
-          "value": "2030-31",
-          "label": "season the Canal+ UEFA rights deal in Belgium runs to"
-        }
-      },
-      {
-        "section": "Business of Sport",
-        "source": "Tipperary Live",
-        "search": "Sports business search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Roundabouts business sponsorship scheme to be extended to Cashel",
-        "feed_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU2dFWmtUX0hDcnZvRG95b194c0k1T0lCLXlPNGZZLWRzeDlQQWlJZjVsaU55TmJ1azVMY3psWnA4YkN4U3NfaVJORkZqMmJJTHJKQ2RlVTFpaEEzd25hMzZlUGRtbUxqREk4Mml4UFZmRnJwdkROOUstMlFHcVE2WkhYRTlocDlUZmJ3US03OG9pY3dxX0ZZc3VZQmpjZEJ3QUZNTHZrYlNuY3VIY2h3a0R1MA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU2dFWmtUX0hDcnZvRG95b194c0k1T0lCLXlPNGZZLWRzeDlQQWlJZjVsaU55TmJ1azVMY3psWnA4YkN4U3NfaVJORkZqMmJJTHJKQ2RlVTFpaEEzd25hMzZlUGRtbUxqREk4Mml4UFZmRnJwdkROOUstMlFHcVE2WkhYRTlocDlUZmJ3US03OG9pY3dxX0ZZc3VZQmpjZEJ3QUZNTHZrYlNuY3VIY2h3a0R1MA?oc=5",
-        "published": "2026-11-27T22:00:00+00:00",
-        "published_label": "Sat 28 Nov, 02:00",
-        "summary": "Roundabouts business sponsorship scheme to be extended to Cashel Tipperary Live",
-        "id": "f03e3edfb202",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "local Irish town business scheme",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-28T16:53:57.064054+00:00"
-      },
-      {
-        "section": "Business of Sport",
-        "source": "Qatar Tribune",
-        "search": "Gulf sports business search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "First Qatar-Canada Strategic Dialogue: Towards a stronger strategic partnership",
-        "feed_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdTF5WEJHSHZUVDdSV1cwVHVnVXJNYmFuX1U2dldRT3Fua21TM1FIQ0lIUjh0Q1oxQlZoTjVib1FjV3Awa1NXVHlyQndHNEhHVG03R1c3cmFNSEJnSGxSMFAzRmQyZjNQdHZVY29EaW93SS1EQlhaeFNiNG1Ra0JrYlcydzg4M0lBQXhzbWhPTVpWS05XblpVZVZPWDBjTDRPMzJ0VnJqdk41YmRiS091VUVuOHZzSzVhVFZfVU5NWkVNaEZtYUtWUFV4WE56OTNX?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdTF5WEJHSHZUVDdSV1cwVHVnVXJNYmFuX1U2dldRT3Fua21TM1FIQ0lIUjh0Q1oxQlZoTjVib1FjV3Awa1NXVHlyQndHNEhHVG03R1c3cmFNSEJnSGxSMFAzRmQyZjNQdHZVY29EaW93SS1EQlhaeFNiNG1Ra0JrYlcydzg4M0lBQXhzbWhPTVpWS05XblpVZVZPWDBjTDRPMzJ0VnJqdk41YmRiS091VUVuOHZzSzVhVFZfVU5NWkVNaEZtYUtWUFV4WE56OTNX?oc=5",
-        "published": "2026-11-27T21:43:22+00:00",
-        "published_label": "Sat 28 Nov, 01:43",
-        "summary": "First Qatar-Canada Strategic Dialogue: Towards a stronger strategic partnership Qatar Tribune",
-        "id": "70a6c58c052b",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "diplomatic news, not sport",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-28T09:22:16.248049+00:00"
       }
     ],
     "Formula 1 & Motorsport": [
@@ -21408,6 +21518,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-11T21:29:40.240689+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Yahoo Sports",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Charles Leclerc Gets a Chance To Take His $2.1 Million Ferrari Out for a Spin as F1 Goes Through Season Break",
+        "feed_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDQxeEdJVnBCRkZKQ0lkUnR6Q0xtMUFnTGdNLTlrSl9WNXA3XzFvNHZIYXFSTGZqNi13N241UzBnZ3VuWFQ1LUxKX056NTNFczZkZG1CckxPbGlhUzdBTExmU2lTbmoxTkVKcHFRVmd0NjY2TTRmX1NCS05WNlJQbkxveGhzMGZU?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDQxeEdJVnBCRkZKQ0lkUnR6Q0xtMUFnTGdNLTlrSl9WNXA3XzFvNHZIYXFSTGZqNi13N241UzBnZ3VuWFQ1LUxKX056NTNFczZkZG1CckxPbGlhUzdBTExmU2lTbmoxTkVKcHFRVmd0NjY2TTRmX1NCS05WNlJQbkxveGhzMGZU?oc=5",
+        "published": "2026-12-11T20:14:29+00:00",
+        "published_label": "Sat 12 Dec, 00:14",
+        "summary": "Charles Leclerc Gets a Chance To Take His $2.1 Million Ferrari Out for a Spin as F1 Goes Through Season Break Yahoo Sports",
+        "id": "17682340ab1d",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "lifestyle/gossip car story",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -21477,6 +21610,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-11T21:29:40.240689+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Philadelphia Gay News",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Finding queer community in the unexpected corners of Las Vegas",
+        "feed_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0tQcjgwRDF3OE9MVmRuLXlrUUpVeC1uSTVOYWFlSWZVc2U1ajI3ZzQxWmZiQzEzMkpicjhaREMwc3U5dkdiRm9tQ2VvY09TbG8wU1RUa1Z2SkxEb2luWERIWm5reW1xeFVYVGhMbXpEUHBUM0duWUUybGxqSXh0OVNmQzc1R1R4U29pN1h3bjdUaDR4Q3c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0tQcjgwRDF3OE9MVmRuLXlrUUpVeC1uSTVOYWFlSWZVc2U1ajI3ZzQxWmZiQzEzMkpicjhaREMwc3U5dkdiRm9tQ2VvY09TbG8wU1RUa1Z2SkxEb2luWERIWm5reW1xeFVYVGhMbXpEUHBUM0duWUUybGxqSXh0OVNmQzc1R1R4U29pN1h3bjdUaDR4Q3c?oc=5",
+        "published": "2026-12-11T18:50:07+00:00",
+        "published_label": "Fri 11 Dec, 22:50",
+        "summary": "Finding queer community in the unexpected corners of Las Vegas Philadelphia Gay News",
+        "id": "a5f8507b86fe",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "lifestyle piece, no sport business",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -21857,7 +22013,9 @@
         "is_article": true,
         "read_attempts": 1,
         "copy": "When Max Verstappen said his Red Bull Formula 1 car felt like it was \"made of paper\" after qualifying for September's Italian Grand Prix, he was trying to articulate a technical issue which had been vexing him and the team for months – and which continued to do so until the end of 2026.\n\nVerstappen won the final round of the season in Abu Dhabi but, not for the first time, experienced a mid-race slump when his RB22's handling balance deteriorated and he became convinced its steering column was flexing. Team boss Laurent Mekies acknowledged afterwards that this phenomenon is something Red Bull urgently has to fix – but is yet to fully understand.",
-        "first_seen": "2026-12-11T17:03:34.011988+00:00"
+        "first_seen": "2026-12-11T17:03:34.011988+00:00",
+        "summary_status": "skipped",
+        "skip_reason": "technical piece, no ADNOC or commercial angle"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -21964,13 +22122,29 @@
         "published_label": "Fri 11 Dec, 19:00",
         "summary": "Sector’s 12 Activations of Christmas: Sanrio x F1 Academy Sector - The Business of F1",
         "id": "feff622bed7f",
-        "bullets": [],
+        "bullets": [
+          "Sanrio's Hello Kitty has returned to F1 Academy for a second year, following her motorsport debut at the all-female series' 2025 finale in Las Vegas. The November programme was bigger, adding more Sanrio characters and a dedicated Sanrio Fan Zone in the F1 Academy paddock, with activations also at Hello Kitty Cafés around the city.",
+          "F1 Academy's Karin Fink said such partnerships introduce the series to people who might not otherwise watch racing and help make motorsport more accessible to young women and girls. Hello Kitty joins partners including Sephora, Wella, LEGO Group and PUMA. Now in its fourth season, the series runs seven rounds on the F1 calendar, and Las Vegas has hosted its finale for the last two years."
+        ],
         "triaged": true,
         "priority": 3,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Day three of Sector’s 12 Activations of Christmas returns to Las Vegas, where Hello Kitty came back to F1 Academy for a second year. Sanrio’s best-known character made her motorsport debut with the all-female series at its 2025 finale on the Strip, and the partnership returned in November on a bigger scale.\n\nThis year’s programme added more Sanrio characters and a dedicated Sanrio Fan Zone inside the F1 Academy paddock. Activations also ran at the Hello Kitty Cafés around the city, taking the series to fans who were nowhere near the track.",
-        "first_seen": "2026-12-11T17:03:34.011988+00:00"
+        "first_seen": "2026-12-11T17:03:34.011988+00:00",
+        "summary_status": "done",
+        "label": "F1 BUSINESS",
+        "line": "[Hello Kitty returns to F1 Academy] for a second year with a Sanrio Fan Zone at the Las Vegas finale.",
+        "angle": "F1 Academy is a feeder series for the Abu Dhabi Grand Prix weekend, and this shows how non-traditional brands reach new audiences around F1 events.",
+        "activation": {
+          "title": "Sanrio, F1 Academy",
+          "what": "Hello Kitty returned with extra characters, a paddock Sanrio Fan Zone and activations at Hello Kitty Cafés across Las Vegas.",
+          "borrow": "Partner a popular character brand to draw new young fans to Abu Dhabi Grand Prix."
+        },
+        "stat": {
+          "value": "7",
+          "label": "rounds on the F1 Academy calendar in its fourth season"
+        }
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -22456,6 +22630,29 @@
         "read_attempts": 1,
         "copy": "For Red Bull fans. Keeping watch on Red Bull Racing, with F1 news, driver updates, technical insight and race analysis from Milton Keynes. McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstappen breaks down a grand prix.\n\nSpeaking on Formula 1’s F1 Nation podcast after Sunday’s 2026 Abu Dhabi Grand Prix sealed his 75th and final victory on Verstappen’s pitwall, Lambiase was asked by Jolyon Palmer how he had grown over 11 seasons alongside the four-time world champion ahead of \"moving on to a senior role at McLaren\".",
         "first_seen": "2026-12-11T17:03:34.011988+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Motorsport.com",
+        "search": "Motorsport.com",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "MotoGP confirms new race start times for 2027",
+        "feed_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3EzRHp6SGNaOXoxNzZGS1FlU0QxVXlQb2xSYzFSLXJfNURoOVhXRWY5aGloUDVUT2RkV0N1dVJHUnhIOGMwOVdpcEhaOG92RTUyY3V3UU9KSi1McU4xTGZVamNzLTVNeUNUVy0wdTI2dEdvUnlRMklSMDdGSU9uRERzRzUzRXFKVERacGVJZTlCRmk4aXB0MlJR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3EzRHp6SGNaOXoxNzZGS1FlU0QxVXlQb2xSYzFSLXJfNURoOVhXRWY5aGloUDVUT2RkV0N1dVJHUnhIOGMwOVdpcEhaOG92RTUyY3V3UU9KSi1McU4xTGZVamNzLTVNeUNUVy0wdTI2dEdvUnlRMklSMDdGSU9uRERzRzUzRXFKVERacGVJZTlCRmk4aXB0MlJR?oc=5",
+        "published": "2026-12-11T10:35:57+00:00",
+        "published_label": "Fri 11 Dec, 14:35",
+        "summary": "MotoGP confirms new race start times for 2027 Motorsport.com",
+        "id": "232ea6868bf6",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "other motorsport series, no UAE or commercial angle",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -44677,29 +44874,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-28T09:22:16.248049+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "Oracle Red Bull Racing",
-        "search": "F1 search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "How To Nail A SIMPLY LOVELY Las Vegas GP Weekend!",
-        "feed_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNThOaWtac3hkVGV4OWdlcVJYS0prYkZHcEpqQXJ5MFpHbC1KWXoxVE1mQWUyakpuTm1tMTI4ZVAzdE5NenFSNXlWX2pFdGV3SHY1YjFCUnN3Zno2aEJWZmhNclNNNXNtMGhuZVp6d3dMcG1EcmwtZ2VJc0owNWE4Yl93?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNThOaWtac3hkVGV4OWdlcVJYS0prYkZHcEpqQXJ5MFpHbC1KWXoxVE1mQWUyakpuTm1tMTI4ZVAzdE5NenFSNXlWX2pFdGV3SHY1YjFCUnN3Zno2aEJWZmhNclNNNXNtMGhuZVp6d3dMcG1EcmwtZ2VJc0owNWE4Yl93?oc=5",
-        "published": "2026-11-27T22:16:40+00:00",
-        "published_label": "Sat 28 Nov, 02:16",
-        "summary": "How To Nail A SIMPLY LOVELY Las Vegas GP Weekend! Oracle Red Bull Racing",
-        "id": "64e879ae97d9",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "team content piece",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-11-28T09:22:16.248049+00:00"
       }
     ],
     "Cycling": [
@@ -44728,6 +44902,39 @@
       },
       {
         "section": "Cycling",
+        "source": "懂球帝",
+        "search": "Cycling search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "2027 UCI Cycling World Championships in Haute-Savoie: 110,000 tickets on sale December 15",
+        "feed_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1X1E3eWp0SzN4R1VHZmxwMkhCeWt0bjd2QXV1UmExbmhmWTczX3BNYkpmVlJPTEcwSWdCOHlTdWhTd0p6WHItN3dLYW5YUGM?oc=5",
+        "link": "https://m.dongqiudi.com/en/news/400906",
+        "published": "2026-12-11T19:48:00+00:00",
+        "published_label": "Fri 11 Dec, 23:48",
+        "summary": "2027 UCI Cycling World Championships in Haute-Savoie: 110,000 tickets on sale December 15 懂球帝",
+        "id": "3bda41cf79a5",
+        "bullets": [
+          "Tickets for the 2027 UCI Cycling World Championships in Haute-Savoie go on sale to the public on 15 December at 12:00. About 110,000 tickets are available in packs of three, priced from €12 to €90 for the best seats at some finals. Only packs are sold in this first phase, with a second phase likely in spring.",
+          "The championships run from 16 August to 5 September 2027, with competition in Haute-Savoie starting on 24 August. Organisers expect more than 15,000 athletes from 206 national federations across 20 world championships at 16 sites, with track cycling moved to Saint-Quentin-en-Yvelines near Paris. About 90% of competitions will be free to attend, and the road race will be held in Sallanches."
+        ],
+        "triaged": true,
+        "priority": 4,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "- Tickets for the 2027 UCI Cycling World Championships in Haute-Savoie open to the public on December 15 at 12:00. - Some 110,000 tickets are available in packs of three, with prices from 12 to 90 euros.\n\n- The championships run August 16 to September 5, 2027, with Haute-Savoie hosting from August 24. Tickets for the 2027 UCI Cycling World Championships in Haute-Savoie will go on sale to the general public on December 15 at 12:00, organisers have announced. Some 110,000 tickets are available, sold in packs of three, with prices starting at 12 euros and rising to 90 euros for the best seats at some finals. Only packs are on sale in this first phase; a second phase, likely in the spring, has yet to be detailed.",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00",
+        "summary_status": "done",
+        "label": "CYCLING",
+        "line": "[110,000 tickets go on sale] on 15 December for the 2027 UCI Cycling World Championships in Haute-Savoie.",
+        "angle": "The 2027 Worlds are a key date for UAE Team Emirates XRG riders, and the free-access model is a reference for fan engagement.",
+        "stat": {
+          "value": "110,000",
+          "label": "tickets on sale for the 2027 UCI Worlds"
+        }
+      },
+      {
+        "section": "Cycling",
         "source": "TravelMole",
         "search": "Cycling search",
         "lang": "en",
@@ -44740,15 +44947,25 @@
         "published_label": "Fri 11 Dec, 22:17",
         "summary": "Slovenia to host first full Giro d’Italia stage in 2027 TravelMole",
         "id": "f3edde8c1f75",
-        "bullets": [],
+        "bullets": [
+          "Slovenia will host a full Giro d'Italia stage for the first time on 9 May 2027, running from Ljubljana through the Notranjska region, the Karst and Slovenian Istria to finish in Koper. The previous day, the opening stage starting and finishing in Trieste, Italy, will cross Slovenian territory twice, so the two countries share the Grande Partenza of the 110th edition.",
+          "Slovenia's government has designated the event a national project of strategic importance to boost tourism, business and its global profile. The Giro is broadcast in around 200 countries to an estimated 600 million viewers, and a study of the 2025 race estimated €2.1 billion in direct and indirect spending. Slovenia is also considering a bid for a Tour de France Grand Départ and is preparing legislation on multi-year funding for major events."
+        ],
         "triaged": true,
         "priority": 4,
         "is_article": true,
-        "read_attempts": 1,
+        "read_attempts": 2,
         "copy": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.",
         "first_seen": "2026-12-11T21:29:40.240689+00:00",
         "summary_attempts": 1,
-        "summary_status": "unavailable"
+        "summary_status": "done",
+        "label": "CYCLING",
+        "line": "[Slovenia to host first full Giro d'Italia stage] on 9 May 2027, finishing in Koper.",
+        "angle": "Shows how host nations use Grand Tour stages for tourism and economic returns, a useful benchmark for UAE Tour and Abu Dhabi event-hosting cases.",
+        "stat": {
+          "value": "€2.1bn",
+          "label": "estimated spend generated by the 2025 Giro d'Italia"
+        }
       },
       {
         "section": "Cycling",
@@ -44920,6 +45137,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-11T17:03:34.011988+00:00"
+      },
+      {
+        "section": "Cycling",
+        "source": "CyclingUpToDate.com",
+        "search": "UAE Team Emirates watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Former Tour de France winner Nibali sends Tadej Pogacar warning - Highlights massive Paul Seixas potential",
+        "feed_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmxNVjVMRlcxa1QtWmhsMFdaVE01czhWUGdhdEZRLVNnbVBmdDNfUXpFamNvNlZ2aDNIQTI0Y2V1dnpHYlgwMVl3QW9sUXFvMXVDTVcwcHdzNkFWSG1TZkVNSEZ1dnAwaDFwS3F1cGlaT0pFMHNYWFExbmVmRk84WHVJb1VyZ3VWcHcwYWlnTENkczRZV3F2bHJMY1BGZVFUc3RkSEMzZGlpWDhHdXNUQlo2U2ZySTd5ZExoMWZvMWVJREMycEJjZTJIWEdmNk0wemNhNXZhTGw3Rm8?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmxNVjVMRlcxa1QtWmhsMFdaVE01czhWUGdhdEZRLVNnbVBmdDNfUXpFamNvNlZ2aDNIQTI0Y2V1dnpHYlgwMVl3QW9sUXFvMXVDTVcwcHdzNkFWSG1TZkVNSEZ1dnAwaDFwS3F1cGlaT0pFMHNYWFExbmVmRk84WHVJb1VyZ3VWcHcwYWlnTENkczRZV3F2bHJMY1BGZVFUc3RkSEMzZGlpWDhHdXNUQlo2U2ZySTd5ZExoMWZvMWVJREMycEJjZTJIWEdmNk0wemNhNXZhTGw3Rm8?oc=5",
+        "published": "2026-12-11T15:13:00+00:00",
+        "published_label": "Fri 11 Dec, 19:13",
+        "summary": "Former Tour de France winner Nibali sends Tadej Pogacar warning - Highlights massive Paul Seixas potential CyclingUpToDate.com",
+        "id": "c371683a49c2",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "opinion/talking-points piece",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Cycling",
@@ -45122,6 +45362,29 @@
           "value": "72km",
           "label": "of time trialling in the 2027 Tour de France"
         }
+      },
+      {
+        "section": "Cycling",
+        "source": "CyclingUpToDate.com",
+        "search": "UAE Team Emirates watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Guiding Isaac del Toro through the Alpe d'Huez was a 2026 highlight, Tadej Pogacar admits",
+        "feed_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS2J4WURpdk1hLVpUclU2MDc1VFV1RTBpQ2tPYzYzcnFhMkx2V3BsQl9MTHFKUUVNTHIwemlLUWhCMWlrRWJaSkNTUzJKRXVESjJISGl4ZkhMVTJrZTBzMnk2enRudEN6alhhaEoxaU5qSHctZjJ6YTJEZW1WNUE5ck1ZYUI4TENqU0VqS3VDd0VNNTR2Wk5rVUlkOXlvd3ZLOVdHNUhvVWZuMTBWTGwxNXdxSDNSYkRtNW9BekJhMFo?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS2J4WURpdk1hLVpUclU2MDc1VFV1RTBpQ2tPYzYzcnFhMkx2V3BsQl9MTHFKUUVNTHIwemlLUWhCMWlrRWJaSkNTUzJKRXVESjJISGl4ZkhMVTJrZTBzMnk2enRudEN6alhhaEoxaU5qSHctZjJ6YTJEZW1WNUE5ck1ZYUI4TENqU0VqS3VDd0VNNTR2Wk5rVUlkOXlvd3ZLOVdHNUhvVWZuMTBWTGwxNXdxSDNSYkRtNW9BekJhMFo?oc=5",
+        "published": "2026-12-11T11:53:00+00:00",
+        "published_label": "Fri 11 Dec, 15:53",
+        "summary": "Guiding Isaac del Toro through the Alpe d'Huez was a 2026 highlight, Tadej Pogacar admits CyclingUpToDate.com",
+        "id": "1b684ffaf689",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "Cycling",
@@ -53681,32 +53944,32 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-11-28T16:53:57.064054+00:00"
-      },
+      }
+    ],
+    "UAE Pro League & GCC Football": [
       {
-        "section": "Cycling",
-        "source": "Cyclingnews",
-        "search": "Cyclingnews",
+        "section": "UAE Pro League & GCC Football",
+        "source": "OneFootball",
+        "search": "GCC football search",
         "lang": "en",
         "kind": "gnews",
-        "wide": false,
-        "title": "'It's always sour to lose' admits Tibor Del Grosso after going second to Thibau Nys in Ostrava at World Cup opener",
-        "feed_link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNanRTSDJ4ZG9UbmJzdnJWQ3dqSnBRX0E5dTNMY05FZVJEY2ZzcUxlZU1JMF82ckhWc3ZwdzhNQ2ZlZm0xbzA1WElidkRPXzdKVnlqQWZZcEFJQjJfeTNEdlZ0elNBNG9LeEFxNE93TENqdmdvOFlsVXhETzVmV3d4SnFWbFN3M1RsRWw3eXJzMk44SWlscjlOSFE1QUtxWWI2bElWQlplUkxhWmJRWDRkR3MtemRNYjRTZUtUci1Wc1Q5bDN5VFVBUkpCVE9HLUNBWGtVcjRpYmhyS3NuY1c3aUx1Qmw2eHpQVXhFUEM4SnBuNjdnQmtueA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNanRTSDJ4ZG9UbmJzdnJWQ3dqSnBRX0E5dTNMY05FZVJEY2ZzcUxlZU1JMF82ckhWc3ZwdzhNQ2ZlZm0xbzA1WElidkRPXzdKVnlqQWZZcEFJQjJfeTNEdlZ0elNBNG9LeEFxNE93TENqdmdvOFlsVXhETzVmV3d4SnFWbFN3M1RsRWw3eXJzMk44SWlscjlOSFE1QUtxWWI2bElWQlplUkxhWmJRWDRkR3MtemRNYjRTZUtUci1Wc1Q5bDN5VFVBUkpCVE9HLUNBWGtVcjRpYmhyS3NuY1c3aUx1Qmw2eHpQVXhFUEM4SnBuNjdnQmtueA?oc=5",
-        "published": "2026-11-27T22:02:00+00:00",
-        "published_label": "Sat 28 Nov, 02:02",
-        "summary": "'It's always sour to lose' admits Tibor Del Grosso after going second to Thibau Nys in Ostrava at World Cup opener Cyclingnews",
-        "id": "a03b4ac9adf3",
+        "wide": true,
+        "title": "Melhores momentos: Al Ittihad 1-1 Al Ahli (Saudi Pro League)",
+        "feed_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmtBVzNlUkFBMWJVd0xqaHhLNnJyc1dHQ2lnZk4wc2ppcXI4OE00eFNQRG1OQXhLWGtOeDVKMXU1MVQzaTljdElfZGh6MlJ3ZjNPS0FuNWxYV1NkeWwxT2dadTY3TUt2bnBTUWRxRFprWnpXdVJCYkFVbi1iUWZoUDRkYk9CeWU4WVJhM2VBYmEwcFFtcHoxeUdLZjJFMzls?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmtBVzNlUkFBMWJVd0xqaHhLNnJyc1dHQ2lnZk4wc2ppcXI4OE00eFNQRG1OQXhLWGtOeDVKMXU1MVQzaTljdElfZGh6MlJ3ZjNPS0FuNWxYV1NkeWwxT2dadTY3TUt2bnBTUWRxRFprWnpXdVJCYkFVbi1iUWZoUDRkYk9CeWU4WVJhM2VBYmEwcFFtcHoxeUdLZjJFMzls?oc=5",
+        "published": "2026-12-11T21:49:41+00:00",
+        "published_label": "Sat 12 Dec, 01:49",
+        "summary": "Melhores momentos: Al Ittihad 1-1 Al Ahli (Saudi Pro League) OneFootball",
+        "id": "920087713dc4",
         "bullets": [],
         "triaged": true,
         "priority": 5,
         "summary_status": "skipped",
-        "skip_reason": "cyclocross race result, not in cycling keep rules",
+        "skip_reason": "match highlights video page",
         "is_article": true,
         "copy": "",
-        "first_seen": "2026-11-28T10:54:56.330152+00:00"
-      }
-    ],
-    "UAE Pro League & GCC Football": [
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
+      },
       {
         "section": "UAE Pro League & GCC Football",
         "source": "OneFootball",
@@ -53729,6 +53992,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-11T21:29:40.240689+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "ESPN Singapore",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Al Ittihad 1-1 Al Ahli (12 Dec, 2026) Team Stats",
+        "feed_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGlTVFF0SXlmczJxdXVFb3N2RVpZOVlyQWxQc3d1MTBNMFAzMnlSbW5QWjdLM1M3MlhCbE1wQmtHM0hNZVZLRGNYWGllaHFZUEtTa09YeEx6ZmhBSjVobHdPOUNvVlZxYncyQmhsRWx6Ti0yTEdfOHhlUHFTRHk5OA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGlTVFF0SXlmczJxdXVFb3N2RVpZOVlyQWxQc3d1MTBNMFAzMnlSbW5QWjdLM1M3MlhCbE1wQmtHM0hNZVZLRGNYWGllaHFZUEtTa09YeEx6ZmhBSjVobHdPOUNvVlZxYncyQmhsRWx6Ti0yTEdfOHhlUHFTRHk5OA?oc=5",
+        "published": "2026-12-11T20:39:19+00:00",
+        "published_label": "Sat 12 Dec, 00:39",
+        "summary": "Al Ittihad 1-1 Al Ahli (12 Dec, 2026) Team Stats ESPN Singapore",
+        "id": "44696e6e67a6",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "match stats page, not headline news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-11T22:25:07.360114+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -65669,13 +65955,13 @@
       }
     ]
   },
-  "total": 2687,
+  "total": 2698,
   "edition": {
-    "drafted_at": "2026-12-11T21:32:13.658299+00:00",
+    "drafted_at": "2026-12-11T22:26:29.864675+00:00",
     "days": 14,
     "headline": [
       "Abu Dhabi extended to 2040.",
-      "L'Imad takes over in 2027."
+      "L'Imad takes title role in 2027."
     ],
     "stats": [
       {
@@ -65695,14 +65981,14 @@
       },
       {
         "value": "22",
-        "label": "points: Al Wasl lead the ADNOC Pro League after 10",
-        "id": "672704891ad5"
+        "label": "points: Al Wasl top the ADNOC Pro League after 10",
+        "id": "0cf1c985ae12"
       }
     ],
     "watch": {
       "id": "6ebeb2c3ffa3",
-      "lead": "L'Imad Holding replaces Etihad Airways as Abu Dhabi Grand Prix title sponsor from 2027.",
-      "text": "ADNOC is the race's founding partner, so a new title sponsor changes the commercial setting around its biggest property. With the hosting deal now running to 2040, ADNOC should plan how it works alongside L'Imad. See [Gulf News]."
+      "lead": "L'Imad Holding replaces Etihad as Abu Dhabi Grand Prix title sponsor from 2027.",
+      "text": "ADNOC is founding partner of the Grand Prix, which is now extended to 2040. A new title sponsor changes the commercial landscape around the race, so ADNOC should review how its role is presented in [Gulf News] coverage."
     }
   }
 }
