@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:42:28.786089+00:00",
-  "generated_label": "Tuesday 15 December 2026, 01:42 GST",
+  "generated_at": "2026-12-14T23:26:19.482545+00:00",
+  "generated_label": "Tuesday 15 December 2026, 03:26 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -5996,6 +5996,29 @@
     "Business of Sport": [
       {
         "section": "Business of Sport",
+        "source": "Chosunbiz",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Buddy Friends sponsors Laotian soccer club to promote biodiversity and ESG",
+        "feed_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91YUl1OUtHMU1WTHR6TlhnY0xSbktLMy1BNDJGZnJBVFNQWEZERmJwaVhVZEh4NkFQU2o1MVo5OUkwVFNqanROZXZtdnl3by15U2tGY1ZGbVVyRVQxOXV5ZjdvbFhqNjZYcDRzVERrR01zWHY4d2NtZFgwVXhhamvSAZMBQVVfeXFMT0VJTnJCWkZidFVST1UzWWo3RFk5dnY1ckRxZlRpVGRrT1dYNkI1eWlvQldENy1La1dsS3ZFQ2FoMWlVM2dUMHNod1V5SVZXSjRZTWJjSG0wMmVWakxjbGUwcW5kZ1JFMV9UczBONU1RQnZrcU80Sjg2b0FhNHp4ZnFwU1hZMzVYRlZveG5odGJpa0lJ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91YUl1OUtHMU1WTHR6TlhnY0xSbktLMy1BNDJGZnJBVFNQWEZERmJwaVhVZEh4NkFQU2o1MVo5OUkwVFNqanROZXZtdnl3by15U2tGY1ZGbVVyRVQxOXV5ZjdvbFhqNjZYcDRzVERrR01zWHY4d2NtZFgwVXhhamvSAZMBQVVfeXFMT0VJTnJCWkZidFVST1UzWWo3RFk5dnY1ckRxZlRpVGRrT1dYNkI1eWlvQldENy1La1dsS3ZFQ2FoMWlVM2dUMHNod1V5SVZXSjRZTWJjSG0wMmVWakxjbGUwcW5kZ1JFMV9UczBONU1RQnZrcU80Sjg2b0FhNHp4ZnFwU1hZMzVYRlZveG5odGJpa0lJ?oc=5",
+        "published": "2026-12-14T23:00:00+00:00",
+        "published_label": "Tue 15 Dec, 03:00",
+        "summary": "Buddy Friends sponsors Laotian soccer club to promote biodiversity and ESG Chosunbiz",
+        "id": "fdab4aefa7e4",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "local club sponsorship in Laos, no Gulf or ADNOC link",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
+      },
+      {
+        "section": "Business of Sport",
         "source": "Mediaite",
         "search": "Sports business search",
         "lang": "en",
@@ -6947,13 +6970,24 @@
         "published_label": "Mon 14 Dec, 13:08",
         "summary": "Introducing Beach World Series: A new global beach volleyball festival launches in Dubai in 2027 Volleyball World",
         "id": "9ceb3a5f566c",
-        "bullets": [],
+        "bullets": [
+          "The FIVB and Volleyball World have launched Beach World Series, a new global beach volleyball festival series. The first season opens at Dubai's Kite Beach, with the Burj Al Arab as the backdrop, from 20 to 24 January 2027, before the series moves to the USA, Canada and Spain. Dubai Sports Council is the founding host on a five-year partnership.",
+          "Each stop features 32 women's and 32 men's teams in a single-elimination draw, with equal prize money, and every match counts towards LA28 Olympic Games qualification. The series carries more prize money and ranking points than Beach Elite, and is accompanied by an all-day Beach City Festival. Dubai Sports Council's Saeed Hareb said the deal aims to make Dubai the permanent home of the season opener, supporting sports tourism and youth participation under the Dubai Sports Strategic Plan 2033."
+        ],
         "triaged": true,
         "priority": 4,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Festival energy, the world’s best athletes and iconic destinations come together in one new series, starting in the UAE and continuing in the USA, Canada and Spain. The FIVB and Volleyball World today launch Beach World Series, a new global beach volleyball series that brings the world's best athletes to iconic destinations around the globe, surrounded by a festival of music, lifestyle and entertainment.\n\nThe first season opens on the sand at Dubai’s Kite Beach, with the Burj Al Arab as the backdrop, from 20 to 24 January 2027. Dubai Sports Council is the founding host on a five-year partnership, before the series heads to the USA, Canada and Spain for 2027.",
-        "first_seen": "2026-12-14T21:42:28.786089+00:00"
+        "first_seen": "2026-12-14T21:42:28.786089+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[Dubai hosts the first Beach World Series] from 20 to 24 January 2027 under a five-year deal with the FIVB.",
+        "angle": "Another major international event joins the UAE calendar through a five-year host deal, showing the competition for event hosting and sports tourism that ADNOC's own properties operate within.",
+        "stat": {
+          "value": "5",
+          "label": "years: Dubai Sports Council's founding host partnership"
+        }
       },
       {
         "section": "Business of Sport",
@@ -7046,6 +7080,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-14T21:42:28.786089+00:00"
+      },
+      {
+        "section": "Business of Sport",
+        "source": "BBC",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Manchester City appeal against guilty verdict on breaching Premier League financial rules begins",
+        "feed_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NWjROcjBBbjBsZHBzc0RjeUhWSUE5ekZRbW90Z1lUX1VKWGdDYVlXTVk2dkFxejhHNEhGUmVURDJvRVV6WnlBUEU0aHhjN0YySm5mZmNEOUs2SmpsZkJkcEliN3BWQksy?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NWjROcjBBbjBsZHBzc0RjeUhWSUE5ekZRbW90Z1lUX1VKWGdDYVlXTVk2dkFxejhHNEhGUmVURDJvRVV6WnlBUEU0aHhjN0YySm5mZmNEOUs2SmpsZkJkcEliN3BWQksy?oc=5",
+        "published": "2026-12-14T08:44:40+00:00",
+        "published_label": "Mon 14 Dec, 12:44",
+        "summary": "Manchester City appeal against guilty verdict on breaching Premier League financial rules begins BBC",
+        "id": "8528b531afc7",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
       },
       {
         "section": "Business of Sport",
@@ -23501,29 +23558,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-01T19:57:41.325650+00:00"
-      },
-      {
-        "section": "Business of Sport",
-        "source": "B&T",
-        "search": "Sports business search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "The Long & Short Game Of Sports Sponsorship",
-        "feed_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVmllZTZZMnlsaHVnX0hKSjNwMWRrVkRUOWhEVnZidHBPUWpVUjQ2VDFYV1F5YUw1RlU1RTF5R1JRRzA1RUREQUhJOGdUbUVIdmFvalN1TEdtak1fX0FCNUhBMF9YT0pjeV9QREdPVjdhTjBBU2c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVmllZTZZMnlsaHVnX0hKSjNwMWRrVkRUOWhEVnZidHBPUWpVUjQ2VDFYV1F5YUw1RlU1RTF5R1JRRzA1RUREQUhJOGdUbUVIdmFvalN1TEdtak1fX0FCNUhBMF9YT0pjeV9QREdPVjdhTjBBU2c?oc=5",
-        "published": "2026-11-30T23:12:02+00:00",
-        "published_label": "Tue 01 Dec, 03:12",
-        "summary": "The Long & Short Game Of Sports Sponsorship B&T",
-        "id": "78078e324acf",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "generic opinion feature, no news",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-01T19:57:41.325650+00:00"
       }
     ],
     "Formula 1 & Motorsport": [
@@ -23549,6 +23583,29 @@
         "is_article": false,
         "copy": "",
         "first_seen": "2026-12-09T13:32:08.075267+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Yahoo Sports",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Christian Horner Ruled Out for Team Principal Role, Claims Veteran F1 Journo: ‘Ferrari Doesn't Need a Revolution'",
+        "feed_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUpkOHdMS0oyc1p2cmRacDRkV3htckRpcmJZM3ZNbURXOVA0S0hEUkpwSUxnV2R3VDVoWWNyNzVkNlZXOW1qLUw4eElrTXJpTnQySm9DMlNaYVlZcWFselVBdjljTi15N09SZFRIb1JBZ2x4d2NkRkJlUU1KUEtYUXdsbVpMWDgxd1lNVHpvQUh4c0U?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUpkOHdMS0oyc1p2cmRacDRkV3htckRpcmJZM3ZNbURXOVA0S0hEUkpwSUxnV2R3VDVoWWNyNzVkNlZXOW1qLUw4eElrTXJpTnQySm9DMlNaYVlZcWFselVBdjljTi15N09SZFRIb1JBZ2x4d2NkRkJlUU1KUEtYUXdsbVpMWDgxd1lNVHpvQUh4c0U?oc=5",
+        "published": "2026-12-14T20:35:51+00:00",
+        "published_label": "Tue 15 Dec, 00:35",
+        "summary": "Christian Horner Ruled Out for Team Principal Role, Claims Veteran F1 Journo: ‘Ferrari Doesn't Need a Revolution' Yahoo Sports",
+        "id": "1f002edcf46d",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "opinion and speculation on Ferrari leadership, no new facts",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -23984,6 +24041,29 @@
       },
       {
         "section": "Formula 1 & Motorsport",
+        "source": "New York Post",
+        "search": "Abu Dhabi GP watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Ferrari team principal Fred Vasseur quits for ‘personal reasons’ in shocker",
+        "feed_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGx1S2hWdEVySDVsYk1WSEpKZzNNbkVoX2lyb19iUkR1SVdlamVabjVHcmctbHJjUVRkZUNrVVladEFJSllsR1Z0SFU2SE5hTlZQNVVyOVB3b3JwRzJYMlVFQ0Zxdm9jVEdKZ3lhbjk2VmtiNi1CeC02SlVrb2VNeHVSajJxbmlNbGZsU19qSElGNnRoMU5LTTBNT0lTbGxXSjRHWmlFem9neG1NWS1Gdw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGx1S2hWdEVySDVsYk1WSEpKZzNNbkVoX2lyb19iUkR1SVdlamVabjVHcmctbHJjUVRkZUNrVVladEFJSllsR1Z0SFU2SE5hTlZQNVVyOVB3b3JwRzJYMlVFQ0Zxdm9jVEdKZ3lhbjk2VmtiNi1CeC02SlVrb2VNeHVSajJxbmlNbGZsU19qSElGNnRoMU5LTTBNT0lTbGxXSjRHWmlFem9neG1NWS1Gdw?oc=5",
+        "published": "2026-12-14T13:50:00+00:00",
+        "published_label": "Mon 14 Dec, 17:50",
+        "summary": "Ferrari team principal Fred Vasseur quits for ‘personal reasons’ in shocker New York Post",
+        "id": "80bbbc20454b",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
         "source": "Autosport",
         "search": "Autosport",
         "lang": "en",
@@ -24190,6 +24270,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-14T21:42:28.786089+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "ESPN",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+        "feed_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXy03RDUyZlpyY09MUURkSUphUzJJSVowdGNwWFRMVmNPVGF5M1prNzE0b0VXendSaFRVU3loZkxtbkVSQVRzbEVROGcyVkNiczlCN3dVdmpua2RzLWZ5Y19GT3lPQW1lMXFkTnRWWFBnWi1helF3N21QWUthNnBvd2VYUlJNaXRaX2U0STJwQUJMTmF1V3I3Uk5RWXFaemlEZEow?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXy03RDUyZlpyY09MUURkSUphUzJJSVowdGNwWFRMVmNPVGF5M1prNzE0b0VXendSaFRVU3loZkxtbkVSQVRzbEVROGcyVkNiczlCN3dVdmpua2RzLWZ5Y19GT3lPQW1lMXFkTnRWWFBnWi1helF3N21QWUthNnBvd2VYUlJNaXRaX2U0STJwQUJMTmF1V3I3Uk5RWXFaemlEZEow?oc=5",
+        "published": "2026-12-14T11:00:00+00:00",
+        "published_label": "Mon 14 Dec, 15:00",
+        "summary": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc ESPN",
+        "id": "0feae94899df",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -45579,6 +45682,29 @@
       },
       {
         "section": "Cycling",
+        "source": "Cyclingnews",
+        "search": "Cyclingnews",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "‘Everyone was screaming my name’ - Zoe Bäckstedt blown away by Glasgow crowds but narrowly misses the podium at UCI Cyclo-cross World Cup",
+        "feed_link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcVRmRGItbk0xWnhTU1B1US1xek9YTnlfbmpXTUZJNERRbVhBaHFhZ1I3aXpSb2NkbTlEaUc2aVRxdFIzU045SDU1amNpRnE4R0J2Z0hrUTdVSUJJdnQyQUVqaC1pNURNVExxSGsxXy1FWlAzTFpiVUpsTHYwWGc2RHlJdVFTRkEzOHgySnhNTV95aWwzTGNzbFhtS0hNcVN2WnpmSWJwVEJ2Z1QzU253dVJ3TFA2WG9zNF9wejFscnY1aVdnMXNkRmgtMng4M3Q3eV9tdWE4WVFHdGt0RXhIUFZlWVdwaXlDWmJCMXRtVnM3c0dnc3lDX04xMFpPZ25odzR6Nl9BS1pCM0drdFJBbGlWRGROTjNV?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcVRmRGItbk0xWnhTU1B1US1xek9YTnlfbmpXTUZJNERRbVhBaHFhZ1I3aXpSb2NkbTlEaUc2aVRxdFIzU045SDU1amNpRnE4R0J2Z0hrUTdVSUJJdnQyQUVqaC1pNURNVExxSGsxXy1FWlAzTFpiVUpsTHYwWGc2RHlJdVFTRkEzOHgySnhNTV95aWwzTGNzbFhtS0hNcVN2WnpmSWJwVEJ2Z1QzU253dVJ3TFA2WG9zNF9wejFscnY1aVdnMXNkRmgtMng4M3Q3eV9tdWE4WVFHdGt0RXhIUFZlWVdwaXlDWmJCMXRtVnM3c0dnc3lDX04xMFpPZ25odzR6Nl9BS1pCM0drdFJBbGlWRGROTjNV?oc=5",
+        "published": "2026-12-14T12:07:58+00:00",
+        "published_label": "Mon 14 Dec, 16:07",
+        "summary": "‘Everyone was screaming my name’ - Zoe Bäckstedt blown away by Glasgow crowds but narrowly misses the podium at UCI Cyclo-cross World Cup Cyclingnews",
+        "id": "b8847a8a85ae",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "cyclo-cross race report, no UAE or Team XRG link",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
+      },
+      {
+        "section": "Cycling",
         "source": "CyclingUpToDate.com",
         "search": "Cycling search",
         "lang": "en",
@@ -54307,32 +54433,32 @@
         "label": "CYCLING",
         "line": "[Juan Ayuso admits a rocky first year] at Lidl-Trek, after leaving UAE Team Emirates-XRG with the Tour de France as his main goal.",
         "angle": "Ayuso's comments touch on leadership roles at UAE Team Emirates XRG, the team ADNOC backs, and on how former riders are viewed."
-      },
-      {
-        "section": "Cycling",
-        "source": "Qatar Tribune",
-        "search": "UAE Team Emirates watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Pogacar to auction his bicycles to honour late Welsh cyclist Finlay Tarling",
-        "feed_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWJWS21VM01LMmtvQkR1eFJ3MTNqVWhXQ3E0ZkVRRE9TYVNJXzF0VEoxbHNYckp4OGRMZ1Q3SF9saktZU1Myb3AySzhGTlpSYmthbkNobEdsMGZBVTlPSjNxd21vSUQ5ak9UcUdwT1U4dWhSam8wR05LRUF4QVRZWTExeVI2eWFGVVVGdFhTcWZjWXhoQ2ZEaG5vZTVGTUJBYWlRbGFQZmNFdEg5M2FpZFRPZlZfTnZzVGtscEFZSHhLMGFqaFE?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWJWS21VM01LMmtvQkR1eFJ3MTNqVWhXQ3E0ZkVRRE9TYVNJXzF0VEoxbHNYckp4OGRMZ1Q3SF9saktZU1Myb3AySzhGTlpSYmthbkNobEdsMGZBVTlPSjNxd21vSUQ5ak9UcUdwT1U4dWhSam8wR05LRUF4QVRZWTExeVI2eWFGVVVGdFhTcWZjWXhoQ2ZEaG5vZTVGTUJBYWlRbGFQZmNFdEg5M2FpZFRPZlZfTnZzVGtscEFZSHhLMGFqaFE?oc=5",
-        "published": "2026-11-30T23:26:12+00:00",
-        "published_label": "Tue 01 Dec, 03:26",
-        "summary": "Pogacar to auction his bicycles to honour late Welsh cyclist Finlay Tarling Qatar Tribune",
-        "id": "6050ecc29c32",
-        "bullets": [],
-        "triaged": true,
-        "priority": 6,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-01T19:57:41.325650+00:00"
       }
     ],
     "UAE Pro League & GCC Football": [
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "World Soccer Talk",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Cristiano Ronaldo avoids biggest Saudi Pro League market value shock as Al-Nassr teammate Kingsley Coman ta...",
+        "feed_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTEdDal9wcUllcl9IUk5qMk5HTzVYdVhRN2lYOEFZcTRLUU05X2gtSDdic1dlTU1fWEJ6X2hBTWM3emMzdF9QN0xVSzI5UlYxQmtwQkg5Z2pESGU2cjFVM2VIQ21KcFhrUnBsRHA3SWFGTFdEV1dvYmRkdElFX3AwZ0xRU2ZEcnA3b2RJSWtCd2pta2R1dE1NV3dCNFh2MjRHWGE5RzRJNFYxZVBEalF5MnVKVFkxUkJUb0Y1cmJzX1JZejkzbWVqNmlVaUFFYmZiZjBrWk9LcWRYVUlDTExacE05VEtfX0dzZ2fSAe4BQVVfeXFMTkJqYUFMNEVabXRod0ZOdzJGaTRRNXl6Um9rdzJoVmJzdlR1ZEpDSjZQdXhSVU1ibXh2dDFINXRoa3ZOcVQ5MmNXYlJWd0pFOXBmZ181Y3ZKM3BvUnRfbmF6OU5DZHV2RnBnM1lkY2lpR1NDTXJCRlFqS2hTYzRyTENFekVyaTBtR0pmMXdYdWhRTVZ0cFMxbUkwYUNia0YtdHFNSS02Ylg4Q2pRTmtfbTB0eWVfUmdKQjdWakt0Snl2SUNXUDhNell1bWt2MTBuczdXMnRoamxodGc3T1VibFk5dHg5S2h6V2stSDRqZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTEdDal9wcUllcl9IUk5qMk5HTzVYdVhRN2lYOEFZcTRLUU05X2gtSDdic1dlTU1fWEJ6X2hBTWM3emMzdF9QN0xVSzI5UlYxQmtwQkg5Z2pESGU2cjFVM2VIQ21KcFhrUnBsRHA3SWFGTFdEV1dvYmRkdElFX3AwZ0xRU2ZEcnA3b2RJSWtCd2pta2R1dE1NV3dCNFh2MjRHWGE5RzRJNFYxZVBEalF5MnVKVFkxUkJUb0Y1cmJzX1JZejkzbWVqNmlVaUFFYmZiZjBrWk9LcWRYVUlDTExacE05VEtfX0dzZ2fSAe4BQVVfeXFMTkJqYUFMNEVabXRod0ZOdzJGaTRRNXl6Um9rdzJoVmJzdlR1ZEpDSjZQdXhSVU1ibXh2dDFINXRoa3ZOcVQ5MmNXYlJWd0pFOXBmZ181Y3ZKM3BvUnRfbmF6OU5DZHV2RnBnM1lkY2lpR1NDTXJCRlFqS2hTYzRyTENFekVyaTBtR0pmMXdYdWhRTVZ0cFMxbUkwYUNia0YtdHFNSS02Ylg4Q2pRTmtfbTB0eWVfUmdKQjdWakt0Snl2SUNXUDhNell1bWt2MTBuczdXMnRoamxodGc3T1VibFk5dHg5S2h6V2stSDRqZw?oc=5",
+        "published": "2026-12-14T23:00:13+00:00",
+        "published_label": "Tue 15 Dec, 03:00",
+        "summary": "Cristiano Ronaldo avoids biggest Saudi Pro League market value shock as Al-Nassr teammate Kingsley Coman ta... World Soccer Talk",
+        "id": "e7d4f4f39523",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "player market-value ranking piece, no new commercial news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
+      },
       {
         "section": "UAE Pro League & GCC Football",
         "source": "Bolavip US",
@@ -54680,6 +54806,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-14T21:42:28.786089+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "Goal.com",
+        "search": "Pro League watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "How to buy Al Ain vs Al Sadd tickets: Super Shield Dates, ticket prices & more",
+        "feed_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjMyTGU0RUJYTmQzU2VpejVLV0dTa1lJZjE1d3F0bWVoNERmS2ViU1MydmNsTUZwZHN2Xy1BWVVPX2l6T1JOUWhyYzNzbnRoSnZDT3lXR2VFOGoxM3QwVHRJcDdpNWp1Z3RfWl8wOUQ5THVCamZGbzVJaDBKNU1mLWk3Wm5ral9nWV95RQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjMyTGU0RUJYTmQzU2VpejVLV0dTa1lJZjE1d3F0bWVoNERmS2ViU1MydmNsTUZwZHN2Xy1BWVVPX2l6T1JOUWhyYzNzbnRoSnZDT3lXR2VFOGoxM3QwVHRJcDdpNWp1Z3RfWl8wOUQ5THVCamZGbzVJaDBKNU1mLWk3Wm5ral9nWV95RQ?oc=5",
+        "published": "2026-12-14T08:09:06+00:00",
+        "published_label": "Mon 14 Dec, 12:09",
+        "summary": "How to buy Al Ain vs Al Sadd tickets: Super Shield Dates, ticket prices & more Goal.com",
+        "id": "06662608d7e0",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "ticket-buying guide, not news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -66007,32 +66156,32 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-01T18:01:54.215540+00:00"
-      },
+      }
+    ],
+    "Running & Endurance": [
       {
-        "section": "UAE Pro League & GCC Football",
-        "source": "Goal.com",
-        "search": "Pro League watch",
+        "section": "Running & Endurance",
+        "source": "World-Track",
+        "search": "Marathon watch",
         "lang": "en",
         "kind": "gnews",
         "wide": true,
-        "title": "Can Ashley Sanchez deliver again, Sophia Wilson's growing influence and five keys for the USWNT against Jamaica in CONCACAF W Championship semifinals",
-        "feed_link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNQndOU3FVZllnblh5SlhDalRHLWpaNGtSR2J0OEU0RF9DaVVfd2xmNWNRaFdDcDREX1ItWS1ZTG5uSXM2UUVhVWU2dk9mWVFobUd4ZzFsa0gzY3dVNUZyU2V0dmNXeFQ1aFMwM1M4ZVhWMTJLeVJ0anV6SXpuajZXSHZjbFdVQVJ1N0VGXzVaa21OcTEwQll0OTdvMWtHYnlhNWNsRFdQSS1id1RlRnJsQm54ODFOaFNwTHJncENWWHAxeEpndXVlTUNfbUlCU056RWFCN3AyVWsxNzd5YUtLTTFpeE1Kai1COEc1cTRJdTFmSEFGNjh3c3JOZlU3OU9jOVVvMXFSci02d0dieDZlZkRsNlkwLVR6WFRSWV9HRGR1eFJSNHV6dWpxUkxtZThvdmdEYk96Rm5TZVFydUg4bG9mWnk5a1FrS3VJV0xoUlQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNQndOU3FVZllnblh5SlhDalRHLWpaNGtSR2J0OEU0RF9DaVVfd2xmNWNRaFdDcDREX1ItWS1ZTG5uSXM2UUVhVWU2dk9mWVFobUd4ZzFsa0gzY3dVNUZyU2V0dmNXeFQ1aFMwM1M4ZVhWMTJLeVJ0anV6SXpuajZXSHZjbFdVQVJ1N0VGXzVaa21OcTEwQll0OTdvMWtHYnlhNWNsRFdQSS1id1RlRnJsQm54ODFOaFNwTHJncENWWHAxeEpndXVlTUNfbUlCU056RWFCN3AyVWsxNzd5YUtLTTFpeE1Kai1COEc1cTRJdTFmSEFGNjh3c3JOZlU3OU9jOVVvMXFSci02d0dieDZlZkRsNlkwLVR6WFRSWV9HRGR1eFJSNHV6dWpxUkxtZThvdmdEYk96Rm5TZVFydUg4bG9mWnk5a1FrS3VJV0xoUlQ?oc=5",
-        "published": "2026-11-30T23:20:44+00:00",
-        "published_label": "Tue 01 Dec, 03:20",
-        "summary": "Can Ashley Sanchez deliver again, Sophia Wilson's growing influence and five keys for the USWNT against Jamaica in CONCACAF W Championship semifinals Goal.com",
-        "id": "9b5aea9a4105",
+        "title": "Battocletti (25:47), Regasa Lead Weekly Top Performances (Dec. 7–13) - World-Track",
+        "feed_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWlXY1NQNW5BdFY4R3hoV1FZaVdvMDhYQmpudUMxMlFfSVdTMC1yVlJGdW5MNXBKQ2hzTkFzOThndi1iN1IycHM2ZmIxVm5TZjlSSkxrRG5vM1BtZU0zdDZYclNyeng2QURzaFlIUnFuWmJNX182X19OSzVPTkU1NVh6dw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWlXY1NQNW5BdFY4R3hoV1FZaVdvMDhYQmpudUMxMlFfSVdTMC1yVlJGdW5MNXBKQ2hzTkFzOThndi1iN1IycHM2ZmIxVm5TZjlSSkxrRG5vM1BtZU0zdDZYclNyeng2QURzaFlIUnFuWmJNX182X19OSzVPTkU1NVh6dw?oc=5",
+        "published": "2026-12-14T09:33:10+00:00",
+        "published_label": "Mon 14 Dec, 13:33",
+        "summary": "Battocletti (25:47), Regasa Lead Weekly Top Performances (Dec. 7–13) World-Track",
+        "id": "beb3e0c4ddc6",
         "bullets": [],
         "triaged": true,
         "priority": 5,
         "summary_status": "skipped",
-        "skip_reason": "match preview, USWNT",
+        "skip_reason": "weekly athletics results, not marathon or UAE news",
         "is_article": true,
         "copy": "",
-        "first_seen": "2026-12-01T23:13:34.556650+00:00"
-      }
-    ],
-    "Running & Endurance": [
+        "first_seen": "2026-12-14T23:26:19.482545+00:00"
+      },
       {
         "section": "Running & Endurance",
         "source": "Sport News Africa",
@@ -66529,19 +66678,19 @@
       }
     ]
   },
-  "total": 2728,
+  "total": 2734,
   "edition": {
-    "drafted_at": "2026-12-14T21:44:33.855404+00:00",
+    "drafted_at": "2026-12-14T23:27:13.563248+00:00",
     "days": 14,
     "headline": [
-      "Abu Dhabi GP runs to 2040.",
+      "Grand Prix secured to 2040.",
       "L'Imad leads from 2027."
     ],
     "stats": [
       {
         "value": "2040",
-        "label": "year the Abu Dhabi Grand Prix contract now runs to",
-        "id": "2502fd2c1123"
+        "label": "year Abu Dhabi's F1 hosting agreement now runs to",
+        "id": "8a3b7a731ae9"
       },
       {
         "value": "205,000",
@@ -66554,15 +66703,15 @@
         "id": "cea3cc418cfb"
       },
       {
-        "value": "22",
-        "label": "points: Al Wasl lead the ADNOC Pro League after 10",
-        "id": "672704891ad5"
+        "value": "15 Feb",
+        "label": "Pogačar's 2027 season opener at the UAE Tour",
+        "id": "3d3ee5e49fab"
       }
     ],
     "watch": {
       "id": "8a3b7a731ae9",
-      "lead": "Abu Dhabi Grand Prix is secured to 2040, with a new title partner.",
-      "text": "[Gulf News] reports that L'Imad Holding becomes title partner from the 2027 season. ADNOC, as founding partner, should confirm how its role and visibility sit alongside the new title sponsor."
+      "lead": "Abu Dhabi Grand Prix runs to 2040, with L'Imad replacing Etihad as title sponsor.",
+      "text": "ADNOC is founding partner of the race, so a new title sponsor from 2027 changes the partner line-up around it. [Gulf News] reports the details; the extension gives long-term certainty for activation planning."
     }
   }
 }
