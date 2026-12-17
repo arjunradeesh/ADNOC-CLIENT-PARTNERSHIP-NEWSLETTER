@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:17:15.096631+00:00",
-  "generated_label": "Thursday 17 December 2026, 15:17 GST",
+  "generated_at": "2026-12-17T11:55:07.378622+00:00",
+  "generated_label": "Thursday 17 December 2026, 15:55 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -13,6 +13,29 @@
   ],
   "sections": {
     "ADNOC & Partner News": [
+      {
+        "section": "ADNOC & Partner News",
+        "source": "The Blunt Times",
+        "search": "ADNOC watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "LANXESS and ADNOC Distribution Partner to Accelerate ADNOC Voyager's Expansion into Aviation, Data Centers and Specialty Applications",
+        "feed_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZkc2Z3U0Tm5tZG1obEJRS0VSb2tSbXlrMW9SX24xWXJoYTRCSzNOTERrbGkwcWV1d0VhNkN2bmRZYzFSN3BPUjllanRoYjhYU1FxVEE5THBvYURNN2lfMzY1eEpjVnBwQTZYck9HMzRJaUJrbHNRdVdHSnVhQlBlYkM2TkFfbUlYcmdzRU8yWjVCV19lQV90MFBIWXlSWVNEdFJZdUUwVllGb1RGckI3TDIwTWlvYTNvNFhlNGpnTjFOTTRyOXhaWGp3RkRFY2o0bUZnRGNoYUZGVWhLLUd2MnVhZnM5Z0lLRWVSVFJpVkJUZ1M2MlE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZkc2Z3U0Tm5tZG1obEJRS0VSb2tSbXlrMW9SX24xWXJoYTRCSzNOTERrbGkwcWV1d0VhNkN2bmRZYzFSN3BPUjllanRoYjhYU1FxVEE5THBvYURNN2lfMzY1eEpjVnBwQTZYck9HMzRJaUJrbHNRdVdHSnVhQlBlYkM2TkFfbUlYcmdzRU8yWjVCV19lQV90MFBIWXlSWVNEdFJZdUUwVllGb1RGckI3TDIwTWlvYTNvNFhlNGpnTjFOTTRyOXhaWGp3RkRFY2o0bUZnRGNoYUZGVWhLLUd2MnVhZnM5Z0lLRWVSVFJpVkJUZ1M2MlE?oc=5",
+        "published": "2026-12-17T11:47:04+00:00",
+        "published_label": "Thu 17 Dec, 15:47",
+        "summary": "LANXESS and ADNOC Distribution Partner to Accelerate ADNOC Voyager's Expansion into Aviation, Data Centers and Specialty Applications The Blunt Times",
+        "id": "5765644559a3",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "ADNOC corporate and chemicals news, not sport",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
       {
         "section": "ADNOC & Partner News",
         "source": "Hespress",
@@ -35,6 +58,28 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-17T08:54:48.979605+00:00"
+      },
+      {
+        "section": "ADNOC & Partner News",
+        "source": "Hespress",
+        "search": "ADNOC watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "الوحدة VS خورفكان - دوري أدنوك للمحترفين - 2026",
+        "feed_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLS05a3dYc1lFcTEwVHNjVW9JcHY0d2piRTRwOHVZTVFqVXAtbnJJOWZvaW9lT2lwZ21Jc3ltSWExWnNGVVRqOG1HVmJVMGZ4MFRkMU5ZWDhLVENEYmk0ZnEyZjZRMXhMWVdNWnh3LTVGZFZfM0xNZXQxSjdDbWlsdXlSQ3k4eHROdXkyU3pPOWE4dGhMeERSbHZRMjA4YlNXYzJ4WENNTVlJdklJTmhSVkNLNmVDZjRBd0xfUTZvTFJKYUxPVlI4VQ?oc=5",
+        "link": "https://www.hespress.com/sports/match/%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-vs-%D8%AE%D9%88%D8%B1%D9%81%D9%83%D8%A7%D9%86-10038090",
+        "published": "2026-12-16T07:26:16+00:00",
+        "published_label": "Wed 16 Dec, 11:26",
+        "summary": "الوحدة VS خورفكان - دوري أدنوك للمحترفين - 2026 Hespress",
+        "id": "cdd3a920a6e8",
+        "bullets": [],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
       },
       {
         "section": "ADNOC & Partner News",
@@ -5700,32 +5745,65 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-04T06:21:33.720528+00:00"
-      },
-      {
-        "section": "Competitor News",
-        "source": "Head Topics",
-        "search": "TotalEnergies search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "TotalEnergies Unlocks Gas Opportunities To Contribute 10% To Nigeria’s Gas Industry",
-        "feed_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGxEU29vd1NDMmhUTHRtdmpxOHNBc2t2WmhFeUwtWmczTDN3UnBnY3JBLWNFeUJoLU5hY3dGRGJZLTFHTVl4VkpEVjhub0lseTZBOWZRbHMyX0lMVEZ1eEYwOU5HTlZ0SWlnajBFTnN4QUdiYTdycGt3NXhhbnRuR0NyYWVXeXVTZnlzbVNydktsUWVhVWNJMlFpdVA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGxEU29vd1NDMmhUTHRtdmpxOHNBc2t2WmhFeUwtWmczTDN3UnBnY3JBLWNFeUJoLU5hY3dGRGJZLTFHTVl4VkpEVjhub0lseTZBOWZRbHMyX0lMVEZ1eEYwOU5HTlZ0SWlnajBFTnN4QUdiYTdycGt3NXhhbnRuR0NyYWVXeXVTZnlzbVNydktsUWVhVWNJMlFpdVA?oc=5",
-        "published": "2026-12-03T11:26:00+00:00",
-        "published_label": "Thu 03 Dec, 15:26",
-        "summary": "TotalEnergies Unlocks Gas Opportunities To Contribute 10% To Nigeria’s Gas Industry Head Topics",
-        "id": "91ca8d304d8e",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "TotalEnergies Nigeria gas, not sport",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-04T02:30:35.009513+00:00"
       }
     ],
     "Business of Sport": [
+      {
+        "section": "Business of Sport",
+        "source": "Sky Sports",
+        "search": "Gulf sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Ladies European Tour: Full 2027 schedule",
+        "feed_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRzhTQlFLSjJxdGE4SWk4dFQ3bkJSSDVTUDlSeTRlZXBjaU1aRnZ1cE12U1RVZTluZmhyS1ZTbGRCbG1VczNKV3hnUEJSS2tHUHhhTUpZQ09QZlVvZWdmbnBVeFJSQklCNzU5ZEJLd1o0WG9LczdmdEZldnFsSHZOdDhzSUtsQkp0Tlo1TTBZSG0tanR0bG5YQ1ktbGZLNmdKdWZSOFNNZ3ZhdWFOSkFObktnMkxPQlk1Z3ROUE0wTjRac2oxSmNKY0tIQ3NxbHhpeFh1eHBvNzBjY0lVS3hEMWxFY25KUXNzYi0yWjlKRQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRzhTQlFLSjJxdGE4SWk4dFQ3bkJSSDVTUDlSeTRlZXBjaU1aRnZ1cE12U1RVZTluZmhyS1ZTbGRCbG1VczNKV3hnUEJSS2tHUHhhTUpZQ09QZlVvZWdmbnBVeFJSQklCNzU5ZEJLd1o0WG9LczdmdEZldnFsSHZOdDhzSUtsQkp0Tlo1TTBZSG0tanR0bG5YQ1ktbGZLNmdKdWZSOFNNZ3ZhdWFOSkFObktnMkxPQlk1Z3ROUE0wTjRac2oxSmNKY0tIQ3NxbHhpeFh1eHBvNzBjY0lVS3hEMWxFY25KUXNzYi0yWjlKRQ?oc=5",
+        "published": "2026-12-17T11:45:40+00:00",
+        "published_label": "Thu 17 Dec, 15:45",
+        "summary": "Ladies European Tour: Full 2027 schedule Sky Sports",
+        "id": "7d2a2aea7914",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "tour calendar listing, no commercial angle",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Sportcal",
+        "search": "Sportcal",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "WTA agrees Fox deal in Latin America, expands partnership with Corpay",
+        "feed_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHdXTG5UelhkZ2tJNVQwWDFCVWlCV2ppdmNacEw5aHRzQmdjUzZCYmRSb052QVJvMUZaWEFHbDV1bFltYzBKQWtFay1GNzVkSlphclFMbHNRT2lYSHpZVDRhZ25RYTU1amhZSlB0N3A1dzFob1prY3Q4N3gxeldEc1JiSUtLWlI1dUtDQU5pVVNwUThFZ3Y3MmV5UHNPTmd1?oc=5",
+        "link": "https://www.sportcal.com/news/wta-agrees-fox-deal-in-latin-america-expands-partnership-with-corpay/",
+        "published": "2026-12-17T11:19:27+00:00",
+        "published_label": "Thu 17 Dec, 15:19",
+        "summary": "WTA agrees Fox deal in Latin America, expands partnership with Corpay Sportcal",
+        "id": "d9272f661da4",
+        "bullets": [
+          "Fox Latin America has secured exclusive rights to the WTA Tour across the region for four years, from 2027 to 2030. The deal covers 55 weeks of competition and about 50 tournaments in 26 countries and territories each season, from the opening events in Brisbane, Auckland and Adelaide to the WTA Finals in Charlotte. Coverage will run across the Fox, Tubi and Fox One platforms.",
+          "WTA Ventures also extended its partnership with Corpay Cross-Border Solutions, which will mark a decade of collaboration in 2027. Corpay becomes official international payments provider and global sponsor of the WTA Finals from 2027 in Charlotte. Other changes include Fage as title sponsor of the Finals through 2029, IMG taking over host broadcast production from 2027, and a four-year deal with CazéTV in Brazil replacing ESPN."
+        ],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "The Fox Latin America broadcaster has secured exclusive rights to women’s tennis’ elite WTA Tour across the region from 2027 through 2030. The four-year agreement covers the entire circuit across 55 weeks of competition, spanning 50 tournaments in 26 countries and territories per season, starting with the season-opening swing in Brisbane, Auckland, and Adelaide through the season-ending WTA Finals in Charlotte, North Carolina.\n\nCombine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms. Coverage will be distributed across the Fox, Tubi, and Fox One platforms, offering extensive coverage of Grand Slams, WTA 1000 tournaments, and regional events.",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[WTA agrees Fox deal in Latin America] for 2027 to 2030 and extends its partnership with payments provider Corpay.",
+        "angle": "Shows how a tour packages media rights and sponsor categories together, which is useful context for ADNOC's own property partnerships.",
+        "stat": {
+          "value": "4",
+          "label": "years: Fox's WTA Tour rights deal in Latin America"
+        }
+      },
       {
         "section": "Business of Sport",
         "source": "Sportcal",
@@ -5895,6 +5973,28 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-17T11:17:15.096631+00:00"
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Inside World Football",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "CSKA 1948 terminate efbet sponsorship citing missed payments",
+        "feed_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGl2UVNMcjUzcDlJVktLOE9QUEhxRnhOSnlmYk5LTXcxOVV1Ym5rd3N0eFhuNjR1Q3NWN00xTkYxYTVVVVZLcVpCMEkxRGpvREVoSTczQ040V2tLU21lT2NsRVZLd3JidklzLTV0NlU0cWt2VnkybXlOQVN6cGpXc3hQdmFsazY5TksyQkhQX2lwSC0wUGpMQ2JXMWJPb3EzTWpWZGRLdVNDSUlL?oc=5",
+        "link": "https://www.insideworldfootball.com/2026/12/17/cska-1948-terminate-efbet-sponsorship-citing-missed-payments/",
+        "published": "2026-12-17T09:07:52+00:00",
+        "published_label": "Thu 17 Dec, 13:07",
+        "summary": "CSKA 1948 terminate efbet sponsorship citing missed payments Inside World Football",
+        "id": "7bd004a251ef",
+        "bullets": [],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "December 17 – Bulgarian club CSKA 1948 have terminated their sponsorship agreement with betting company efbet, citing missed regular payments over recent months and an unacceptable contract revision proposal.\n\nFollowing the breakdown, the club also announced they will part ways with a large portion of their players and staff. “In response to numerous inquiries regarding the development of CSKA 1948, we would like to bring clarity to our supporters and the sports public.",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
       },
       {
         "section": "Business of Sport",
@@ -6488,6 +6588,29 @@
       },
       {
         "section": "Business of Sport",
+        "source": "Forbes Middle East",
+        "search": "Forbes Middle East",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "Saudi PIF Launches Gaming Platform To Unite $55B EA With Pokémon GO, MONOPOLY GO!",
+        "feed_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaVlGWlU5aGo3Y3E4eFd6LURUY25tWnp1US1SaXRLVlg3TU13SG9NWXlPV2pJNTJ1T19DYmFHYy1nZV9JU1ZRaHBkbldNOWtLQUV0X2ZRQ3RtUTRua3lBVjAtQ2dNMmppazVQMlN4d1BEVjJrS0JUSmlQY3NhUE5wS3d5dTltd1oyWEdzbGF2VXBFOXVQd3RsejJ4dHJSRWVZb0FaVF80UlByMVVkSWZYX3dBZFBqM0FmbHBBZnZuT2xPMnFfNDF5QWhNeHRMTWtEZUhzTWhPTWlKQVN3UXc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaVlGWlU5aGo3Y3E4eFd6LURUY25tWnp1US1SaXRLVlg3TU13SG9NWXlPV2pJNTJ1T19DYmFHYy1nZV9JU1ZRaHBkbldNOWtLQUV0X2ZRQ3RtUTRua3lBVjAtQ2dNMmppazVQMlN4d1BEVjJrS0JUSmlQY3NhUE5wS3d5dTltd1oyWEdzbGF2VXBFOXVQd3RsejJ4dHJSRWVZb0FaVF80UlByMVVkSWZYX3dBZFBqM0FmbHBBZnZuT2xPMnFfNDF5QWhNeHRMTWtEZUhzTWhPTWlKQVN3UXc?oc=5",
+        "published": "2026-12-16T16:42:58+00:00",
+        "published_label": "Wed 16 Dec, 20:42",
+        "summary": "Saudi PIF Launches Gaming Platform To Unite $55B EA With Pokémon GO, MONOPOLY GO! Forbes Middle East",
+        "id": "932a4a7825d6",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "gaming platform, not a sports business story",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "Business of Sport",
         "source": "Sportcal",
         "search": "Sportcal",
         "lang": "en",
@@ -6650,13 +6773,24 @@
         "published_label": "Wed 16 Dec, 18:48",
         "summary": "The Most Valuable Women’s Sports Teams 2026: Top 25 Now Worth Over $8 Billion Forbes Middle East",
         "id": "4b3994f33175",
-        "bullets": [],
+        "bullets": [
+          "Forbes values the 25 most valuable women's sports teams at a combined $8.3 billion, up 47% from $5.6 billion in 2025. The Golden State Valkyries top the list at $780 million, after an estimated $78 million in revenue in their inaugural season. The WNBA holds the top seven places and 13 of the 25 spots, the NWSL has nine teams, and two English Women's Super League clubs and one Liga F club also appear.",
+          "Recent deals suggest valuations are still rising. Gotham FC's November minority investment valued the club at $350 million, 84% above Forbes' $190 million estimate six months earlier. Reports say the Los Angeles Sparks could sell for $705–750 million, against Forbes' $350 million. Expansion fees have reached a reported $250 million per WNBA team, and the NWSL's Columbus slot cost $205 million. European clubs face weaker media and matchday revenues, and sponsorship often depends on the men's club of the same name."
+        ],
         "triaged": true,
         "priority": 3,
         "is_article": true,
         "read_attempts": 1,
         "copy": "The WNBA claims the top seven spots in the ranking, which has seen valuations rocket up 47% on average from last year—and recent franchise sales suggest more explosive growth is coming.\n\nThe Golden State Valkyries hoisted the WNBA’s championship trophy in October, an incredible achievement for a franchise in only its second season. But the club can claim another title that might be even more impressive: the world’s most valuable women’s sports team.",
-        "first_seen": "2026-12-16T16:18:52.804270+00:00"
+        "first_seen": "2026-12-16T16:18:52.804270+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[Forbes values the top 25 women's sports teams] at $8.3bn combined, up 47% in a year, led by the Golden State Valkyries at $780m.",
+        "angle": "Rising women's sport valuations show growing commercial appetite, which is relevant to ADNOC when it assesses sponsorship and investment opportunities in women's sport.",
+        "stat": {
+          "value": "$8.3bn",
+          "label": "combined value of the top 25 women's sports teams"
+        }
       },
       {
         "section": "Business of Sport",
@@ -6968,13 +7102,24 @@
         "published_label": "Wed 16 Dec, 15:59",
         "summary": "Newcastle United has set out plans to explore a new world-class stadium in the heart of the city, after the club’s board approved a proposed St. James’ Quarter as its preferred location. The site takes in the current St. James’ Park footprint and land immediately to the north. Club-commissioned research suggests stadium-led regeneration of the […] The post Newcastle United targets new stadium near St. James’ Park appeared first on Sport Industry Group .",
         "id": "f3374ae502d4",
-        "bullets": [],
+        "bullets": [
+          "Newcastle United's board has approved the St. James' Quarter as its preferred location for a new stadium. The site covers the current St. James' Park footprint and land immediately to the north. Club-commissioned research suggests that stadium-led regeneration could add more than £2bn to the UK economy and create more than 26,000 jobs. The decision follows a feasibility study lasting more than two years, which also tested renovating and expanding St. James' Park.",
+          "The club will now work with city partners on a masterplan to secure a site and set the project's scope, including capacity, before design and planning. The board has not made a final decision to build, and the project depends on financial and environmental sustainability and on support from fans, the public and government. Chairman Yasir Al-Rumayyan said the stadium should be an engine of growth for the club and city. Chief Operating Officer Brad Miller said it would be the club's biggest infrastructure project, alongside its planned training complex at Woolsington Hall."
+        ],
         "triaged": true,
         "priority": 3,
         "is_article": true,
         "read_attempts": 1,
         "copy": "Newcastle United has set out plans to explore a new world-class stadium in the heart of the city, after the club’s board approved a proposed St. James’ Quarter as its preferred location.\n\nThe site takes in the current St. James’ Park footprint and land immediately to the north. Club-commissioned research suggests stadium-led regeneration of the area could add more than £2bn to the UK economy and create more than 26,000 jobs.",
-        "first_seen": "2026-12-16T12:51:20.893334+00:00"
+        "first_seen": "2026-12-16T12:51:20.893334+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[Newcastle United targets a new stadium] on the St. James' Park site, which research says could add over £2bn to the UK economy.",
+        "angle": "Stadium-led regeneration backed by Gulf investment shows how venues are being used to grow revenue and hospitality, a model relevant to Abu Dhabi's own event venues.",
+        "stat": {
+          "value": "£2bn",
+          "label": "projected UK economic boost from stadium-led regeneration"
+        }
       },
       {
         "section": "Business of Sport",
@@ -23245,29 +23390,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-04T02:30:35.009513+00:00"
-      },
-      {
-        "section": "Business of Sport",
-        "source": "Sportcal",
-        "search": "Sportcal",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": false,
-        "title": "World Athletics to regain media and commercial rights from Dentsu in 2029",
-        "feed_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3dDcmlfM0ozeDhiQ2VTVmx6dVpPVC10b0FkRnFZcUltRDJVUkNOYnRsdTRzVWRzUFBDcTgwNWdZM3otbzY4OVRvd1RqSXc3cEY0cWl0RkNjZERnX3d1QnpKODRkbF9BdnVfcDNCdnVDODVlRGdCY3o3REtxZTFPSERhb3JuT3UxVFEzVkhTMGJnbWZfSFdENjNDNjdibS1SZFJrbmtnOA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3dDcmlfM0ozeDhiQ2VTVmx6dVpPVC10b0FkRnFZcUltRDJVUkNOYnRsdTRzVWRzUFBDcTgwNWdZM3otbzY4OVRvd1RqSXc3cEY0cWl0RkNjZERnX3d1QnpKODRkbF9BdnVfcDNCdnVDODVlRGdCY3o3REtxZTFPSERhb3JuT3UxVFEzVkhTMGJnbWZfSFdENjNDNjdibS1SZFJrbmtnOA?oc=5",
-        "published": "2026-12-03T11:22:57+00:00",
-        "published_label": "Thu 03 Dec, 15:22",
-        "summary": "World Athletics to regain media and commercial rights from Dentsu in 2029 Sportcal",
-        "id": "f15f41e9dec9",
-        "bullets": [],
-        "triaged": true,
-        "priority": 3,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-04T02:30:35.009513+00:00"
       }
     ],
     "Formula 1 & Motorsport": [
@@ -23293,6 +23415,75 @@
         "is_article": false,
         "copy": "",
         "first_seen": "2026-12-09T13:32:08.075267+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Racers | Female Racing Drivers",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Kokoro Sato to make history as first Japanese driver on F1 Academy grid with TGR Haas",
+        "feed_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQS01X3hvaHJ1djE0bmt4N3pMMHZVMXBNZEtFVHFYeG1RSTZwWTRtQ1lLckJDS0VZTDFhTUVvelpKRkR3UWNkMm1zR1U5bHEza2gwaXF1WU5XYlFBdmt6U2tPREY1c1lfVTFVbGtHMFRZLXJhS05rOEFTR05Db2pPRE5saW9scTlWdWNRTnBROFV6UF9ZS0podzFkM3c2OHVlMDJ3RkI3aDgxRmNmYVgtNWltb0xDeXJlaHdreVl1M0tldUxsWFUwaQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQS01X3hvaHJ1djE0bmt4N3pMMHZVMXBNZEtFVHFYeG1RSTZwWTRtQ1lLckJDS0VZTDFhTUVvelpKRkR3UWNkMm1zR1U5bHEza2gwaXF1WU5XYlFBdmt6U2tPREY1c1lfVTFVbGtHMFRZLXJhS05rOEFTR05Db2pPRE5saW9scTlWdWNRTnBROFV6UF9ZS0podzFkM3c2OHVlMDJ3RkI3aDgxRmNmYVgtNWltb0xDeXJlaHdreVl1M0tldUxsWFUwaQ?oc=5",
+        "published": "2026-12-17T11:42:58+00:00",
+        "published_label": "Thu 17 Dec, 15:42",
+        "summary": "Kokoro Sato to make history as first Japanese driver on F1 Academy grid with TGR Haas Racers | Female Racing Drivers",
+        "id": "a62f608d35f9",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Motorsport.com",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Haas announces Kokoro Sato as F1 Academy’s first Japanese driver",
+        "feed_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0Nvd084RXJ2b3p5eGVxSnRQZzNMQmpxV2p6elBVWE5DY1pzMTgwV3BoSkU5TVllX2tVZkY0V0lReWhBTEFYTTFCYkFvS0VVT0E3M3dzRmVkbzN3dkdBZFNPTDFfMU1aYjNuSV9CNzBwT3NtamZ1M2x4S2VKVFR1aEdEM2txZTAzMmd6bGZrV19xS1BhNGJoOWI3OVZ2aTNFa0VkT05sUHNPRFpadTBDS0xKZmxVZTg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0Nvd084RXJ2b3p5eGVxSnRQZzNMQmpxV2p6elBVWE5DY1pzMTgwV3BoSkU5TVllX2tVZkY0V0lReWhBTEFYTTFCYkFvS0VVT0E3M3dzRmVkbzN3dkdBZFNPTDFfMU1aYjNuSV9CNzBwT3NtamZ1M2x4S2VKVFR1aEdEM2txZTAzMmd6bGZrV19xS1BhNGJoOWI3OVZ2aTNFa0VkT05sUHNPRFpadTBDS0xKZmxVZTg?oc=5",
+        "published": "2026-12-17T11:40:00+00:00",
+        "published_label": "Thu 17 Dec, 15:40",
+        "summary": "Haas announces Kokoro Sato as F1 Academy’s first Japanese driver Motorsport.com",
+        "id": "d2c5c9c8c00b",
+        "bullets": [],
+        "triaged": true,
+        "priority": 4,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Yahoo Sports",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+        "feed_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0ZWWl92T3pnWHNIZ0p3eGRLOGpjYVhWY0ROdFRtLTlMWk5PNVFITFVjeFRlYXJvUURYa0tqSThIMlBKSWZLUWtNeGRZdmtLRGZyVXZMbGtEVFFmNkZjSS1XajhMTDY0MUREUXFXXzlBanZYSWNUM1c4cU1KX1Z0MW0tY0ZiT3NIYWptX2NVYnN6VFJkOERNQUtB?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0ZWWl92T3pnWHNIZ0p3eGRLOGpjYVhWY0ROdFRtLTlMWk5PNVFITFVjeFRlYXJvUURYa0tqSThIMlBKSWZLUWtNeGRZdmtLRGZyVXZMbGtEVFFmNkZjSS1XajhMTDY0MUREUXFXXzlBanZYSWNUM1c4cU1KX1Z0MW0tY0ZiT3NIYWptX2NVYnN6VFJkOERNQUtB?oc=5",
+        "published": "2026-12-17T11:05:28+00:00",
+        "published_label": "Thu 17 Dec, 15:05",
+        "summary": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up Yahoo Sports",
+        "id": "28be8c81ef18",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "feature/gossip on Ferrari boss search, no new facts",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -23661,6 +23852,29 @@
         "label": "F1",
         "line": "[Audi announce Jonathan Wheatley leaves] with immediate effect, with Mattia Binotto taking over as team principal two rounds into the new regulations era.",
         "angle": "Leadership change at a new works team. There is no direct ADNOC link, but it is useful context for the grid ahead of the Abu Dhabi Grand Prix."
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "Abu Dhabi GP watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "From karting success to F1 glory – Lando Norris’ journey to the World Championship",
+        "feed_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVB5SGFhclp6YkRWVGZIUWJuZUEzQkVzYXlua29iUzVDYXZoYUg0b3ZkME1wY3JtU1dFN3pxUENLRkNiMW9CMTJpcFBwTmVjbjdXMjQ5UGFaaG80TEZBUzNfMmVaYkhjbG9KakhNaVNnaGhwdHNPYUEyWG5xVTNxdUgzeks1VVBNN2hiUElzV3c4UmlYbUFCSWRhTk5KakZoN0xmMy1nbDNHOHVwc2tRZW5XclA2WHBoYTdWYUw1VnIyRktnVkwxdlA3YkRzUDd6UkE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVB5SGFhclp6YkRWVGZIUWJuZUEzQkVzYXlua29iUzVDYXZoYUg0b3ZkME1wY3JtU1dFN3pxUENLRkNiMW9CMTJpcFBwTmVjbjdXMjQ5UGFaaG80TEZBUzNfMmVaYkhjbG9KakhNaVNnaGhwdHNPYUEyWG5xVTNxdUgzeks1VVBNN2hiUElzV3c4UmlYbUFCSWRhTk5KakZoN0xmMy1nbDNHOHVwc2tRZW5XclA2WHBoYTdWYUw1VnIyRktnVkwxdlA3YkRzUDd6UkE?oc=5",
+        "published": "2026-12-17T03:06:24+00:00",
+        "published_label": "Thu 17 Dec, 07:06",
+        "summary": "From karting success to F1 glory – Lando Norris’ journey to the World Championship Formula 1",
+        "id": "f3f52972ac76",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "profile feature with no new news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -24491,7 +24705,9 @@
         "is_article": true,
         "read_attempts": 1,
         "copy": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September.\n\nSaid complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and Group 1001 - to execute a scheme aimed at concealing federal investigations and diverting money from policyholders' funds.",
-        "first_seen": "2026-12-16T18:58:05.876247+00:00"
+        "first_seen": "2026-12-16T18:58:05.876247+00:00",
+        "summary_status": "skipped",
+        "skip_reason": "Cadillac F1 owner legal news, not sponsorship or ADNOC-related"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -46608,70 +46824,32 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-04T02:30:35.009513+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "Motorsport.com",
-        "search": "Motorsport.com",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": false,
-        "title": "Lewis Hamilton responds to Nico Rosberg $360,000 Mercedes bill claim",
-        "feed_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1N5bVhkdXBvaUpUbi1CeUhWZnZneEs3VkRLbXhUT3VTR2UybGVxSF9lU0paVjZicEFJYWZCSDhyUE9tTUY3Y3M4Zl9yLVotQjBoZC13QXdpOHRybUpFb1UtMllCY0s5RHZaNlpucnZKMWdxcmZsSzhldldFUGd4NENmWERDYnEyUk1lOWxqd1kwNl9JUVhoZ1Fxc2Zpa1lWdFFfaG0zM2kzSFQ2eGZBaA?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1N5bVhkdXBvaUpUbi1CeUhWZnZneEs3VkRLbXhUT3VTR2UybGVxSF9lU0paVjZicEFJYWZCSDhyUE9tTUY3Y3M4Zl9yLVotQjBoZC13QXdpOHRybUpFb1UtMllCY0s5RHZaNlpucnZKMWdxcmZsSzhldldFUGd4NENmWERDYnEyUk1lOWxqd1kwNl9JUVhoZ1Fxc2Zpa1lWdFFfaG0zM2kzSFQ2eGZBaA?oc=5",
-        "published": "2026-12-03T11:31:45+00:00",
-        "published_label": "Thu 03 Dec, 15:31",
-        "summary": "Lewis Hamilton responds to Nico Rosberg $360,000 Mercedes bill claim Motorsport.com",
-        "id": "1eb87d6cf1c8",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "personal dispute and gossip-style story",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-04T02:30:35.009513+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "Sector - The Business of F1",
-        "search": "Feeder series watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Sephora plans to deepen F1 Academy ties after strong start - Sector",
-        "feed_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQXy10T3hGRXZ4Nms1RWY1b0tMUy1ySDNpcklzM292TGhpTHdYSWg5UDhfSEZFQUtEeVRleUl6bEZUVTB4blZDNXNTamlvRHJfUTM3ZGRBV1F6WGtfckExWWZiU0hlMHlNcG1jbTllakxKSlFucU9YLVdLRmFzS0tHWXcyY2VyZkdZajdkb3FJQXlqZw?oc=5",
-        "link": "https://sector.world/2026/12/sephora-plans-to-deepen-f1-academy-ties-after-strong-start/",
-        "published": "2026-12-03T11:29:00+00:00",
-        "published_label": "Thu 03 Dec, 15:29",
-        "summary": "Sephora plans to deepen F1 Academy ties after strong start Sector - The Business of F1",
-        "id": "e4403fb05c39",
-        "bullets": [
-          "Sephora plans to build on its debut F1 Academy season in 2027, with female brand founders set to play a part in how the partnership is told. The beauty retailer became an Official Partner and Official Beauty Retail Partner of the all-female series ahead of the season-opener in Shanghai, in a multi-year deal that put Spanish rookie Natalia Granada in the \"SEPHORA operated by PREMA\" car.",
-          "Sephora also took its Glam Bars into the F1 Paddock Club at 18 Grands Prix and this week hosted the series' first end-of-season drivers' celebration in New York. Chief marketing officer Deborah Yeh said the announcement drew twice Sephora's usual social media engagement, and that she does not want the brand to be seen as a novelty. She said the celebration idea came from F1 Academy managing director Susie Wolff, who noted drivers had no public moment to mark a win."
-        ],
-        "triaged": true,
-        "priority": 5,
-        "is_article": true,
-        "read_attempts": 1,
-        "copy": "Sephora is planning to build on its debut F1 Academy season in 2027, with female brand founders set to play a part in how the partnership is told. The beauty retailer, which this week hosted the series’ first end-of-season drivers’ celebration in New York, is determined not to be seen as a novelty in motorsport.\n\nSephora became an Official Partner and the Official Beauty Retail Partner of the all-female series ahead of the season-opening round in Shanghai and the deal also took its Glam Bars into the F1 Paddock Club at 18 Grands Prix.",
-        "first_seen": "2026-12-04T02:30:35.009513+00:00",
-        "summary_status": "done",
-        "label": "F1 BUSINESS",
-        "line": "[Sephora plans to deepen F1 Academy ties] in 2027 after a debut season, with female founders to feature in the storytelling.",
-        "angle": "A first-year partner's plan to move from visibility to product-led storytelling offers a model for ADNOC's own motorsport and community partnerships.",
-        "activation": {
-          "title": "Sephora, F1 Academy",
-          "what": "Glam Bars in the F1 Paddock Club at 18 Grands Prix, plus an end-of-season drivers' celebration in New York.",
-          "borrow": "Create a season-end celebration that gives athletes a public moment of recognition."
-        },
-        "stat": {
-          "value": "18",
-          "label": "Grands Prix with Sephora Glam Bars in the Paddock Club"
-        }
       }
     ],
     "Cycling": [
+      {
+        "section": "Cycling",
+        "source": "British Cycling",
+        "search": "Cycling search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "An unforgettable landmark UCI Cyclo-cross World Cup leaves lasting impression on Glasgow",
+        "feed_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQVptRV81WWxsOHYyZXEweEczMGtsbEFWQlluT0lZQ2l6VzdkTGh0aHBXRElTSl9Rc1lqOVlXcWEza1d3UEM2UVJ4WWJfWjl1d0s3c2Q2bE1NaTQ5WmtrT2s3Qkx1eEVpWFBGcDNvRXVDNF8wTFhlb29BQW5KQ1RmT2FXd2hsMGQ4MVVyOTNwNHJwVElQUlYtM1RDXzFrUVlBby1EbVVELTVsQlRXaDQyRmxRZ3lBWXc4dlg4elZEaG5HNTB6eklWN180bzllQW50S3VhRWNEZmtFNXB3TS16cDB2bFptcExNVzhWZFc5WTg2UGpEamVFckIzNFM4bEpxaWFRVlc4d2NIUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQVptRV81WWxsOHYyZXEweEczMGtsbEFWQlluT0lZQ2l6VzdkTGh0aHBXRElTSl9Rc1lqOVlXcWEza1d3UEM2UVJ4WWJfWjl1d0s3c2Q2bE1NaTQ5WmtrT2s3Qkx1eEVpWFBGcDNvRXVDNF8wTFhlb29BQW5KQ1RmT2FXd2hsMGQ4MVVyOTNwNHJwVElQUlYtM1RDXzFrUVlBby1EbVVELTVsQlRXaDQyRmxRZ3lBWXc4dlg4elZEaG5HNTB6eklWN180bzllQW50S3VhRWNEZmtFNXB3TS16cDB2bFptcExNVzhWZFc5WTg2UGpEamVFckIzNFM4bEpxaWFRVlc4d2NIUQ?oc=5",
+        "published": "2026-12-17T11:44:35+00:00",
+        "published_label": "Thu 17 Dec, 15:44",
+        "summary": "An unforgettable landmark UCI Cyclo-cross World Cup leaves lasting impression on Glasgow British Cycling",
+        "id": "61d483589747",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "cyclo-cross event report, outside cycling keep rules",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
       {
         "section": "Cycling",
         "source": "ProCyclingUK",
@@ -47152,6 +47330,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-16T16:18:52.804270+00:00"
+      },
+      {
+        "section": "Cycling",
+        "source": "BBC Sport",
+        "search": "BBC Sport",
+        "lang": "en",
+        "kind": "direct",
+        "wide": false,
+        "title": "Welsh cycling unhappy at initial Commonwealths omission",
+        "feed_link": "https://www.bbc.co.uk/sport/cycling/articles/c6y0xeewl2peo?at_medium=RSS&at_campaign=rss",
+        "link": "https://www.bbc.co.uk/sport/cycling/articles/c6y0xeewl2peo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-16T15:42:36+00:00",
+        "published_label": "Wed 16 Dec, 19:42",
+        "summary": "Welsh cycling's governing body is \"naturally disappointed\" cycling has not been initially included in the 2030 Commonwealth Games programme.",
+        "id": "777e2363d153",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "Commonwealths selection dispute, outside keep rules",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
       },
       {
         "section": "Cycling",
@@ -56087,28 +56288,6 @@
           "value": "1985",
           "label": "last year a Frenchman won the Tour de France"
         }
-      },
-      {
-        "section": "Cycling",
-        "source": "TodayCycling",
-        "search": "UAE Team Emirates watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Pogacar copilote d’Ott Tänak : essais Toyota dans les Alpes",
-        "feed_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50MnVENWV4dklTRnVoUnlwdGxXQ3NRTnBTdFNySGVsYTA5ZldHSFV1V3E3aU1Vbm43V3hJaEFDeUpDeFczUTJTbGFfWFZ1MWN1Z045RUFmRC1aQzNDS0tUaGtScnpNalVHZlB5NURsajdBekhGWTlOb0J3?oc=5",
-        "link": "https://todaycycling.com/pogacar-copilote-ott-tanak-test-toyota-alpes/",
-        "published": "2026-12-03T11:26:28+00:00",
-        "published_label": "Thu 03 Dec, 15:26",
-        "summary": "Pogacar copilote d’Ott Tänak : essais Toyota dans les Alpes TodayCycling",
-        "id": "dd5df36a0528",
-        "bullets": [],
-        "triaged": true,
-        "priority": 3,
-        "is_article": true,
-        "read_attempts": 1,
-        "copy": "Tadej Pogačar a laissé son vélo au garage pour une journée très différente. Le Slovène a pris place comme copilote lors d’une séance d’essais de l’équipe Toyota dans les Alpes françaises, aux côtés du pilote de rallye estonien Ott Tänak, ancien champion du monde. Une sortie adrénalinée en pleine intersaison.\n\nQue s’est-il passé dans les Alpes françaises ? Cette séance spéciale d’essais de l’équipe Toyota le mercredi 2 décembre. Tadej Pogačar y a accompagné Ott Tänak, installé au volant d’une voiture de rallye Rally1, dans le rôle de copilote. Aucun détail n’a été donné à ce stade sur la durée de la séance ni sur le lieu précis.",
-        "first_seen": "2026-12-05T09:43:23.813505+00:00"
       }
     ],
     "UAE Pro League & GCC Football": [
@@ -56137,6 +56316,75 @@
       },
       {
         "section": "UAE Pro League & GCC Football",
+        "source": "10.com.au",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "AFC Champions League Two | Full Match: Final: Lion City Sailors FC vs Sharjah FC",
+        "feed_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kS3VQREYxT2kxd29ZeHJOU0lJMGpUN2dPUXRlVmR2aUNraHljNmh1YlJfZzJtLXlqS25PNjhuUGxJa3hDZ1lVTGtKeFZ5VjQxSWpIY21BOTBQVkF4b2pBWDBoOUtScGZVelprUU1IX3dyRzU5MFNVMg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kS3VQREYxT2kxd29ZeHJOU0lJMGpUN2dPUXRlVmR2aUNraHljNmh1YlJfZzJtLXlqS25PNjhuUGxJa3hDZ1lVTGtKeFZ5VjQxSWpIY21BOTBQVkF4b2pBWDBoOUtScGZVelprUU1IX3dyRzU5MFNVMg?oc=5",
+        "published": "2026-12-17T09:42:33+00:00",
+        "published_label": "Thu 17 Dec, 13:42",
+        "summary": "AFC Champions League Two | Full Match: Final: Lion City Sailors FC vs Sharjah FC 10.com.au",
+        "id": "7ad8f04d3206",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "full-match video page",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "Goal.com",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "How to get Al Ahli vs Al Diriyah tickets: Saudi Pro League prices, fixture information, last-minute sales & more",
+        "feed_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVFSSEJLNXlMeW9tMVBSUTdzWHNhQ0E1V1VJWW9NTkRuaVdxUjNua3VHYWh6YU1mdWwwWm9hQnhsNHVBRVdfX0FzbFllNWxPaTZrbnlwdG5CRVdCRU8tVER1bDNfREgxYVA4ejZ4ek1HNWZJUjZoTmI3Y0dFT3QzbkxUS3pyNU43NHhpWUpSZGtGT3ZTM1luM1R6T2Q?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVFSSEJLNXlMeW9tMVBSUTdzWHNhQ0E1V1VJWW9NTkRuaVdxUjNua3VHYWh6YU1mdWwwWm9hQnhsNHVBRVdfX0FzbFllNWxPaTZrbnlwdG5CRVdCRU8tVER1bDNfREgxYVA4ejZ4ek1HNWZJUjZoTmI3Y0dFT3QzbkxUS3pyNU43NHhpWUpSZGtGT3ZTM1luM1R6T2Q?oc=5",
+        "published": "2026-12-17T08:33:35+00:00",
+        "published_label": "Thu 17 Dec, 12:33",
+        "summary": "How to get Al Ahli vs Al Diriyah tickets: Saudi Pro League prices, fixture information, last-minute sales & more Goal.com",
+        "id": "e01831270c49",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "ticketing guide, not news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "Transfermarkt",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Al-Wahda Tripoli",
+        "feed_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HSkMtY3RoMXVLNmdpWVNEejVLb2tDX1pqQVlTN2RIVDVkVHg4d3lfMzBic2c5MmxmWnRHQ3kyTzQ2SkI4SUpQQkttVzFoeFlrdldYRnp5WDdSTE1sZlk4eFFqM2NBYko2OWZIWklpVWRwbWpzZXVqT3ZlRmt6UQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HSkMtY3RoMXVLNmdpWVNEejVLb2tDX1pqQVlTN2RIVDVkVHg4d3lfMzBic2c5MmxmWnRHQ3kyTzQ2SkI4SUpQQkttVzFoeFlrdldYRnp5WDdSTE1sZlk4eFFqM2NBYko2OWZIWklpVWRwbWpzZXVqT3ZlRmt6UQ?oc=5",
+        "published": "2026-12-17T08:16:56+00:00",
+        "published_label": "Thu 17 Dec, 12:16",
+        "summary": "Al-Wahda Tripoli Transfermarkt",
+        "id": "ce3116b10b11",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "club entity page, Libyan club not UAE",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
         "source": "وكالة الانباء الاردنية",
         "search": "GCC football search",
         "lang": "en",
@@ -56156,7 +56404,7 @@
         "read_attempts": 2,
         "copy": "",
         "first_seen": "2026-12-17T11:17:15.096631+00:00",
-        "summary_attempts": 1,
+        "summary_attempts": 2,
         "summary_status": "unavailable"
       },
       {
@@ -56404,6 +56652,27 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-17T07:42:52.993875+00:00"
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "OneFootball",
+        "search": "GCC football search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Saudi Pro League - Al-Fayha 2 - 4 Al-Nassr",
+        "feed_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDBvaHRUX2N6Mlp6RDJIOXFhMnh0WTRfZWplOGFob3gzNTZpTXduV2swdDdJU0hqY0ZvX3owbi1VNmloSUs2OWFjbzlXdnluZGlsVkxnZDdJdks2RlJZdUJCLXFtT0MzSjg3dl9QR2FPYTFaUUNiNm5OZW12bDFrM3FTY04zUzA?oc=5",
+        "link": "https://onefootball.com/en/video/saudi-pro-league-al-fayha-2-4-al-nassr-43973950",
+        "published": "2026-12-16T19:22:32+00:00",
+        "published_label": "Wed 16 Dec, 23:22",
+        "summary": "Saudi Pro League - Al-Fayha 2 - 4 Al-Nassr OneFootball",
+        "id": "e4d7805e98c4",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "is_article": false,
+        "copy": "",
+        "first_seen": "2026-12-17T11:55:07.378622+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -68488,19 +68757,19 @@
       }
     ]
   },
-  "total": 2813,
+  "total": 2824,
   "edition": {
-    "drafted_at": "2026-12-17T11:19:54.002914+00:00",
+    "drafted_at": "2026-12-17T11:56:13.398278+00:00",
     "days": 14,
     "headline": [
-      "Abu Dhabi F1 secured to 2040.",
+      "Abu Dhabi secured to 2040.",
       "L'Imad leads from 2027."
     ],
     "stats": [
       {
         "value": "2040",
         "label": "year the Abu Dhabi Grand Prix contract now runs to",
-        "id": "8a3b7a731ae9"
+        "id": "2502fd2c1123"
       },
       {
         "value": "205,000",
@@ -68513,15 +68782,15 @@
         "id": "cea3cc418cfb"
       },
       {
-        "value": "22",
-        "label": "points: Al Wasl top the ADNOC Pro League",
-        "id": "0cf1c985ae12"
+        "value": "78",
+        "label": "victories for UAE Team Emirates-XRG in 2026",
+        "id": "34a358209d48"
       }
     ],
     "watch": {
-      "id": "6ebeb2c3ffa3",
-      "lead": "Abu Dhabi Grand Prix is secured to 2040, with L'Imad replacing Etihad as title sponsor.",
-      "text": "ADNOC is the race's founding partner, so a new 10-year term and a new title sponsor from 2027 affect how it positions and activates there. [Gulf News] reports the change takes effect from the 2027 race."
+      "id": "8a3b7a731ae9",
+      "lead": "Abu Dhabi Grand Prix is secured until 2040, with L'Imad Holding as title partner.",
+      "text": "ADNOC, as founding partner, faces a new title-sponsor line-up from the 2027 season. It should plan how its role sits alongside L'Imad, as reported by [Gulf News]."
     }
   }
 }
