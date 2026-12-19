@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:20:53.560929+00:00",
-  "generated_label": "Saturday 19 December 2026, 14:20 GST",
+  "generated_at": "2026-12-19T10:59:47.020159+00:00",
+  "generated_label": "Saturday 19 December 2026, 14:59 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -13,6 +13,29 @@
   ],
   "sections": {
     "ADNOC & Partner News": [
+      {
+        "section": "ADNOC & Partner News",
+        "source": "CyclingUpToDate.com",
+        "search": "XRG watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Everything about UAE Team Emirates-XRG’s massive 2027 squad",
+        "feed_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0phWVVsa3gtWGZWWTlaWDZsY0lQNS1TeGlOTlJWVTFkUnExWHVzMG9jTUE2dXlTa2xGTGN5VzAtT25MYjRHYWwyM3VDd1Npc2FrQ3dpN0hiZWZGbWFLMTZiMk5OYU00M0tfcDE5b1pIakE5dFRrYXQ3NEJjZklodV9wNEtuaXotMlQ0X3hUUEdGcUlzQUFLU1N3?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0phWVVsa3gtWGZWWTlaWDZsY0lQNS1TeGlOTlJWVTFkUnExWHVzMG9jTUE2dXlTa2xGTGN5VzAtT25MYjRHYWwyM3VDd1Npc2FrQ3dpN0hiZWZGbWFLMTZiMk5OYU00M0tfcDE5b1pIakE5dFRrYXQ3NEJjZklodV9wNEtuaXotMlQ0X3hUUEdGcUlzQUFLU1N3?oc=5",
+        "published": "2026-12-19T09:00:00+00:00",
+        "published_label": "Sat 19 Dec, 13:00",
+        "summary": "Everything about UAE Team Emirates-XRG’s massive 2027 squad CyclingUpToDate.com",
+        "id": "3d20953ddf24",
+        "bullets": [],
+        "triaged": true,
+        "priority": 6,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00"
+      },
       {
         "section": "ADNOC & Partner News",
         "source": "Eagle-Tribune",
@@ -5552,6 +5575,39 @@
         "lang": "en",
         "kind": "gnews",
         "wide": true,
+        "title": "Corpay strengthens WTA ties with expanded sponsorship role at WTA Finals",
+        "feed_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmQ0LS1PZ1cybXAzUGlseThkcnA1WVlNZ0kzYXAxQjc5T1MxVzNsRFNwUEcwWUl1ck13VGZQYndnelFHSHJFemJNYXFqLVgyYkxlZGZrcUV1RmxQcjlCWlg4S3hhLWRBRlVhSzVkZHkzcDNhRE5zTEcxOENEQzNLZXd3Y0FLdHZNZkVUT0plMXhScUZVTnRnZUdSczdyYmVrVHZz?oc=5",
+        "link": "https://sportsmintmedia.com/corpay-strengthens-wta-ties-with-expanded-sponsorship-role-at-wta-finals/",
+        "published": "2026-12-19T08:30:00+00:00",
+        "published_label": "Sat 19 Dec, 12:30",
+        "summary": "Corpay strengthens WTA ties with expanded sponsorship role at WTA Finals SportsMint Media",
+        "id": "8da2e00b007c",
+        "bullets": [
+          "The Women's Tennis Association and Corpay Cross-Border Solutions have agreed a multi-year extension of their exclusive international payments partnership, taking it into a second decade. Corpay remains the WTA's official and exclusive international payments provider, supporting payments and the distribution of prize money to more than 1,600 players from over 80 countries.",
+          "From 2027, Corpay will also become the official international payments provider and a global sponsor of the WTA Finals, starting with the edition in Charlotte, North Carolina. The partnership began in 2017 and reaches its tenth year in 2027. WTA Ventures CEO Marina Storti said the milestone reflects the trust Corpay has earned, as prize money across the Tour grows to record levels."
+        ],
+        "triaged": true,
+        "priority": 5,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "The Women’s Tennis Association (WTA) and Corpay Cross-Border Solutions have agreed to a multi-year extension of their exclusive international payments partnership, taking their relationship into its second decade while expanding the financial services company’s commercial presence across women’s tennis.\n\nThe renewed agreement will also see Corpay assume additional sponsorship rights at the WTA Finals from 2027. Under the extended arrangement, Corpay will retain its designation as the WTA’s official and exclusive international payments provider, continuing to support the organisation’s international payment operations and the distribution of prize money to players competing across the tour. Its services support more than 1,600 players representing over 80 countries, making cross-border payment solutions an important component of the WTA’s global operations.",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[Corpay extends WTA payments partnership] and adds WTA Finals sponsorship rights from 2027.",
+        "angle": "Shows a financial services brand turning an operational supplier role into tournament-level sponsorship, a model ADNOC could consider for its own partners.",
+        "stat": {
+          "value": "1,600",
+          "label": "players supported by Corpay payments across 80+ countries"
+        }
+      },
+      {
+        "section": "Business of Sport",
+        "source": "SportsMint Media",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
         "title": "Lovable makes professional sports sponsorship debut with Los Angeles Lakers",
         "feed_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzMzQmo1YUFZX3p4a0xPQVBYcTZFWFdhUUlhX3JZc2YwUk11RVV3RUExZ21qT2tJVmFLaTJsNTA3dGNYT182QXAxVlp3Uk84VDhTYjRyM0dBdEhZdkM4VXpDV1dGRG1qRGtMMXFjY2RrZ2Y0NFp4djFzMzNXbmZjMmR3U0pjMWZtTWwyaWZCM3FCSnBpQWpxMkxUMGlrTmhnU2Y2b293NA?oc=5",
         "link": "https://sportsmintmedia.com/lovable-makes-professional-sports-sponsorship-debut-with-los-angeles-lakers/",
@@ -5714,13 +5770,24 @@
         "published_label": "Sat 19 Dec, 01:13",
         "summary": "The Protect College Sports Act Could Make More College Games Free to Watch, But There’s a Catch | Cord Cutters News",
         "id": "67caa8246c4d",
-        "bullets": [],
+        "bullets": [
+          "The Protect College Sports Act of 2026 (S. 4668) passed the House 218-205 on 15 December, but its final passage remains uncertain. The Senate approved an earlier version 77-22 in September and must still work through the House amendments. One media provision would extend the Sports Broadcasting Act of 1961 antitrust protections to qualifying college sports organisations, so participating schools and conferences could negotiate certain broadcast rights collectively. A qualifying organisation would need at least 75% of Football Bowl Subdivision schools, and participation would be voluntary.",
+          "Rep. Scott Fitzgerald said the exemption covers free, over-the-air broadcasts, not subscription streaming services. The House version would require at least one free local outlet option for each covered college football and basketball competition. Unused rights in other sports could return to the originating school or conference after a year. NCAA basketball tournament rights and FBS College Football Playoff postseason rights before 1 August 2032 are excluded, and existing contracts are protected."
+        ],
         "triaged": true,
         "priority": 4,
         "is_article": true,
         "read_attempts": 1,
         "copy": "College sports fans are already juggling the ESPN App, Paramount+, Peacock, HBO Max, and other streaming services to keep up with their favorite teams. Now, a proposed federal law could change how some college games are distributed, potentially giving fans more free ways to watch instead of adding another subscription.\n\nThe Protect College Sports Act of 2026 (S. 4668) has cleared the House, but its final passage is still uncertain. While much of the debate surrounding the legislation focuses on NIL payments, eligibility, and the transfer portal, several provisions could directly impact how fans watch college sports.",
-        "first_seen": "2026-12-19T10:20:53.560929+00:00"
+        "first_seen": "2026-12-19T10:20:53.560929+00:00",
+        "summary_status": "done",
+        "label": "SPORTS BUSINESS",
+        "line": "[US House passes college sports bill] 218-205, which could allow collective media-rights deals, with Senate action still pending.",
+        "angle": "Indicates how US media-rights regulation may reshape sports distribution and rights values, useful context for ADNOC's benchmarking of global sports media models.",
+        "stat": {
+          "value": "218-205",
+          "label": "House vote on the Protect College Sports Act"
+        }
       },
       {
         "section": "Business of Sport",
@@ -23549,6 +23616,39 @@
       },
       {
         "section": "Formula 1 & Motorsport",
+        "source": "Motorsport Week",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "F1 Academy star announces racing retirement to chase new path",
+        "feed_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSTNZd0VnMWFNZWo3VzVuOVE2eXFkbG82bEJmX19UYkRZRFZUS0lkLWR1LU42cXBhTnlBS0xINkVWb3FJTVZXdng2OG1zUnUyWjEtRFdVdnZYVEMyYTk1Yzc5N2pfUGVkY3B5ZnVyM3diazBMQ0pLNnhtZVBxSUZybkUxVk1yZ1pROEJRZVhvZWVnV2RlajBBdFBfMWpicHBxcExJYVk3dw?oc=5",
+        "link": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
+        "published": "2026-12-19T09:35:33+00:00",
+        "published_label": "Sat 19 Dec, 13:35",
+        "summary": "F1 Academy star announces racing retirement to chase new path Motorsport Week",
+        "id": "2295357ca390",
+        "bullets": [
+          "Kaylee Countryman, 16, has announced she is stepping away from racing after one season in F1 Academy. She joined the grid in 2026 as a rookie backed by Haas and scored 14 points to finish 15th overall in the standings.",
+          "In an Instagram post she said she did not see the move as trading one passion for another, and that she wants to study planets, stars and galaxies with the aim of becoming an astronaut. Haas thanked her for her debut season, noting she was the youngest driver on the grid and took pole position and a podium at the Canadian GP, and wished her luck in her studies."
+        ],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "Racing alongside Formula 1 is a dream for many, but after a year in F1 Academy, Kaylee Countryman has decided to divert her path elsewhere. Countryman joined the F1 Academy grid in 2026, as a rookie backed by Haas. In her debut campaign the 16-year-old picked up 14 points to finish in an overall 15th place in the standings.\n\nBut after a fairly good. rookie season, the American highlighted that she was ready to step away from racing. In an instagram post earlier this week, Countryman explained that her season in F1 Academy taught her a lot about herself, and the pathway she wants to continue in the future.",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00",
+        "summary_status": "done",
+        "label": "MOTORSPORT",
+        "line": "[Kaylee Countryman quits racing] after a 15th-place rookie F1 Academy season with Haas, aiming to become an astronaut.",
+        "angle": "A driver exit from an F1 feeder series; limited direct relevance to ADNOC or its properties beyond F1 Academy's profile.",
+        "stat": {
+          "value": "14",
+          "label": "points scored by Countryman in her F1 Academy rookie season"
+        }
+      },
+      {
+        "section": "Formula 1 & Motorsport",
         "source": "Formula 1",
         "search": "F1 search",
         "lang": "en",
@@ -23569,6 +23669,27 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-19T10:20:53.560929+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "Abu Dhabi GP watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "‘You would think every time it gets easier… but it doesn’t’ – Aron on his FP1 run for Alpine",
+        "feed_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNi0zTG5BUmdXdDl2YVktWk53OHVGQ1JwMm01cVFST1hKdDJ4dW83MkI4QzRualZZaENTM0VXZFhFY1NQTEJ1NlNFNktMeE10eHB6d3B2bm9VOGFkRUpFRFF6ODJYSEtVQ0ZqaHhob0MzcXRodFE5TmoxbnpEaGMxVThlRjNOcEZnb3RuMHRyS0tLaXh0MjhudlM0NUR4bDFGeDFsMVdwNFJwUzBvaG40UTE5NFRoSjVSSGQxVGdZOENETUp2QmtHc2NlWFBZMWRMSXZVNTFoOERSTFB6?oc=5",
+        "link": "https://www.formula1.com/it-IT/video/you-would-think-every-time-it-gets-easier-but-it-doesn-t-aron-on-his-fp1-run-for-alpine.1850678089163717948",
+        "published": "2026-12-19T08:45:39+00:00",
+        "published_label": "Sat 19 Dec, 12:45",
+        "summary": "‘You would think every time it gets easier… but it doesn’t’ – Aron on his FP1 run for Alpine Formula 1",
+        "id": "93b30cb63067",
+        "bullets": [],
+        "triaged": true,
+        "priority": 2,
+        "is_article": false,
+        "copy": "",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -23615,6 +23736,35 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-19T08:38:45.084392+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Paatz inherits first F1 ACADEMY win after last-lap penalty",
+        "feed_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQmdXSzl4SWpkODBVb3VSU0pUdFVsU2YyajFyb3RyWmtpb0xUeTMyaFF1SEdyLWZkODlkMWFrdDhwVXpoMjA2SEJNR2RoNVVZZTNvVGhyYWNkWUc2SmNISWRyQWg4aktGenVQUGM4Vnh2RVUyM3FkYXgwbTZqOF9GSkc2WTR3SU15S21USHlOUjJYZWl3aTc0eFFNTVc0NVBGSG9zM1p0b3Z6RUVNdlVRczhDV2hSS0ViRWlNczJqVWJRclNheWxMTXQ0bTFkZWt2VFRwZnJoSHNxenY3aTZQOXZsWVFwUEpVUk45R3RmUllmSk0?oc=5",
+        "link": "https://www.formula1.com/it-IT/latest/article/f1-academy-mathilda-paatz-inherits-first-victory-after-last-lap-penalty-in-reverse-grid-race.6UvUZgnamngLJguBmxAitb",
+        "published": "2026-12-19T08:05:57+00:00",
+        "published_label": "Sat 19 Dec, 12:05",
+        "summary": "Paatz inherits first F1 ACADEMY win after last-lap penalty Formula 1",
+        "id": "89e14090e075",
+        "bullets": [
+          "Mathilda Paatz took her first F1 Academy victory, and Aston Martin's first win in the all-female series, in the Reverse Grid Race. Rafaela Ferreira led after passing polesitter Kaylee Countryman and surviving two Safety Car restarts, but a five-second penalty for a false start dropped her from first to tenth. Paatz had claimed her maiden podium in the Opening Race hours earlier.",
+          "Alba Larsen crossed the line second, but a five-second penalty for causing a collision with Emma Felbermayr dropped her to 11th. That promoted Countryman to second, with Payton Westcott completing the podium ahead of PREMA teammate Natalia Granada and Lisa Billard. Alisha Palmowski starts the Feature Race from pole, with lights out on Sunday at 10:45 local time."
+        ],
+        "triaged": true,
+        "priority": 4,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "Mathilda Paatz claimed her first F1 ACADEMY victory after a late penalty for Rafaela Ferreira. Mathilda Paatz achieved her first F1 ACADEMY victory after a penalty for Rafaela Ferreira on the final lap promoted the Aston Martin driver to the top step in the Reverse Grid Race.\n\nFerreira got the better of polesitter Kaylee Countryman off the line and navigated two Safety Car restarts to hold the lead onto the final lap. However, the Racing Bulls driver was handed a five-second time penalty for a false start before the chequered flag.",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00",
+        "summary_status": "done",
+        "label": "MOTORSPORT",
+        "line": "[Paatz inherits first F1 Academy win] after Ferreira's last-lap five-second false-start penalty in the Reverse Grid Race.",
+        "angle": "F1 Academy is a feeder series within the F1 ecosystem that surrounds the Abu Dhabi Grand Prix; the story has no direct ADNOC link."
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -24404,6 +24554,30 @@
         "label": "MOTORSPORT",
         "line": "[Alisha Palmowski took maiden F1 ACADEMY pole] in Shanghai, beating her rivals by over four tenths.",
         "angle": "Feeder-series result with no direct ADNOC link. The series races in Abu Dhabi during Grand Prix week."
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "Feeder series watch",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "McLaren sign F1 Academy's Bustamante as history made",
+        "feed_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1VPWTNleDlIOHhxU2xkZ3c2c2hKNFFITTRja3gyT21SMXJ1a3l5TTJlRzUyWldjNnlUZHJ5QkNNMERncXcxOENOc0p1OVRNamJDd0FjLUJ6WjJBa3JlSVQ2YkJaTnd3cGwzQk5Jb3RzVWM1WEVseWFOZEJlSTlzTXFGRUMtUXpWdXpMdEwzTlg5SUhvVlZpTVJHb21YR0JwdTVuLTRwdjNlNDhTemJZYS1YRjRocmVuUHJQd0lwb0NIb2lmUzlwLWl2UElUZ05EdkVLTU9UY1ZBLVJi?oc=5",
+        "link": "https://www.formula1.com/it-IT/latest/article/mclaren-sign-f1-academys-bianca-bustamante-as-first-female-member-of-driver.6w5XZDIEWlRBNiUPSn1sbF",
+        "published": "2026-12-18T22:17:41+00:00",
+        "published_label": "Sat 19 Dec, 02:17",
+        "summary": "McLaren sign F1 Academy's Bustamante as history made Formula 1",
+        "id": "f0d7409fb63f",
+        "bullets": [],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "F1 Academy racer Bianca Bustamante has become the newest addition to the McLaren Driver Development programme, with the 18-year-old making history as the first female driver to join the British team’s development programme.\n\nBorn in the Philippines, Bustamante made her single-seater debut in 2022, competing in W Series, where she claimed the top rookie honours. This year, she joined the grid for the inaugural F1 Academy season with PREMA Racing, earning two wins and two podiums heading into the season finale at Austin this weekend.",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00",
+        "summary_status": "skipped",
+        "skip_reason": "outdated 2023 article, not current news"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -27654,6 +27828,28 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-17T15:06:13.380941+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Motorsport.com",
+        "search": "Motorsport.com",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "Five things we learned from Ferrari's first event after Vasseur's exit",
+        "feed_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE5WNVB0cGN5N212cG1RdmNVYmFWRHhVSzlHcTkwb3F5SlR2Z0tUblVfUUtLM2wwSF82WGRYcmZhaHZzY2tzam8ycW1TX1BsdTM2VDdkSDR3Nks4MzZ0bEZZS0tSQW1ZYWExNkV2eXFGTjZ2eGNBbHoxUHhhWUxfTXBfa2lyY2pMRHVEcDJHNUw1aWxZT215eG1oNHVwYXVRY29DSzhUcUVLSl9RTXZ3dEc1NA?oc=5",
+        "link": "https://www.motorsport.com/f1/news/five-things-we-learned-from-ferraris-first-event-after-vasseurs-exit/10883447/",
+        "published": "2026-12-17T11:15:06+00:00",
+        "published_label": "Thu 17 Dec, 15:15",
+        "summary": "Five things we learned from Ferrari's first event after Vasseur's exit Motorsport.com",
+        "id": "9c3fe3ba806d",
+        "bullets": [],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "Two days after Fred Vasseur's shock Ferrari exit, CEO Benedetto Vigna fielded questions from the media at the Formula 1 team's annual Christmas lunch. Here's what we learned The event in Maranello should have been an opportunity to reflect on Ferrari's rollercoaster 2026 season with Fred Vasseur, without the noise and pressure of a race weekend.\n\nAfter concluding his journalism studies Filip decided to jump in at the deep end and become a freelance motorsports writer, which took him on a nomadic 50-country journey from Indianapolis to Le Mans and from Melbourne's Albert Park to the Dakar in Argentina. Born and raised in Belgium and now settled in sunny Barcelona, Spain, Filip first joined Motorsport.com in 2015 to help establish the Dutch edition before transitioning to the English-language team. In 2023 he became one of Motorsport Network's main F1 correspondents, with the 2026 season his fourth year on the ground at the majority of grands prix. Being Flemish, when he's not covering F1, he can likely be found watching the cycling instead, and he also has a soft spot for Southampton FC and the Toronto Blue Jays. Don't ask!",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00"
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -48348,103 +48544,32 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-05T13:48:41.248675+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "LinkedIn",
-        "search": "F1 search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "In Abu Dhabi for the F1 Grand Prix? From desert safaris to Imagine Dragons, here’s what else you can do - CNBC TV18",
-        "feed_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWhzNFo4bWowX3ZDb0NVUDVxSXZ4U2hhamVqcU5WQ0pvcjlZY1hxbzJUYWY3eVRuQXMtZl91RnU4Yms5a1FqTTY5TG5nQWFPQktGeGJubWhaVGFrZ1B0QjJiYjV5X1YtbE4xY2NoV3VOWkdYTDN6el9WX0xMczRIeVI0MTVVczJLR1duR3FlVFhxMXNvUXlhZTRCWWhIS0poM3BOZE9zNHJkeGJxcktxbTJ3d20?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWhzNFo4bWowX3ZDb0NVUDVxSXZ4U2hhamVqcU5WQ0pvcjlZY1hxbzJUYWY3eVRuQXMtZl91RnU4Yms5a1FqTTY5TG5nQWFPQktGeGJubWhaVGFrZ1B0QjJiYjV5X1YtbE4xY2NoV3VOWkdYTDN6el9WX0xMczRIeVI0MTVVczJLR1duR3FlVFhxMXNvUXlhZTRCWWhIS0poM3BOZE9zNHJkeGJxcktxbTJ3d20?oc=5",
-        "published": "2026-12-05T10:51:06+00:00",
-        "published_label": "Sat 05 Dec, 14:51",
-        "summary": "In Abu Dhabi for the F1 Grand Prix? From desert safaris to Imagine Dragons, here’s what else you can do - CNBC TV18 LinkedIn",
-        "id": "9525424833f6",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "travel and lifestyle listicle",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-05T11:13:29.924250+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "AutoRacing1.com",
-        "search": "F1 search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Formula 1 News: Vandoorne relishes surprise F1 return with Aston Martin",
-        "feed_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0htUUlhVE1vSEZxNW50XzFRRXAzWjRPX2tnVDRCX2EwdmxBUXVId09MTmJRQ2R0MnEyYzFCWF8yUEh6ejRITDdscnlLcDBCWVRGaGJ0SnM4eDBKUm9jMHhfRlpBc3k0U05RV3Q0TmtUSlVWakFQWExNckQ3TXB2OEZyODFFWFpkSFhPblJTWHN6eExrRW1US1d3MXdiRGEzUkV0VlFaTF81dnVSV3c?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0htUUlhVE1vSEZxNW50XzFRRXAzWjRPX2tnVDRCX2EwdmxBUXVId09MTmJRQ2R0MnEyYzFCWF8yUEh6ejRITDdscnlLcDBCWVRGaGJ0SnM4eDBKUm9jMHhfRlpBc3k0U05RV3Q0TmtUSlVWakFQWExNckQ3TXB2OEZyODFFWFpkSFhPblJTWHN6eExrRW1US1d3MXdiRGEzUkV0VlFaTF81dnVSV3c?oc=5",
-        "published": "2026-12-05T10:50:52+00:00",
-        "published_label": "Sat 05 Dec, 14:50",
-        "summary": "Formula 1 News: Vandoorne relishes surprise F1 return with Aston Martin AutoRacing1.com",
-        "id": "7d88d1c4f007",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-05T11:13:29.924250+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "ESPN",
-        "search": "Abu Dhabi GP watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "2026 Etihad Airways Abu Dhabi Grand Prix Weekend Results",
-        "feed_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DSi1KSHNKYzE2RDJadk9lV19ZMndSWnV3cmdVR2NsQU02aGpKZ0F4TnFkRGIyZGczZXRqZWx5bGd2VGQ0LWhGVHd0bi1xaHIzUS1uUlZZbnh0Q0cy?oc=5",
-        "link": "http://africa.espn.com/f1/results/_/id/600057451",
-        "published": "2026-12-05T10:40:00+00:00",
-        "published_label": "Sat 05 Dec, 14:40",
-        "summary": "2026 Etihad Airways Abu Dhabi Grand Prix Weekend Results ESPN",
-        "id": "42f898a1e0f6",
-        "bullets": [],
-        "triaged": true,
-        "priority": 7,
-        "is_article": true,
-        "read_attempts": 2,
-        "copy": "If you are not logged in, your opt-out will be specific to this property and device or browser. For our other digital properties, to opt out, select “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each. If you clear your tracking history or use another browser or device, you’ll need to opt out again.\n\nYou can also submit this opt-out form, which may enable us to apply your opt-out more broadly, for example, to stop data sharing in connection with advertising intended to reach you on platforms not operated by Disney (e.g., social media platforms).",
-        "first_seen": "2026-12-05T13:48:41.248675+00:00",
-        "summary_attempts": 1,
-        "summary_status": "skipped",
-        "skip_reason": "results page with no final results; live qualifying only"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "Yahoo Sports",
-        "search": "F1 search",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Toto Wolff Concedes Cadillac Criticism Was ‘A Bit Harsh' After Marcin Budkowski Called It Inappropriate",
-        "feed_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUk95THNRZDQwSTdDaDZSWTA4YUVBajJyd1p2RHotU2xUazdsOTlydjZ3VEJEelFuNmV5MG1EQVprYjNiTFFWYkY1blhsTVpUNlE2TzJEUlNZaEpLU2oxQ0FhTEREUEFlSGlFR0MxdWdyTWhMdWJmb1VZVlJGQUxyTm9jaTJTT281MGQycXV3X1MxNVZ6?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUk95THNRZDQwSTdDaDZSWTA4YUVBajJyd1p2RHotU2xUazdsOTlydjZ3VEJEelFuNmV5MG1EQVprYjNiTFFWYkY1blhsTVpUNlE2TzJEUlNZaEpLU2oxQ0FhTEREUEFlSGlFR0MxdWdyTWhMdWJmb1VZVlJGQUxyTm9jaTJTT281MGQycXV3X1MxNVZ6?oc=5",
-        "published": "2026-12-05T10:39:32+00:00",
-        "published_label": "Sat 05 Dec, 14:39",
-        "summary": "Toto Wolff Concedes Cadillac Criticism Was ‘A Bit Harsh' After Marcin Budkowski Called It Inappropriate Yahoo Sports",
-        "id": "e0a649ae0849",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "team-principal quote row, talking point with no new facts",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-05T11:13:29.924250+00:00"
       }
     ],
     "Cycling": [
+      {
+        "section": "Cycling",
+        "source": "CyclingUpToDate.com",
+        "search": "Cycling search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Luis Ocaña, the Spanish champion who challenged Eddy Merckx’s dominance, won the Tour de France and died by suicide",
+        "feed_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNE1vYVRVdGFNTmplVGJUYk4tUkVOMmlWQTc0ejczU2hwcmVEaU5USWpNRE40c21LY1hwZTZubEM0bTFvS3hSVmsxZGVuRTRyVHJfek96Nl9MUmU2X1NGNzRjSW1Ld0IwQ1M5emxQaFQ2TllXT2FaTW1USkNkRGhqZkZ6dmdWR2ZFSVNCRWkxQmxXZTJhTGdqSkNHSDlRQm1uVUt4Zkh5YUdlTnFuemdBMUVyUjJQVzhIYnNlaTkwbnVpVmdYT2licVoxRHZsa3B1OGtMY3hZbUlmdVN2VUZZZHVR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNE1vYVRVdGFNTmplVGJUYk4tUkVOMmlWQTc0ejczU2hwcmVEaU5USWpNRE40c21LY1hwZTZubEM0bTFvS3hSVmsxZGVuRTRyVHJfek96Nl9MUmU2X1NGNzRjSW1Ld0IwQ1M5emxQaFQ2TllXT2FaTW1USkNkRGhqZkZ6dmdWR2ZFSVNCRWkxQmxXZTJhTGdqSkNHSDlRQm1uVUt4Zkh5YUdlTnFuemdBMUVyUjJQVzhIYnNlaTkwbnVpVmdYT2licVoxRHZsa3B1OGtMY3hZbUlmdVN2VUZZZHVR?oc=5",
+        "published": "2026-12-19T10:22:00+00:00",
+        "published_label": "Sat 19 Dec, 14:22",
+        "summary": "Luis Ocaña, the Spanish champion who challenged Eddy Merckx’s dominance, won the Tour de France and died by suicide CyclingUpToDate.com",
+        "id": "782330508f3c",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "Historical feature on a past rider, not current news",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00"
+      },
       {
         "section": "Cycling",
         "source": "Inside The Games",
@@ -49656,6 +49781,29 @@
           "value": "8",
           "label": "men to have won all three Grand Tours, including Vingegaard"
         }
+      },
+      {
+        "section": "Cycling",
+        "source": "Cyclingnews",
+        "search": "Cyclingnews",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": false,
+        "title": "The only Christmas gift I want is 27% off right now – grab the brilliant Lego Icons Road Bike set for just £79 at Amazon",
+        "feed_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRVdlSXZqUFJOOThKa3ktLXNwN2xVX2JZZVo1cnVjZld2SE0tSEY4MFZYdmZnWlp6TjdGRUMyQUJIbjJpTDFIVWg3anBGeGUzczBGLWMzNGoyLTVkTUhKcGE2NzFUV3JEYThFamI0S3E2M25ZRHRJd3Q1YWRBaUlPc1ZRUzJBSFMwek9pVVFnUWVKMXZxclVtY0tZaV9SbklVeE91NGZGM09LMGVBTlZ0dENHMjY1Y0dsNHhqQWdXZFN1V3c4Z09pWjBPSXdlVU5nNE5sZVJIMjVSQnp0eXg0Y0RJU3NLdm14Y0VXejlZMGNUWHB0Qnd0YnVnNnY0REF5YWc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRVdlSXZqUFJOOThKa3ktLXNwN2xVX2JZZVo1cnVjZld2SE0tSEY4MFZYdmZnWlp6TjdGRUMyQUJIbjJpTDFIVWg3anBGeGUzczBGLWMzNGoyLTVkTUhKcGE2NzFUV3JEYThFamI0S3E2M25ZRHRJd3Q1YWRBaUlPc1ZRUzJBSFMwek9pVVFnUWVKMXZxclVtY0tZaV9SbklVeE91NGZGM09LMGVBTlZ0dENHMjY1Y0dsNHhqQWdXZFN1V3c4Z09pWjBPSXdlVU5nNE5sZVJIMjVSQnp0eXg0Y0RJU3NLdm14Y0VXejlZMGNUWHB0Qnd0YnVnNnY0REF5YWc?oc=5",
+        "published": "2026-12-17T13:59:27+00:00",
+        "published_label": "Thu 17 Dec, 17:59",
+        "summary": "The only Christmas gift I want is 27% off right now – grab the brilliant Lego Icons Road Bike set for just £79 at Amazon Cyclingnews",
+        "id": "c06f71c272e8",
+        "bullets": [],
+        "triaged": true,
+        "priority": 5,
+        "summary_status": "skipped",
+        "skip_reason": "Product deal and gear shopping piece",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-19T10:59:47.020159+00:00"
       },
       {
         "section": "Cycling",
@@ -70099,52 +70247,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-05T17:14:24.212397+00:00"
-      },
-      {
-        "section": "UAE Pro League & GCC Football",
-        "source": "Gulf News",
-        "search": "Pro League watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Abu Dhabi GP, Premier League, ILT20: The big Gulf News weekend sports preview",
-        "feed_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMVd6aURiU0FTSmxNOFg1RVVQWG9ONVFIYkl3U1MwTmRwVGZPeTRoa0xpQy1nSnZ3ZDloTG9xTUl4ZWM2RF9mMGxZVThvTFJKNm5wOTFnWndXNVBtRGhGQ2VDc0Njc1RaYWRTR1otRzhWT3ZudEV4U0pMSmZOOWp4OWxudFlKb1FZWEduTFlPMEhFRS1MQmVhbUNCQzZHMTVKR0tKb1NoZ1cxU0NQWmtaRnZGOXI1UDFjdXROT2lmaURtWkHSAcMBQVVfeXFMTzFXemlEYlNBU0psTThYNUVVUFhvTjVRSGJJd1NTME5kcFRmT3k0aGtMaUMtZ0p2d2Q5aExvcU1JeGVjNkRfZjBsWVU4b0xSSjZucDkxZ1p3VzVQbURoRkNlQ3NDY3NUWmFkU0daLUc4Vk92bnRFeFNKTEpmTjlqeDlsbnRZSm9RWVhHbkxZTzBIRUUtTEJlYW1DQkM2RzE1SkdLSm9TaGdXMVNDUFprWkZ2RjlyNVAxY3V0Tk9pZmlEbVpB?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMVd6aURiU0FTSmxNOFg1RVVQWG9ONVFIYkl3U1MwTmRwVGZPeTRoa0xpQy1nSnZ3ZDloTG9xTUl4ZWM2RF9mMGxZVThvTFJKNm5wOTFnWndXNVBtRGhGQ2VDc0Njc1RaYWRTR1otRzhWT3ZudEV4U0pMSmZOOWp4OWxudFlKb1FZWEduTFlPMEhFRS1MQmVhbUNCQzZHMTVKR0tKb1NoZ1cxU0NQWmtaRnZGOXI1UDFjdXROT2lmaURtWkHSAcMBQVVfeXFMTzFXemlEYlNBU0psTThYNUVVUFhvTjVRSGJJd1NTME5kcFRmT3k0aGtMaUMtZ0p2d2Q5aExvcU1JeGVjNkRfZjBsWVU4b0xSSjZucDkxZ1p3VzVQbURoRkNlQ3NDY3NUWmFkU0daLUc4Vk92bnRFeFNKTEpmTjlqeDlsbnRZSm9RWVhHbkxZTzBIRUUtTEJlYW1DQkM2RzE1SkdLSm9TaGdXMVNDUFprWkZ2RjlyNVAxY3V0Tk9pZmlEbVpB?oc=5",
-        "published": "2026-12-05T10:52:38+00:00",
-        "published_label": "Sat 05 Dec, 14:52",
-        "summary": "Abu Dhabi GP, Premier League, ILT20: The big Gulf News weekend sports preview Gulf News",
-        "id": "7fe505f02f2c",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "weekend sports preview roundup",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-05T13:48:41.248675+00:00"
-      },
-      {
-        "section": "UAE Pro League & GCC Football",
-        "source": "Gulf News",
-        "search": "Pro League watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Abu Dhabi GP, Premier League, ILT20: The big Gulf News weekend sports preview",
-        "feed_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUNlOFRwaVhGRlJSUjNtekNqSGhaalBucndPbzY3Snh5dmY5SDY3c1hyMkNNdkR3Z1o4TjBMVkxZYXE2c0ZXclNfaTBtMmxsY3ZJTUwwSU1EQmltQ0lXbmpFWDNIejlTUFZqbzJNR0xIYUhnb2NPMnlNTEI2c0NMTHM1dWVFMms1YXZBWS1hY2I2U195TmEwa0dFd0xWSEZSRG1rYmJDOXZYREhOTDhiR2xzQQ?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUNlOFRwaVhGRlJSUjNtekNqSGhaalBucndPbzY3Snh5dmY5SDY3c1hyMkNNdkR3Z1o4TjBMVkxZYXE2c0ZXclNfaTBtMmxsY3ZJTUwwSU1EQmltQ0lXbmpFWDNIejlTUFZqbzJNR0xIYUhnb2NPMnlNTEI2c0NMTHM1dWVFMms1YXZBWS1hY2I2U195TmEwa0dFd0xWSEZSRG1rYmJDOXZYREhOTDhiR2xzQQ?oc=5",
-        "published": "2026-12-05T10:52:38+00:00",
-        "published_label": "Sat 05 Dec, 14:52",
-        "summary": "Abu Dhabi GP, Premier League, ILT20: The big Gulf News weekend sports preview Gulf News",
-        "id": "055ff63bcae1",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "weekend preview",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-07T10:28:49.204135+00:00"
       }
     ],
     "Running & Endurance": [
@@ -70875,13 +70977,13 @@
       }
     ]
   },
-  "total": 2918,
+  "total": 2921,
   "edition": {
-    "drafted_at": "2026-12-19T10:22:16.517334+00:00",
+    "drafted_at": "2026-12-19T11:01:10.348053+00:00",
     "days": 14,
     "headline": [
       "Abu Dhabi GP runs to 2040.",
-      "L'Imad title sponsor from 2027."
+      "L'Imad steps in 2027."
     ],
     "stats": [
       {
@@ -70900,15 +71002,15 @@
         "id": "cea3cc418cfb"
       },
       {
-        "value": "78",
-        "label": "victories for UAE Team Emirates-XRG in 2026",
-        "id": "34a358209d48"
+        "value": "1st",
+        "label": "Emirati driver to race in the FIA Formula 3 Championship",
+        "id": "f68a14b6dd5d"
       }
     ],
     "watch": {
       "id": "6ebeb2c3ffa3",
       "lead": "L'Imad Holding replaces Etihad as Abu Dhabi Grand Prix title sponsor from 2027.",
-      "text": "The change comes with F1 and Ethara agreeing a 10-year extension to 2040, as [Gulf News] reports. ADNOC, as founding partner of the race, should review how its role sits alongside the new title partner."
+      "text": "The race is also extended to 2040. ADNOC, as founding partner, should plan how its race-week presence sits alongside the new title partner. [Gulf News] profiles L'Imad."
     }
   }
 }
