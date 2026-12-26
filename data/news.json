@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T11:17:41.041792+00:00",
-  "generated_label": "Saturday 26 December 2026, 15:17 GST",
+  "generated_at": "2026-12-26T11:56:12.749531+00:00",
+  "generated_label": "Saturday 26 December 2026, 15:56 GST",
   "keep_days": 14,
   "section_order": [
     "ADNOC & Partner News",
@@ -2508,52 +2508,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-12T16:01:02.629970+00:00"
-      },
-      {
-        "section": "ADNOC & Partner News",
-        "source": "emirates24.net",
-        "search": "ADNOC watch (Arabic)",
-        "lang": "ar",
-        "kind": "gnews",
-        "wide": true,
-        "title": "إثيوبيا تهيمن على ماراثون أدنوك أبوظبي 2026 ومشاركة قياسية تتجاوز 40 ألف عداء",
-        "feed_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tOUtlSlVPNE5SRko5SkFUWVZHTUpiSVNEdDQ4anNraFU5cXNTMV9MMS1QZVJSeEVDaW5VOTM5SENBWE5xdTdGQnBKN1I0V3F3by1TTg?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tOUtlSlVPNE5SRko5SkFUWVZHTUpiSVNEdDQ4anNraFU5cXNTMV9MMS1QZVJSeEVDaW5VOTM5SENBWE5xdTdGQnBKN1I0V3F3by1TTg?oc=5",
-        "published": "2026-12-12T11:52:07+00:00",
-        "published_label": "Sat 12 Dec, 15:52",
-        "summary": "إثيوبيا تهيمن على ماراثون أدنوك أبوظبي 2026 ومشاركة قياسية تتجاوز 40 ألف عداء emirates24.net",
-        "id": "7ab3c30ef5cd",
-        "bullets": [],
-        "triaged": true,
-        "priority": 5,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-12T16:01:02.629970+00:00"
-      },
-      {
-        "section": "ADNOC & Partner News",
-        "source": "ARN News Centre",
-        "search": "ADNOC watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "Ethiopia’s Regasa and Chekole crowned champions of ADNOC Abu Dhabi Marathon",
-        "feed_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejctUmpUWHR5TEtDblluRlFhQlJDa3RGNW9xY1RKNDdlc0hwemVCamFTWXMxWFJHT0Q4cU5FQUdWdFB3Z2lOaTJMdkx3ZU9vcC01SkdWcjdYS2piRHg5WURURnJHMVppRlA2cGVSeTZRcWhsRW9zSkVVaDdDeVQyZThqbE5SVkpuQlk2UXJ4ZGl2WkZ0Smc1cTJrNU9jX19Bc2EwMTRwbnF5cWxMRVVSRmNfTHBYTms?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejctUmpUWHR5TEtDblluRlFhQlJDa3RGNW9xY1RKNDdlc0hwemVCamFTWXMxWFJHT0Q4cU5FQUdWdFB3Z2lOaTJMdkx3ZU9vcC01SkdWcjdYS2piRHg5WURURnJHMVppRlA2cGVSeTZRcWhsRW9zSkVVaDdDeVQyZThqbE5SVkpuQlk2UXJ4ZGl2WkZ0Smc1cTJrNU9jX19Bc2EwMTRwbnF5cWxMRVVSRmNfTHBYTms?oc=5",
-        "published": "2026-12-12T11:18:24+00:00",
-        "published_label": "Sat 12 Dec, 15:18",
-        "summary": "Ethiopia’s Regasa and Chekole crowned champions of ADNOC Abu Dhabi Marathon ARN News Centre",
-        "id": "441bd6b6c2dc",
-        "bullets": [],
-        "triaged": true,
-        "priority": 2,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-12T20:09:39.625086+00:00"
       }
     ],
     "Competitor News": [
@@ -4042,6 +3996,29 @@
           "value": "10",
           "label": "Sprint races in 2027, including Abu Dhabi"
         }
+      },
+      {
+        "section": "Business of Sport",
+        "source": "Howl.link",
+        "search": "Sports business search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "UK to ban unlicensed gambling firms from Premier League sponsorship in 2027 - Ortus",
+        "feed_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hbDZ4ejdJS2J2UlRSektJLXhkandPVDJ0eDdVX3lGMWtXQ2hqdUVlb0xhRzdKeHZkX2pr?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hbDZ4ejdJS2J2UlRSektJLXhkandPVDJ0eDdVX3lGMWtXQ2hqdUVlb0xhRzdKeHZkX2pr?oc=5",
+        "published": "2026-12-26T10:10:17+00:00",
+        "published_label": "Sat 26 Dec, 14:10",
+        "summary": "UK to ban unlicensed gambling firms from Premier League sponsorship in 2027 - Ortus Howl.link",
+        "id": "dda1010ee0bc",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-26T11:56:12.749531+00:00"
       },
       {
         "section": "Business of Sport",
@@ -21103,6 +21080,39 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-26T09:07:35.342014+00:00"
+      },
+      {
+        "section": "Formula 1 & Motorsport",
+        "source": "Formula 1",
+        "search": "F1 search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Formula 1 publishes first sport-wide Social Impact Report and renews £2.4 million Engineering Scholarship programme",
+        "feed_link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQ05UdUU1UkhlZkZQZjZwV1pwZjR0TWwyLWloOG0wSVhqOXl1RHNNTkROaW1IalF2MF9Dcnk5UTVBN1NiMG11QjRWVFVaWjRIaDFScGRyTWVzNEtyVEc2Y0dmMVpJUXg3TGwzc0h1WG9wb3RBRmwtenpMX0NoeDlMM2wwQVlfWFpuN0dEMUVaYlBPZThpckFZUk9KX3czVzZHWXRPVFpYbzRkSVhRNlJ6bExJZEZNeWxBUGZBQzNRT0l5SHdWVHJHOFRNVi1qRF9rY1d5d092d01naFRKVDhsQkg2Z3hpbERCNXZRcmZRRTNscTZPRjBUVmRKRFVnNUtma0NrbnpXb3YtSVdEajBsbmQwTjM?oc=5",
+        "link": "https://www.formula1.com/it-IT/latest/article/formula-1-publishes-first-sport-wide-social-impact-report-and-renews-gbp2-4-million-engineering-scholarship-programme.2SBEfFCzB54FXnwTb6COdW",
+        "published": "2026-12-26T08:00:13+00:00",
+        "published_label": "Sat 26 Dec, 12:00",
+        "summary": "Formula 1 publishes first sport-wide Social Impact Report and renews £2.4 million Engineering Scholarship programme Formula 1",
+        "id": "54964b0ea44e",
+        "bullets": [
+          "Formula 1 has published its first sport-wide Social Impact Report, stating that more than 500,000 young people across 71 countries accessed and benefited from its programmes in 2025. It has also renewed the Formula 1 Engineering Scholarship until at least 2028/29, committing more than £2.4 million to cover tuition fees and living costs for students from underrepresented backgrounds.",
+          "Ten new scholars will join annually from 2026/27 to 2028/29, studying at Strathclyde, Imperial College London, Cambridge, Oxford and MUNER in Italy. The report combines 2025 contributions from Formula 1, the FIA, all 10 teams and 24 race promoters. President and CEO Stefano Domenicali said the sport wants everyone to believe there is a place for them in it."
+        ],
+        "triaged": true,
+        "priority": 3,
+        "is_article": true,
+        "read_attempts": 1,
+        "copy": "Formula 1 publishes first sport-wide Social Impact Report and renews £2.4 million Engineering Scholarship programme Formula 1 has unveiled its first sport-wide Social Impact Report, as well as announcing a £2.4 million investment in the next phase of the Formula 1 Engineering Scholarship Programme for until the 2028/29 academic year.\n\nFormula 1 has today published its first sport-wide Social Impact Report, revealing that more than 500,000 young people across 71 countries accessed and benefitted from Formula 1 programmes designed to educate, inspire and open pathways into the sport in 2025.",
+        "first_seen": "2026-12-26T11:56:12.749531+00:00",
+        "summary_status": "done",
+        "label": "F1",
+        "line": "Formula 1 [renewed its Engineering Scholarship programme] with more than £2.4 million, supporting 10 new students a year until at least 2028/29.",
+        "angle": "As Abu Dhabi Grand Prix founding partner, ADNOC could consider how its race-related youth and STEM activity aligns with Formula 1's social impact priorities.",
+        "stat": {
+          "value": "£2.4m",
+          "label": "committed to renew the F1 Engineering Scholarship"
+        }
       },
       {
         "section": "Formula 1 & Motorsport",
@@ -43990,62 +44000,6 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-12T17:24:04.545268+00:00"
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "BBC Sport",
-        "search": "BBC Sport",
-        "lang": "en",
-        "kind": "direct",
-        "wide": false,
-        "title": "FIA rejects McLaren bid to overturn Norris penalty",
-        "feed_link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-        "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-12T11:27:56+00:00",
-        "published_label": "Sat 12 Dec, 15:27",
-        "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
-        "id": "5614a86aa451",
-        "bullets": [
-          "The FIA has rejected McLaren's attempt to overturn Lando Norris's Abu Dhabi Grand Prix penalty, which cost the team third place in the constructors' championship. A hearing on Friday and Saturday ruled that 360-degree camera footage from Norris's and George Russell's cars was not a \"significant\" new element. Norris was penalised for cutting the chicane at Turns Six and Seven and dropped from fourth to fifth, turning McLaren's one-point lead over Red Bull into a one-point deficit.",
-          "There is a $10m difference in prize money between the two positions. Stewards said nine cameras and telemetry gave them sufficient evidence. McLaren said the decision leaves two fundamental questions unanswered, including consistency with the lack of a penalty for Red Bull's Isack Hadjar. Separately, the FIA General Assembly in Shanghai abolished age limits for office holders on Saturday, as proposed by president Mohammed Ben Sulayem."
-        ],
-        "triaged": true,
-        "priority": 4,
-        "is_article": true,
-        "read_attempts": 1,
-        "copy": "Formula 1's governing body has rejected McLaren's attempt to overturn a penalty for Lando Norris in the Abu Dhabi Grand Prix that cost them third place in the constructors' championship.\n\nMcLaren had asked for the 360-degree camera footage from the cars of Norris and Mercedes driver George Russell to be used in a right of review hearing. A hearing on Friday and Saturday ruled that McLaren's case did not meet the standard required of a \"significant\" new element.",
-        "first_seen": "2026-12-12T16:01:02.629970+00:00",
-        "summary_status": "done",
-        "label": "F1",
-        "line": "[FIA rejects McLaren's Norris penalty review] over the Abu Dhabi Grand Prix, leaving Red Bull third in the constructors' standings by one point.",
-        "angle": "The Abu Dhabi Grand Prix finale decided a $10m constructors' prize, raising the race's profile as the season's deciding event.",
-        "stat": {
-          "value": "$10m",
-          "label": "prize money gap between third and fourth in constructors'"
-        }
-      },
-      {
-        "section": "Formula 1 & Motorsport",
-        "source": "BBC",
-        "search": "Abu Dhabi GP watch",
-        "lang": "en",
-        "kind": "gnews",
-        "wide": true,
-        "title": "FIA rejects McLaren bid to overturn Lando Norris' Abu Dhabi Grand Prix penalty",
-        "feed_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qblpfY1ctUUtQQ2ZRZVVUNGNtemxIUVdJejM3S0FVMnFYWTNySEo0c05XU3FoVXhCRWp2TU5vcHJLeHpYRUh0WWJwSU9nUllyVWIzc2hXQkdhNG9VNGx5NTNSSlJnQUVu?oc=5",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qblpfY1ctUUtQQ2ZRZVVUNGNtemxIUVdJejM3S0FVMnFYWTNySEo0c05XU3FoVXhCRWp2TU5vcHJLeHpYRUh0WWJwSU9nUllyVWIzc2hXQkdhNG9VNGx5NTNSSlJnQUVu?oc=5",
-        "published": "2026-12-12T11:27:56+00:00",
-        "published_label": "Sat 12 Dec, 15:27",
-        "summary": "FIA rejects McLaren bid to overturn Lando Norris' Abu Dhabi Grand Prix penalty BBC",
-        "id": "96529b5775be",
-        "bullets": [],
-        "triaged": true,
-        "priority": 1,
-        "summary_status": "skipped",
-        "skip_reason": "duplicate of a story we already have",
-        "is_article": true,
-        "copy": "",
-        "first_seen": "2026-12-12T17:24:04.545268+00:00"
       }
     ],
     "Cycling": [
@@ -44070,7 +44024,7 @@
         "read_attempts": 2,
         "copy": "",
         "first_seen": "2026-12-26T11:17:41.041792+00:00",
-        "summary_attempts": 1,
+        "summary_attempts": 2,
         "summary_status": "unavailable"
       },
       {
@@ -44141,6 +44095,29 @@
         "is_article": true,
         "copy": "",
         "first_seen": "2026-12-26T07:44:39.249037+00:00"
+      },
+      {
+        "section": "Cycling",
+        "source": "Комерсант Український",
+        "search": "Cycling search",
+        "lang": "en",
+        "kind": "gnews",
+        "wide": true,
+        "title": "Russian cycling teams will be able to obtain UCI status starting in 2027—but there are conditions",
+        "feed_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVG1TYnRkMUdQRll3elhVWDJsQlc3aVduYUEwYkVoem9mZEozQi1yTEdlVDBycGQ2Y1E3LUZQNll5QWYtdVJJSkhJVGlGVkVVeVdZWldNYVRoSm51cEdvN0JGam9hOFQxeHFRcHFicmVzcHNfRDl4OG9rcVhPQnJqQlk2OEZsbjBIY2xtNlpieElqMHFQOWNwdGFiNXoxZkE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVG1TYnRkMUdQRll3elhVWDJsQlc3aVduYUEwYkVoem9mZEozQi1yTEdlVDBycGQ2Y1E3LUZQNll5QWYtdVJJSkhJVGlGVkVVeVdZWldNYVRoSm51cEdvN0JGam9hOFQxeHFRcHFicmVzcHNfRDl4OG9rcVhPQnJqQlk2OEZsbjBIY2xtNlpieElqMHFQOWNwdGFiNXoxZkE?oc=5",
+        "published": "2026-12-26T00:31:00+00:00",
+        "published_label": "Sat 26 Dec, 04:31",
+        "summary": "Russian cycling teams will be able to obtain UCI status starting in 2027—but there are conditions Комерсант Український",
+        "id": "51870fb81ff4",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "duplicate of a story we already have",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-26T11:56:12.749531+00:00"
       },
       {
         "section": "Cycling",
@@ -53650,6 +53627,29 @@
         "label": "GCC FOOTBALL",
         "line": "Aramco Stadium in Alkhobar is [front-runner to host the AFC Champions League Elite finals] from 23 April to 1 May 2027.",
         "angle": "A continental final at an Aramco-named venue would give an energy peer prominent visibility in Asian club football."
+      },
+      {
+        "section": "UAE Pro League & GCC Football",
+        "source": "jadwallive.com",
+        "search": "Pro League watch (Arabic)",
+        "lang": "ar",
+        "kind": "gnews",
+        "wide": true,
+        "title": "نتائج مباريات امس الجمعة 25 ديسمبر 2026",
+        "feed_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qZHpNQzU1eEQzZFgzUkN6Q0lKV0FRS0VEc1hIQzZPeExnSko3Z3pnYnp2R3NQbVhwQVhBSlVVaWk0bzVIQkh6eVBybmFZOUdIMWc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qZHpNQzU1eEQzZFgzUkN6Q0lKV0FRS0VEc1hIQzZPeExnSko3Z3pnYnp2R3NQbVhwQVhBSlVVaWk0bzVIQkh6eVBybmFZOUdIMWc?oc=5",
+        "published": "2026-12-26T09:16:06+00:00",
+        "published_label": "Sat 26 Dec, 13:16",
+        "summary": "نتائج مباريات امس الجمعة 25 ديسمبر 2026 jadwallive.com",
+        "id": "f1a351460f72",
+        "bullets": [],
+        "triaged": true,
+        "priority": 1,
+        "summary_status": "skipped",
+        "skip_reason": "generic multi-match results list, no specific story or UAE link",
+        "is_article": true,
+        "copy": "",
+        "first_seen": "2026-12-26T11:56:12.749531+00:00"
       },
       {
         "section": "UAE Pro League & GCC Football",
@@ -64686,11 +64686,11 @@
   },
   "total": 2674,
   "edition": {
-    "drafted_at": "2026-12-26T11:19:06.393440+00:00",
+    "drafted_at": "2026-12-26T11:56:57.623548+00:00",
     "days": 14,
     "headline": [
-      "Abu Dhabi GP extended to 2040.",
-      "L'Imad joins in 2027."
+      "Abu Dhabi GP runs to 2040.",
+      "Emirati F3 debuts follow."
     ],
     "stats": [
       {
@@ -64700,24 +64700,24 @@
       },
       {
         "value": "10",
-        "label": "rounds in Al Dhaheri's 2027 Formula 3 season",
+        "label": "F3 rounds for ADNOC-sponsored Rashid Al Dhaheri, 2027",
         "id": "60f08000e54c"
       },
       {
         "value": "6",
-        "label": "Tour de France titles Pogačar is targeting",
+        "label": "Tour de France titles Pogačar is chasing",
         "id": "b555f6771425"
       },
       {
         "value": "18",
-        "label": "MENA territories in ADMN's UCI broadcast deal",
+        "label": "MENA territories in ADMN's UCI broadcast rights",
         "id": "c31fa449cbd8"
       }
     ],
     "watch": {
       "id": "2502fd2c1123",
-      "lead": "[Abu Dhabi Grand Prix now runs to 2040] with a new title partner.",
-      "text": "L'Imad Holding becomes title partner from 2027. As the race's founding partner, ADNOC should confirm how its rights and visibility will sit alongside the new title partnership."
+      "lead": "The Abu Dhabi Grand Prix has been extended to 2040.",
+      "text": "[FTN news] reports L'Imad Holding becomes title partner from 2027. ADNOC, the race's founding partner, should confirm how its rights and activation plans sit alongside the new title partnership."
     }
   }
 }
